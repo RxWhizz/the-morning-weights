@@ -29,6 +29,17 @@ export interface NotaCruda {
 }
 export interface EdicionCruda { edicion: string; notas: NotaCruda[] }
 
+/** Un aviso del panel de última hora. */
+export interface Aviso {
+  id: string;
+  /** Sin hora si la fuente solo da el día. */
+  hora: string | null;
+  caduca: string;
+  fuente: { nombre: string; url: string };
+  es: string;
+  en: string;
+}
+
 export const esDia = (s: unknown): s is string =>
   typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().startsWith(s);
 const texto = (s: unknown) => typeof s === 'string' && s.trim() !== '';
@@ -61,4 +72,16 @@ export function errores(e: EdicionCruda, archivo: string): string[] {
     }
   }
   return mal;
+}
+
+const momento = (s: unknown) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(s) && !Number.isNaN(Date.parse(s));
+/** Lo que impide publicar el panel de última hora. */
+export function erroresPanel(p: { avisos: Aviso[] }): string[] {
+  if (!Array.isArray(p?.avisos)) return ['no tiene «avisos»'];
+  if (p.avisos.length > 3) return [`tiene ${p.avisos.length} avisos y caben 3`];
+  return p.avisos.flatMap((a) => [
+    ...(texto(a.es) && texto(a.en) ? [] : [`${a.id}: falta un idioma`]),
+    ...(momento(a.caduca) && (a.hora === null || momento(a.hora)) ? [] : [`${a.id}: hora incorrecta`]),
+    ...(texto(a.fuente?.nombre) && enlaceWeb(a.fuente?.url) ? [] : [`${a.id}: fuente incorrecta`]),
+  ]);
 }

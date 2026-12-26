@@ -1,6 +1,6 @@
 ---
 import { deNota, minutos, type Idioma, type Nota } from '../lib/data';
-import { textos } from '../lib/textos';
+import { sinPartir, textos } from '../lib/textos';
 import Etiqueta from './Etiqueta.astro';
 interface Props { nota: Nota; lang: Idioma }
 const { nota: n, lang } = Astro.props;
@@ -10,7 +10,7 @@ const inicio = n[lang].cuerpo.filter((b) => b.p).slice(0, 2);
 ---
 <article>
   <Etiqueta nota={n} lang={lang} tiempo={false} />
-  <h2><a class="titular" href={destino}>{n[lang].titulo}</a></h2>
+  <h2><a class="titular" href={destino}>{sinPartir(n[lang].titulo)}</a></h2>
   <p class="bajada">{n[lang].bajada}</p>
   <p class="firma">{t.firma} · {t.lectura(minutos(n, lang))}</p>
   <div class="prosa">

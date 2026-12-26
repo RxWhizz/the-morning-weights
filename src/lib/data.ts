@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { claves, errores, idiomas, type EdicionCruda, type Idioma, type NotaCruda, type Seccion } from './validar';
+import { claves, errores, erroresPanel, idiomas, type Aviso, type EdicionCruda, type Idioma, type NotaCruda, type Seccion } from './validar';
 
 export { claves, idiomas, type Idioma, type Seccion };
 export interface Nota extends NotaCruda { edicion: string }
@@ -30,6 +30,12 @@ export const ediciones: Edicion[] = archivos
     return { edicion: e.edicion, numero: i + 1, notas: e.notas.map((n) => ({ ...n, edicion: e.edicion })) };
   })
   .reverse();
+
+const panel = existsSync(join(raiz, 'ultima-hora.json')) ? leer<{ avisos: Aviso[] }>('ultima-hora.json') : { avisos: [] };
+const malPanel = erroresPanel(panel);
+if (malPanel.length) throw new Error(`ultima-hora.json: ${malPanel.join('; ')}`);
+/** Horas en UTC, para que el texto sin JavaScript sea correcto. */
+export const avisos: Aviso[] = panel.avisos.map((a) => ({ ...a, hora: a.hora && new Date(a.hora).toISOString() }));
 
 export const deSeccion = (seccion: Seccion) => ediciones.flatMap((e) => e.notas.filter((n) => n.seccion === seccion));
 /** La nota que abre la edición, las demás noticias y los descubrimientos. */

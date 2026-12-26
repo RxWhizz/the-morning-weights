@@ -1,0 +1,41 @@
+---
+// Lo urgente, encima de «Lo esencial». Sin avisos no ocupa nada.
+import { avisos, url, type Idioma } from '../lib/data';
+import { sinPartir, textos } from '../lib/textos';
+interface Props { lang: Idioma }
+const { lang } = Astro.props;
+const t = textos[lang];
+// sin JavaScript se lee en hora universal; public/ultima-hora.js la pasa a la del lector
+const utc = (iso: string) => `${iso.slice(11, 16)} UTC`;
+---
+{avisos.length > 0 && (
+  <>
+    <section id="ultima-hora" aria-labelledby="ultima-hora-titulo" data-hoy={t.hoy} data-ayer={t.ayer}>
+      <h2 id="ultima-hora-titulo" class="ui">{t.ultimaHora}</h2>
+      <ul>
+        {avisos.map((a) => (
+          <li data-caduca={a.caduca}>
+            <span class="hora">{a.hora ? <time datetime={a.hora}>{utc(a.hora)}</time> : t.hoy}</span>
+            <p>
+              <a class="titular" href={a.fuente.url}>{sinPartir(a[lang])}</a>
+              <span class="fuente">{a.fuente.nombre}</span>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    {/* justo detrás y sin «defer»: quita lo caducado antes de que se pinte lo de abajo */}
+    <script is:inline src={url('ultima-hora.js')}></script>
+  </>
+)}
+<style>
+  section { padding-block: 1.75rem 1.5rem; border-bottom: var(--fina); }
+  section[hidden], li[hidden] { display: none; }
+  h2 { font-size: 0.8125rem; font-weight: 600; color: var(--acento); }
+  ul { margin: 1rem 0 0; padding: 0; list-style: none; }
+  li { display: flex; align-items: baseline; gap: 1rem; }
+  li + li { margin-top: 0.9rem; }
+  .hora { flex: none; min-width: 3.25rem; font: 500 0.875rem/1.45 var(--fuente-cifras); color: var(--acento); }
+  p { font-size: 1.125rem; line-height: 1.45; text-wrap: pretty; }
+  .fuente { display: block; margin-top: 0.15rem; font: 400 0.8125rem/1.5 var(--fuente-ui); color: var(--tinta-suave); }
+</style>

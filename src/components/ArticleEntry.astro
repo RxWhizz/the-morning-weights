@@ -1,5 +1,6 @@
 ---
 import { deNota, type Idioma, type Nota } from '../lib/data';
+import { sinPartir } from '../lib/textos';
 import Destacado from './Destacado.astro';
 import Etiqueta from './Etiqueta.astro';
 /** `conDia`: en una lista de varias ediciones, toda nota lleva fecha. */
@@ -9,7 +10,7 @@ const t = n[lang];
 ---
 <article>
   <Etiqueta nota={n} lang={lang} conDia={conDia} />
-  <h2><a class="titular" href={deNota(n)[lang]}>{t.titulo}</a></h2>
+  <h2><a class="titular" href={deNota(n)[lang]}>{sinPartir(t.titulo)}</a></h2>
   <p class="bajada">{t.bajada}</p>
   <Destacado dato={t.dato} />
 </article>

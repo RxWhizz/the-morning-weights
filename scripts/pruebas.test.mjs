@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { idiomaDe } from '../src/lib/pais.ts';
-import { errores } from '../src/lib/validar.ts';
+import { errores, erroresPanel } from '../src/lib/validar.ts';
 
 const zonas = {
   es: ['Europe/Madrid', 'Atlantic/Canary', 'America/Mexico_City', 'America/Hermosillo', 'America/Argentina/Buenos_Aires', 'America/Buenos_Aires', 'America/Bogota', 'America/Puerto_Rico', 'America/Havana', 'Pacific/Easter'],
@@ -30,3 +30,15 @@ const malas = {
 };
 for (const [nombre, [notas, motivo]] of Object.entries(malas)) test(nombre, () => assert.match(revisar(notas).join(), motivo));
 test('la fecha tiene que coincidir con el archivo', () => assert.match(revisar([nota()], '2026-12-27.json').join(), /no coincide/));
+
+const aviso = (cambios = {}) => ({ id: '1', hora: '2026-12-28T14:05:00Z', caduca: '2026-12-29T02:05:00Z', fuente: { nombre: 'F', url: 'https://example.com/' }, es: 'E', en: 'E', ...cambios });
+test('el panel admite de cero a tres avisos, con o sin hora', () => {
+  for (const avisos of [[], [aviso()], [aviso(), aviso({ hora: null }), aviso()]]) assert.deepEqual(erroresPanel({ avisos }), []);
+});
+const malos = {
+  'sin inglés': [[aviso({ en: '' })], /falta un idioma/],
+  'enlace que ejecuta código': [[aviso({ fuente: { nombre: 'F', url: 'javascript:alert(1)' } })], /fuente incorrecta/],
+  'sin caducidad': [[aviso({ caduca: null })], /hora incorrecta/],
+  'cuatro avisos': [[aviso(), aviso(), aviso(), aviso()], /caben 3/],
+};
+for (const [caso, [avisos, motivo]] of Object.entries(malos)) test(`panel: ${caso}`, () => assert.match(erroresPanel({ avisos }).join(), motivo));

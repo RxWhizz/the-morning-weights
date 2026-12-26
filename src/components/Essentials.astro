@@ -1,7 +1,7 @@
 ---
 // Abre la portada: la edición en una frase por nota.
 import { deNota, type Idioma, type Nota } from '../lib/data';
-import { textos } from '../lib/textos';
+import { sinPartir, textos } from '../lib/textos';
 interface Props { notas: Nota[]; lang: Idioma }
 const { notas, lang } = Astro.props;
 ---
@@ -9,7 +9,7 @@ const { notas, lang } = Astro.props;
   <h2 id="esencial" class="ui">{textos[lang].esencial}</h2>
   <ol>
     {notas.map((n) => (
-      <li><a class="titular" href={deNota(n)[lang]}>{n[lang].esencial}</a></li>
+      <li><a class="titular" href={deNota(n)[lang]}>{sinPartir(n[lang].esencial)}</a></li>
     ))}
   </ol>
 </section>

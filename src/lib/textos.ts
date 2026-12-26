@@ -20,6 +20,9 @@ const es = {
   saltar: 'Saltar al contenido',
   portada: 'Portada',
   esencial: 'Lo esencial',
+  ultimaHora: 'Última hora',
+  hoy: 'Hoy',
+  ayer: 'Ayer',
   descubrimientos: 'Descubrimientos',
   numero: (n: number) => `Edición N.º ${new Intl.NumberFormat('es-ES').format(n)}`,
   notas: (n: number) => (n === 1 ? '1 nota' : `${n} notas`),
@@ -62,6 +65,9 @@ const en: typeof es = {
   saltar: 'Skip to content',
   portada: 'Front page',
   esencial: 'The essentials',
+  ultimaHora: 'Breaking news',
+  hoy: 'Today',
+  ayer: 'Yesterday',
   descubrimientos: 'Discoveries',
   numero: (n) => `Issue No. ${new Intl.NumberFormat('en-US').format(n)}`,
   notas: (n) => (n === 1 ? '1 story' : `${n} stories`),
@@ -100,5 +106,8 @@ function lista(lang: Idioma, nombres: string[]): string {
   const vistos = resto > 1 ? [...nombres.slice(0, 6), lang === 'es' ? `${resto} más` : `${resto} more`] : nombres;
   return new Intl.ListFormat(lang).format(vistos);
 }
+
+/** «GLM-5.4» no se parte al final de una línea: el carácter invisible une el guion con la cifra. */
+export const sinPartir = (s: string) => s.replace(/-(?=\d)/g, '-\u2060');
 
 export const textos: Record<Idioma, typeof es> = { es, en };
