@@ -38,6 +38,9 @@ if (malPanel.length) throw new Error(`ultima-hora.json: ${malPanel.join('; ')}`)
 export const avisos: Aviso[] = panel.avisos.map((a) => ({ ...a, hora: a.hora && new Date(a.hora).toISOString() }));
 
 export const deSeccion = (seccion: Seccion) => ediciones.flatMap((e) => e.notas.filter((n) => n.seccion === seccion));
+/** Las notas anteriores que enlaza esta. Se saltan las de ediciones que la web no tiene; finish.mjs avisa si falta la nota. */
+export const relacionadas = (n: Nota): Nota[] =>
+  (n.relacionadas ?? []).flatMap((r) => ediciones.find((e) => e.edicion === r.edicion)?.notas.find((x) => x.id === r.id) ?? []);
 /** La nota que abre la edición, las demás noticias y los descubrimientos. */
 export function partes(e: Edicion) {
   const noticias = e.notas.filter((n) => !n.paper);

@@ -2,7 +2,7 @@
 import Destacado from '../../../components/Destacado.astro';
 import Etiqueta from '../../../components/Etiqueta.astro';
 import Page from '../../../layouts/Page.astro';
-import { breve, deEdicion, deNota, ediciones, idiomas, minutos, type Idioma } from '../../../lib/data';
+import { breve, deEdicion, deNota, ediciones, idiomas, minutos, relacionadas, type Idioma } from '../../../lib/data';
 import { sinPartir, textos } from '../../../lib/textos';
 
 export const getStaticPaths = () =>
@@ -12,6 +12,7 @@ const lang = Astro.params.lang as Idioma;
 const { e, n } = Astro.props;
 const t = textos[lang];
 const nota = n[lang];
+const antes = relacionadas(n);
 const primero = nota.cuerpo.findIndex((b) => b.p);
 ---
 <Page
@@ -45,6 +46,19 @@ const primero = nota.cuerpo.findIndex((b) => b.p);
         </>
       )}
     </aside>
+    {antes.length > 0 && (
+      <nav aria-labelledby="antes">
+        <h2 id="antes" class="ui">{t.antes}</h2>
+        <ul>
+          {antes.map((a) => (
+            <li>
+              <a class="titular" href={deNota(a)[lang]}>{sinPartir(a[lang].titulo)}</a>
+              <time class="firma" datetime={a.edicion}>{t.larga(a.edicion)}</time>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
   </article>
 </Page>
 <style>
@@ -55,5 +69,10 @@ const primero = nota.cuerpo.findIndex((b) => b.p);
   .conflicto { padding-left: 1.25rem; border-left: 2px solid var(--acento); margin-bottom: 1.25rem; }
   aside p + p { margin-top: 0.5rem; }
   aside ul { margin-top: 0.4rem; list-style: none; }
+  nav { padding-block: 1.25rem 2rem; border-top: var(--fina); }
+  nav h2 { font-size: 0.8125rem; font-weight: 600; color: var(--acento); }
+  nav ul { list-style: none; }
+  nav li { margin-top: 1rem; line-height: 1.45; text-wrap: pretty; }
+  nav time { display: block; margin-top: 0.15rem; }
   aside li a { display: inline-block; padding-block: 0.2rem; }
 </style>

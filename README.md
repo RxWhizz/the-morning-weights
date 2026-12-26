@@ -13,6 +13,9 @@ node scripts/vista.mjs dist   # http://localhost:4333/the-morning-weights/
 
 - **Ediciones:** `data/ediciones/AAAA-MM-DD.json`, una por día. El formato está en `src/lib/validar.ts`; la generación se detiene si una edición no lo cumple. Los textos son texto plano.
 - **Direcciones:** `/es/<fecha>/<slug>/` y `/en/<fecha>/<slug>/`. No cambies el `slug` de una nota publicada ni borres su edición: se romperían los enlaces.
+- **Relacionadas:** campo opcional de cada nota, `"relacionadas": [{"edicion": "AAAA-MM-DD", "id": "<id de nota>"}]`, hasta tres y siempre de ediciones anteriores. Si la web no tiene esa edición, se omite; si la tiene y falta la nota, la generación se detiene.
+- **Ciencia e investigación:** una nota con `paper` va en «Descubrimientos»; con `"paper": null` y `fuentes`, va con las noticias.
+- **Imagen al compartir:** `public/compartir.png`, hecha con `scripts/compartir.html`, que lleva la orden para rehacerla.
 - **Buscadores:** `data/sitio.json`. Con `"vivo": false`, todas las páginas llevan `noindex` y el mapa del sitio sale vacío.
 - **Ensayos:** `NEURON_DATOS=<carpeta> NEURON_SALIDA=<carpeta> npm run build`. La carpeta de datos lleva `sitio.json` y `ediciones/`.
 - **Idioma de entrada:** `src/lib/pais.ts`. Solo redirige la página `/`.

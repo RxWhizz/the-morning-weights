@@ -8,7 +8,7 @@ const raiz = resolve(process.argv[2] ?? 'dist');
 const puerto = Number(process.argv[3] ?? 4333);
 const direccion = process.argv[4] ?? '127.0.0.1';
 const base = '/the-morning-weights/';
-const tipos = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.xml': 'application/xml', '.woff2': 'font/woff2' };
+const tipos = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.woff2': 'font/woff2' };
 
 createServer((peticion, respuesta) => {
   let ruta;

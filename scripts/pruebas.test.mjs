@@ -18,6 +18,17 @@ const nota = (cambios = {}) => ({
 const revisar = (notas, archivo = '2026-12-28.json') => errores({ edicion: '2026-12-28', notas }, archivo);
 
 test('una edición correcta pasa', () => assert.deepEqual(revisar([nota()]), []));
+test('ciencia admite noticias con fuentes y papers', () => {
+  const paper = { titulo: 'T', autores: ['A'], url: 'https://arxiv.org/' };
+  assert.deepEqual(revisar([nota({ seccion: 'ciencia' }), nota({ id: '2', seccion: 'ciencia', fuentes: [], paper, es: texto('c'), en: texto('d') })]), []);
+  assert.match(revisar([nota({ seccion: 'ciencia', fuentes: [] })]).join(), /sin fuentes ni paper/);
+});
+
+const antes = (n) => ({ edicion: `2026-12-${n}`, id: 'x' });
+test('una nota admite de cero a tres relacionadas', () => {
+  for (const relacionadas of [undefined, null, [], [antes(27)], [antes(25), antes(26), { edicion: '2026-12-26', id: 'y' }]])
+    assert.deepEqual(revisar([nota({ relacionadas })]), []);
+});
 const malas = {
   'sin versión en inglés': [[nota({ en: undefined })], /falta la versión «en»/],
   'enlace que ejecuta código': [[nota({ fuentes: [{ nombre: 'F', url: 'javascript:alert(1)' }] })], /dirección incorrecta/],
@@ -27,6 +38,14 @@ const malas = {
   'sin fuentes ni paper': [[nota({ fuentes: [] })], /sin fuentes/],
   'fecha imposible': [[nota({ fecha: '2026-02-30' })], /fecha incorrecta/],
   'edición vacía': [[], /no tiene notas/],
+  'id repetido': [[nota(), nota({ es: texto('c'), en: texto('d') })], /«id» repetido/],
+  'cuatro relacionadas': [[nota({ relacionadas: [antes(24), antes(25), antes(26), antes(27)] })], /caben 3/],
+  'relacionadas que no son una lista': [[nota({ relacionadas: 'x' })], /no es una lista/],
+  'relacionada sin id': [[nota({ relacionadas: [{ edicion: '2026-12-27' }] })], /relacionada incorrecta/],
+  'relacionada vacía': [[nota({ relacionadas: [null] })], /relacionada incorrecta/],
+  'relacionada con fecha imposible': [[nota({ relacionadas: [antes(32)] })], /relacionada incorrecta/],
+  'relacionada del mismo día': [[nota({ relacionadas: [antes(28)] })], /no es de una edición anterior/],
+  'relacionada repetida': [[nota({ relacionadas: [antes(27), antes(27)] })], /relacionada repetida/],
 };
 for (const [nombre, [notas, motivo]] of Object.entries(malas)) test(nombre, () => assert.match(revisar(notas).join(), motivo));
 test('la fecha tiene que coincidir con el archivo', () => assert.match(revisar([nota()], '2026-12-27.json').join(), /no coincide/));

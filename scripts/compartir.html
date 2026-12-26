@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Origen de public/compartir.png. Para rehacerla, desde la raíz del repositorio:
+chromium --headless --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=3000 --screenshot=public/compartir.png scripts/compartir.html -->
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>The Morning Weights</title>
+  <link rel="stylesheet" href="../src/styles/tokens.css" />
+  <style>
+    @font-face { font-family: Cabecera; src: url('../node_modules/@fontsource/manufacturing-consent/files/manufacturing-consent-latin-400-normal.woff2'); }
+    @font-face { font-family: Interfaz; font-weight: 100 900; src: url('../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2'); }
+    body { box-sizing: border-box; width: 1200px; height: 630px; margin: 0; padding: 0 80px; overflow: hidden; display: flex; flex-direction: column; justify-content: center; text-align: center; color: var(--tinta); background: var(--papel) url('../src/assets/papel.svg'); }
+    p { margin: 0; }
+    .meta { padding-block: 18px; border-block: 2px solid var(--linea); font: 500 24px/1.4 Interfaz; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-suave); }
+    .nombre { padding-block: 48px 52px; border-bottom: 8px double var(--linea); font: 400 124px/1 Cabecera; white-space: nowrap; }
+  </style>
+  <body>
+    <p class="meta">English · Español</p>
+    <p class="nombre">The Morning Weights</p>
+  </body>
+</html>
