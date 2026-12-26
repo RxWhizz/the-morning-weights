@@ -1,0 +1,29 @@
+:root {
+  /* Color */
+  --papel: #f4efe6;
+  --papel-ticker: rgb(237 230 218 / 0.94); /* #EDE6DA */
+  --tinta: #1c1917;
+  --tinta-suave: #57534e;
+  --linea: #d6cec2;
+  --acento: #9a3412; /* alternativa: #1e3a5f */
+  --alza: #166534;
+  --baja: #991b1b;
+
+  /* Tipografía (las familias --fuente-* se definen en astro.config.mjs) */
+  --t-cabecera: clamp(2.25rem, 5vw, 3rem);
+  --t-principal: clamp(1.75rem, 4vw, 2.5rem);
+  --t-titular: clamp(1.4rem, 3vw, 1.75rem);
+  --t-bajada: clamp(1.125rem, 2.2vw, 1.25rem);
+  --t-texto: 1.125rem;
+  --t-ui: 0.75rem;
+
+  /* Espacio */
+  --columna: 720px;
+  --cabecera: 780px;
+  --margen: 1.25rem;
+  --ritmo: 2rem;
+
+  /* Líneas */
+  --fina: 1px solid var(--linea);
+}
+@media (min-width: 640px) { :root { --margen: 2rem; } }

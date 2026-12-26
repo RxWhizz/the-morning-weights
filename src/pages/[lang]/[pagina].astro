@@ -1,0 +1,44 @@
+---
+// Las secciones y el archivo. «Acerca de» y «Privacidad» tienen un archivo por idioma.
+import ArticleFeed from '../../components/ArticleFeed.astro';
+import Page from '../../layouts/Page.astro';
+import { claves, deEdicion, deSeccion, ediciones, idiomas, pagina, partes, tramos, type Idioma } from '../../lib/data';
+import { textos } from '../../lib/textos';
+
+export const getStaticPaths = () =>
+  idiomas.flatMap((lang) =>
+    ([...claves, 'archivo'] as const).map((clave) => ({ params: { lang, pagina: tramos[clave][lang] }, props: { clave } })));
+const lang = Astro.params.lang as Idioma;
+const { clave } = Astro.props;
+const t = textos[lang];
+// Las más nuevas; las demás están en el archivo.
+const notas = clave === 'archivo' ? [] : deSeccion(clave);
+const recientes = notas.slice(0, 30);
+const nombre = clave === 'archivo' ? t.archivo : t.secciones[clave];
+---
+<Page lang={lang} rutas={pagina(clave)} titulo={nombre} descripcion={clave === 'archivo' ? t.sobreArchivo : t.sobreSeccion(nombre)}>
+  <div class="pagina">
+    <h1>{nombre}</h1>
+    {clave === 'archivo' && <p class="bajada">{t.sobreArchivo}</p>}
+    {!(clave === 'archivo' ? ediciones : notas).length && <p class="bajada">{t.vacio}</p>}
+  </div>
+  {clave !== 'archivo' && <ArticleFeed notas={recientes} lang={lang} conDia />}
+  {notas.length > recientes.length && <a class="seguir" href={pagina('archivo')[lang]}>{t.verArchivo} <span aria-hidden="true">→</span></a>}
+  {clave === 'archivo' && ediciones.map((e, i) => (
+    <>
+      {e.edicion.slice(0, 7) !== ediciones[i - 1]?.edicion.slice(0, 7) && <h2 class="ui mes">{t.mes(e.edicion)}</h2>}
+      <article>
+        <h3><a class="titular" href={deEdicion(e)[lang]}>{t.larga(e.edicion)}</a></h3>
+        <p class="bajada">{(partes(e).principal ?? e.notas[0])[lang].titulo}</p>
+        <p class="firma">{t.numero(e.numero)} · {t.notas(e.notas.length)}</p>
+      </article>
+    </>
+  ))}
+</Page>
+<style>
+  .mes { padding-top: 1.5rem; font-size: 0.8125rem; font-weight: 600; color: var(--acento); }
+  article { padding-block: 1.25rem; border-bottom: var(--fina); }
+  h3 { font-size: 1.375rem; }
+  .bajada { font-size: 1.0625rem; margin-top: 0.4rem; }
+  .firma { margin-top: 0.4rem; }
+</style>

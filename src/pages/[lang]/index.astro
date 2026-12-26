@@ -1,0 +1,11 @@
+---
+import Edicion from '../../components/Edicion.astro';
+import Page from '../../layouts/Page.astro';
+import { ediciones, idiomas, portada, type Idioma } from '../../lib/data';
+import { textos } from '../../lib/textos';
+export const getStaticPaths = () => idiomas.map((lang) => ({ params: { lang } }));
+const lang = Astro.params.lang as Idioma;
+---
+<Page lang={lang} rutas={portada}>
+  {ediciones[0] ? <Edicion edicion={ediciones[0]} lang={lang} /> : <p class="pagina">{textos[lang].vacio}</p>}
+</Page>

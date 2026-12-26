@@ -1,0 +1,21 @@
+---
+// Entrada: la única página que redirige, y solo con JavaScript. Sin él quedan los dos enlaces.
+import { NOMBRE, portada, url } from '../lib/data';
+import { textos } from '../lib/textos';
+import Base from '../layouts/Base.astro';
+const { es, en } = textos;
+---
+<Base lang="en" titulo={NOMBRE} descripcion={`${en.descripcion} ${es.descripcion}`} rutas={portada} canonica={url()} defecto={url()}>
+  <main class="columna entrada">
+    <h1>{NOMBRE}</h1>
+    <div>
+      <p>{en.descripcion}</p>
+      <a class="seguir" href={portada.en} hreflang="en" data-idioma="en">Read in English</a>
+    </div>
+    <div lang="es">
+      <p>{es.descripcion}</p>
+      <a class="seguir" href={portada.es} hreflang="es" data-idioma="es">Leer en español</a>
+    </div>
+  </main>
+  <script>import '../lib/entrada';</script>
+</Base>

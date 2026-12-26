@@ -1,0 +1,55 @@
+---
+// La franja de siempre con etiquetas de TradingView («ticker tags»): el diseño es nuestro y cada valor,
+// suyo. La atribución es obligatoria y va siempre visible. Carga código y datos de sus servidores.
+import type { Idioma } from '../lib/data';
+import { textos } from '../lib/textos';
+interface Props { lang: Idioma }
+const { lang } = Astro.props;
+const t = textos[lang];
+const valores = [
+  ['NVIDIA', 'NASDAQ:NVDA'], ['MICRON', 'NASDAQ:MU'], ['TSMC', 'NYSE:TSM'], ['GOOGLE', 'NASDAQ:GOOGL'],
+  ['AMAZON', 'NASDAQ:AMZN'], ['ANTHROPIC', 'NASDAQ:ANT'], ['S&P 500', 'FOREXCOM:SPXUSD'], ['NASDAQ 100', 'FOREXCOM:NSXUSD'],
+];
+---
+<section class="ticker" aria-label={t.mercados}>
+  <p class="aviso"><a href={`https://${lang === 'es' ? 'es' : 'www'}.tradingview.com/`} rel="noopener" aria-label={t.datosDe}>TradingView</a></p>
+  <div class="cinta" tabindex="0" role="group" aria-label={t.variacion}>
+    {[false, true].map((copia) => (
+      <ul aria-hidden={copia ? 'true' : undefined} class:list={{ copia }}>
+        {valores.map(([nombre, simbolo]) => (
+          <li><tv-ticker-tag symbol={simbolo} preserve-text hide-background size="small" theme="light">{nombre}</tv-ticker-tag></li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</section>
+<script is:inline type="module" src={`https://widgets.tradingview-widget.com/w/${lang}/tv-ticker-tag.js`}></script>
+<style>
+  .ticker {
+    position: sticky; top: 0; z-index: 5; display: flex; align-items: center; height: 38px; color-scheme: light;
+    background: var(--papel-ticker); backdrop-filter: blur(6px); border-bottom: var(--fina);
+    --tv-widget-background-color: #ede6da;
+    --tv-widget-text-color: #1c1917;
+    --tv-widget-positive-color: #166534;
+    --tv-widget-negative-color: #991b1b;
+    --tv-widget-font-family: var(--fuente-ui);
+  }
+  /* 13px es la letra más pequeña que admiten sus normas de atribución. */
+  .aviso { flex: none; padding-inline: var(--margen) 0.5rem; font: 400 13px/1 var(--fuente-ui); letter-spacing: -0.01em; color: var(--tinta-suave); }
+  .aviso a { text-decoration: none; }
+  .aviso a:hover { text-decoration: underline; }
+  .cinta { flex: 1; min-width: 0; height: 100%; display: flex; overflow-x: auto; scrollbar-width: none; }
+  .cinta::-webkit-scrollbar { display: none; }
+  .cinta:focus-visible { outline-offset: -3px; }
+  ul { flex: none; min-width: 100%; display: flex; align-items: center; justify-content: space-around; list-style: none; }
+  .copia { display: none; }
+  @media (max-width: 639px) { .ticker { height: 32px; } .aviso { padding-left: 0.75rem; } }
+  li { padding-inline: 0.75rem; white-space: nowrap; font: 600 0.75rem/1 var(--fuente-ui); }
+  @media (hover: hover) and (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+    .cinta { overflow: hidden; }
+    .copia { display: flex; }
+    ul { animation: pasar 70s linear infinite; }
+    .cinta:hover ul, .cinta:focus-within ul { animation-play-state: paused; }
+  }
+  @keyframes pasar { to { transform: translateX(-100%); } }
+</style>

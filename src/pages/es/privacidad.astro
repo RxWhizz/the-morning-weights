@@ -1,0 +1,21 @@
+---
+import Page from '../../layouts/Page.astro';
+import { pagina } from '../../lib/data';
+---
+<Page lang="es" rutas={pagina('privacidad')} titulo="Privacidad" descripcion="Qué guarda tu navegador, qué recibe TradingView por la cinta de mercados y qué registra GitHub.">
+  <div class="pagina prosa">
+    <h1>Privacidad</h1>
+    <p>The Morning Weights no tiene cuentas, no usa cookies y no mide tus visitas. Hay dos empresas que sí reciben datos cuando abres una página: TradingView y GitHub.</p>
+
+    <h2>El idioma</h2>
+    <p>La página de entrada elige el idioma con la zona horaria de tu navegador. Ese cálculo se hace en tu equipo y no se envía. Si cambias de idioma con el enlace, tu navegador guarda esa elección, «es» o «en», para la próxima vez. No guardamos nada más, y puedes borrarlo con los datos del sitio en tu navegador.</p>
+
+    <h2>La cinta de mercados</h2>
+    <p>La cinta carga código, logotipos y datos desde los servidores de TradingView en todas las páginas, salvo la de entrada y la de error. Al hacerlo, TradingView recibe tu dirección IP, los datos habituales de tu navegador y la página que estás viendo.</p>
+    <p>En una parte de las visitas, la cinta le envía además una medición de uso: la dirección de la página, el idioma del navegador y el tamaño de la pantalla y de la ventana, con un identificador que cambia en cada carga.</p>
+    <p>El 25 de diciembre de 2026 comprobamos que la cinta no deja cookies ni otros datos guardados en tu navegador. Si pulsas en ella y abres la web de TradingView, esa web sí usa cookies propias y de Google. Se aplica la <a href="https://www.tradingview.com/privacy-policy/">política de privacidad de TradingView</a>.</p>
+
+    <h2>El alojamiento</h2>
+    <p>La web está alojada en GitHub Pages. GitHub <a href="https://docs.github.com/es/pages/getting-started-with-github-pages/what-is-github-pages">registra la dirección IP</a> de quien la visita por motivos de seguridad. Las tipografías se sirven desde aquí, no desde otra empresa.</p>
+  </div>
+</Page>

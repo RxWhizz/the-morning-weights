@@ -1,0 +1,29 @@
+---
+import Edicion from '../../../components/Edicion.astro';
+import Page from '../../../layouts/Page.astro';
+import { breve, deEdicion, ediciones, idiomas, pagina, partes, type Idioma } from '../../../lib/data';
+import { textos } from '../../../lib/textos';
+
+export const getStaticPaths = () =>
+  idiomas.flatMap((lang) =>
+    ediciones.map((e, i) => ({ params: { lang, edicion: e.edicion }, props: { e, siguiente: ediciones[i - 1], anterior: ediciones[i + 1] } })));
+const lang = Astro.params.lang as Idioma;
+const { e, siguiente, anterior } = Astro.props;
+const t = textos[lang];
+const titulo = t.edicionDel(t.larga(e.edicion));
+---
+<Page
+  lang={lang} rutas={deEdicion(e)} edicion={e} titulo={titulo} migas={[[t.archivo, pagina('archivo')[lang]]]}
+  descripcion={breve((partes(e).principal ?? e.notas[0])[lang].esencial)}
+>
+  <h1>{titulo}</h1>
+  <Edicion edicion={e} lang={lang} />
+  <nav aria-label={t.archivo}>
+    {anterior && <a class="seguir" href={deEdicion(anterior)[lang]} rel="prev"><span aria-hidden="true">←</span> {t.anterior}</a>}
+    {siguiente && <a class="seguir" href={deEdicion(siguiente)[lang]} rel="next">{t.siguiente} <span aria-hidden="true">→</span></a>}
+  </nav>
+</Page>
+<style>
+  h1 { padding-top: 2rem; font-size: var(--t-titular); }
+  nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-block: 1rem; }
+</style>

@@ -1,0 +1,59 @@
+@import './tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--papel); scroll-padding-top: 56px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--tinta); background: var(--papel) url('../assets/papel.svg');
+  font: 400 var(--t-texto)/1.65 var(--fuente-texto); overflow-wrap: break-word;
+}
+h1, h2, h3, p, ul, figure, blockquote { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--fuente-titular); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--acento); }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; }
+sub { font-size: 0.7em; line-height: 0; }
+img, svg { display: block; }
+
+.columna { max-width: calc(var(--columna) + 2 * var(--margen)); margin-inline: auto; padding-inline: var(--margen); }
+.ui { font: 500 var(--t-ui)/1.5 var(--fuente-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-suave); }
+.categoria { color: var(--acento); font-weight: 600; }
+.bajada { color: var(--tinta-suave); font-size: var(--t-bajada); line-height: 1.5; }
+.firma { font: 400 0.875rem/1.5 var(--fuente-ui); color: var(--tinta-suave); }
+
+/* El subrayado de los titulares aparece sin mover nada. */
+.titular { text-decoration: underline transparent; text-decoration-thickness: 1px; text-underline-offset: 0.14em; }
+.titular:hover, .titular:focus-visible { color: inherit; text-decoration-color: currentColor; }
+.seguir { display: inline-block; padding-block: 0.5rem; font: 500 0.9375rem/1.5 var(--fuente-ui); color: var(--acento); text-decoration-color: transparent; }
+.seguir:hover { text-decoration-color: currentColor; }
+
+.destacado { margin-top: 1.25rem; padding-left: 1.25rem; border-left: 2px solid var(--acento); }
+.destacado p { font: italic 400 1.1875rem/1.45 var(--fuente-titular); }
+.destacado .dato { font-style: normal; }
+.dato strong { font: 500 1.125rem/1.4 var(--fuente-cifras); font-variant-numeric: tabular-nums; margin-right: 0.35em; }
+
+.capitular::first-letter {
+  float: left; font-family: var(--fuente-titular); font-weight: 500; font-size: 3.55em; line-height: 0.78;
+  padding: 0.07em 0.08em 0 0; color: var(--tinta);
+}
+.pagina { padding-block: 2.5rem 1rem; }
+.pagina > h1 { font-size: var(--t-principal); }
+.pagina > .bajada { margin-top: 0.75rem; }
+.prosa > * + * { margin-top: 1.25rem; }
+.prosa h2 { font-size: 1.5rem; margin-top: 2.25rem; }
+
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 1rem; top: 3rem; z-index: 9; background: var(--papel); padding: 0.5rem 1rem; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .titular, .seguir { transition: text-decoration-color 0.2s ease; }
+}
+
+/* Entrada y 404: sin cinta ni pie, solo el nombre y los dos idiomas. */
+.entrada { padding-block: 4rem; text-align: center; }
+.entrada > :is(h1, .nombre):first-child { padding-bottom: 1rem; border-bottom: 3px double var(--linea); font: 400 var(--t-cabecera)/1 var(--fuente-cabecera); letter-spacing: 0; white-space: nowrap; }
+.entrada .nombre a { text-decoration: none; }
+.entrada h1.ui { margin-top: 2rem; }
+.entrada div { margin-top: 2rem; }
+.entrada h2 { margin-bottom: 0.75rem; font-size: var(--t-titular); }

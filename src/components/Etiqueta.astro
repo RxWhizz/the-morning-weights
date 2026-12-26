@@ -1,0 +1,10 @@
+---
+import { minutos, pagina, type Idioma, type Nota } from '../lib/data';
+import { textos } from '../lib/textos';
+interface Props { nota: Nota; lang: Idioma; tiempo?: boolean; conDia?: boolean }
+const { nota: n, lang, tiempo = true, conDia } = Astro.props;
+const t = textos[lang];
+const dia = n.fecha ?? (conDia ? n.edicion : null);
+---
+<p class="ui"><a class="categoria" href={pagina(n.seccion)[lang]}>{t.secciones[n.seccion]}</a>{dia && <> · <time datetime={dia}>{t.corta(dia)}</time></>}{tiempo && <span> · {t.lectura(minutos(n, lang))}</span>}</p>
+<style>a { text-decoration: none; } a:hover { text-decoration: underline; }</style>

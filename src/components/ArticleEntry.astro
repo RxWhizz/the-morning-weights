@@ -1,0 +1,20 @@
+---
+import { deNota, type Idioma, type Nota } from '../lib/data';
+import Destacado from './Destacado.astro';
+import Etiqueta from './Etiqueta.astro';
+/** `conDia`: en una lista de varias ediciones, toda nota lleva fecha. */
+interface Props { nota: Nota; lang: Idioma; conDia?: boolean }
+const { nota: n, lang, conDia } = Astro.props;
+const t = n[lang];
+---
+<article>
+  <Etiqueta nota={n} lang={lang} conDia={conDia} />
+  <h2><a class="titular" href={deNota(n)[lang]}>{t.titulo}</a></h2>
+  <p class="bajada">{t.bajada}</p>
+  <Destacado dato={t.dato} />
+</article>
+<style>
+  article { padding-block: var(--ritmo); border-bottom: var(--fina); }
+  h2 { margin: 0.6rem 0 0.7rem; font-size: var(--t-titular); line-height: 1.15; }
+  .bajada { font-size: 1.0625rem; line-height: 1.6; }
+</style>

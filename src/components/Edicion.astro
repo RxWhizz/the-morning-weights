@@ -1,0 +1,27 @@
+---
+// Una edición entera: abre la portada y es la página de cada día en el archivo.
+import { partes, type Edicion, type Idioma } from '../lib/data';
+import { textos } from '../lib/textos';
+import ArticleFeed from './ArticleFeed.astro';
+import Essentials from './Essentials.astro';
+import LeadStory from './LeadStory.astro';
+interface Props { edicion: Edicion; lang: Idioma }
+const { edicion, lang } = Astro.props;
+const { principal, resto, descubrimientos } = partes(edicion);
+---
+{principal && (
+  <>
+    <Essentials notas={[principal, ...resto]} lang={lang} />
+    <LeadStory nota={principal} lang={lang} />
+    <ArticleFeed notas={resto} lang={lang} />
+  </>
+)}
+{descubrimientos.length > 0 && (
+  <>
+    <h2 class="ui bloque">{textos[lang].descubrimientos}</h2>
+    <ArticleFeed notas={descubrimientos} lang={lang} />
+  </>
+)}
+<style>
+  .bloque { padding-block: 2.5rem 0; font-size: 0.8125rem; font-weight: 600; color: var(--acento); }
+</style>

@@ -1,0 +1,7 @@
+---
+import type { Idioma, Nota } from '../lib/data';
+import ArticleEntry from './ArticleEntry.astro';
+interface Props { notas: Nota[]; lang: Idioma; conDia?: boolean }
+const { notas, ...resto } = Astro.props;
+---
+{notas.map((nota) => <ArticleEntry nota={nota} {...resto} />)}

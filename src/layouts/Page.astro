@@ -1,0 +1,39 @@
+---
+import Footer from '../components/Footer.astro';
+import Masthead from '../components/Masthead.astro';
+import TradingViewTicker from '../components/TradingViewTicker.astro';
+import { ediciones, NOMBRE, portada, url, type Edicion, type Idioma, type Par } from '../lib/data';
+import { textos } from '../lib/textos';
+import Base from './Base.astro';
+
+/** `migas`: las páginas por encima de esta, que Google enseña en lugar de la dirección. Sin `titulo` es la portada. */
+interface Props { lang: Idioma; rutas: Par; titulo?: string; descripcion?: string; edicion?: Edicion; migas?: [nombre: string, ruta: string][] }
+const { lang, rutas, titulo, edicion = ediciones[0], migas = [] } = Astro.props;
+const t = textos[lang];
+const { descripcion = t.descripcion } = Astro.props;
+const json = titulo && JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [[t.portada, portada[lang]], ...migas, [titulo]].map(([name, ruta], i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name,
+    ...(ruta !== undefined && { item: new URL(ruta, Astro.site).href }),
+  })),
+}).replaceAll('<', '\\u003c');
+---
+<Base
+  lang={lang} rutas={rutas} descripcion={descripcion} cinta
+  titulo={titulo ? `${titulo} | ${NOMBRE}` : NOMBRE} tituloCorto={titulo ?? NOMBRE}
+  defecto={titulo ? undefined : url()}
+>
+  <Fragment slot="cabeza">
+    <link rel="alternate" type="application/rss+xml" title={NOMBRE} href={url(`${lang}/rss.xml`)} />
+    {json && <script is:inline type="application/ld+json" set:html={json} />}
+  </Fragment>
+  <a class="saltar" href="#contenido">{t.saltar}</a>
+  <TradingViewTicker lang={lang} />
+  <Masthead lang={lang} rutas={rutas} edicion={edicion} titular={!titulo} />
+  <main id="contenido" class="columna"><slot /></main>
+  <Footer lang={lang} />
+</Base>

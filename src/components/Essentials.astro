@@ -1,0 +1,23 @@
+---
+// Abre la portada: la edición en una frase por nota.
+import { deNota, type Idioma, type Nota } from '../lib/data';
+import { textos } from '../lib/textos';
+interface Props { notas: Nota[]; lang: Idioma }
+const { notas, lang } = Astro.props;
+---
+<section aria-labelledby="esencial">
+  <h2 id="esencial" class="ui">{textos[lang].esencial}</h2>
+  <ol>
+    {notas.map((n) => (
+      <li><a class="titular" href={deNota(n)[lang]}>{n[lang].esencial}</a></li>
+    ))}
+  </ol>
+</section>
+<style>
+  section { padding-block: 1.75rem 2rem; border-bottom: var(--fina); }
+  h2 { font-size: 0.8125rem; font-weight: 600; color: var(--acento); }
+  ol { margin: 1rem 0 0; padding: 0; list-style: none; counter-reset: nota; }
+  li { position: relative; padding-left: 2.25rem; font-size: 1.125rem; line-height: 1.45; text-wrap: pretty; counter-increment: nota; }
+  li + li { margin-top: 0.65rem; }
+  li::before { content: counter(nota); position: absolute; left: 0; font: 500 1.375rem/1.2 var(--fuente-titular); color: var(--acento); }
+</style>

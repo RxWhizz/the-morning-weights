@@ -1,0 +1,32 @@
+---
+// GitHub Pages sirve este archivo para cualquier dirección que no exista, en los dos idiomas.
+// Con JavaScript queda solo el de la dirección pedida, que no cambia.
+import { idiomas, NOMBRE, pagina, portada, url } from '../lib/data';
+import Base from '../layouts/Base.astro';
+const texto = {
+  en: { titulo: 'This page does not exist', antes: 'The address may be misspelled. Go back to the ', portada: 'front page', entre: ' or look in the ', archivo: 'archive' },
+  es: { titulo: 'Esta página no existe', antes: 'Puede que la dirección esté mal escrita. Vuelve a la ', portada: 'portada', entre: ' o mira el ', archivo: 'archivo' },
+};
+---
+<Base lang="en" titulo={`404 | ${NOMBRE}`} descripcion={texto.en.titulo} indexar={false}>
+  <main class="columna entrada">
+    <p class="nombre"><a href={url()}>{NOMBRE}</a></p>
+    <h1 class="ui">404</h1>
+    {idiomas.toReversed().map((lang) => {
+      const t = texto[lang];
+      return (
+        <div lang={lang} data-version={lang}>
+          <h2>{t.titulo}</h2>
+          <p>{t.antes}<a href={portada[lang]}>{t.portada}</a>{t.entre}<a href={pagina('archivo')[lang]}>{t.archivo}</a>.</p>
+        </div>
+      );
+    })}
+  </main>
+  <script>
+    const tramo = location.pathname.split('/').find((t) => t === 'es' || t === 'en');
+    if (tramo) {
+      document.documentElement.lang = tramo;
+      for (const v of document.querySelectorAll<HTMLElement>('[data-version]')) v.hidden = v.dataset.version !== tramo;
+    }
+  </script>
+</Base>

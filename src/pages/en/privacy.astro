@@ -1,0 +1,21 @@
+---
+import Page from '../../layouts/Page.astro';
+import { pagina } from '../../lib/data';
+---
+<Page lang="en" rutas={pagina('privacidad')} titulo="Privacy" descripcion="What your browser stores, what TradingView receives through the market strip and what GitHub logs.">
+  <div class="pagina prosa">
+    <h1>Privacy</h1>
+    <p>The Morning Weights has no accounts, uses no cookies and does not measure your visits. Two companies do receive data when you open a page: TradingView and GitHub.</p>
+
+    <h2>Language</h2>
+    <p>The entry page picks a language from your browser’s time zone. This happens on your device and nothing is sent. If you switch languages with the link, your browser stores that choice, “es” or “en”, for next time. We store nothing else, and you can remove it by clearing this site’s data in your browser.</p>
+
+    <h2>The market strip</h2>
+    <p>The strip loads code, logos and data from TradingView’s servers on every page except the entry and error pages. When it does, TradingView receives your IP address, the usual details about your browser and the page you are viewing.</p>
+    <p>On some visits the strip also sends TradingView a usage measurement: the page address, your browser’s language and the size of your screen and window, with an identifier that changes on every load.</p>
+    <p>On December 25, 2026 we checked that the strip leaves no cookies or other stored data in your browser. If you click it and open TradingView’s website, that site does use its own cookies and Google’s. <a href="https://www.tradingview.com/privacy-policy/">TradingView’s privacy policy</a> applies.</p>
+
+    <h2>Hosting</h2>
+    <p>The site is hosted on GitHub Pages. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitors’ IP addresses</a> for security. Fonts are served from this site, not from another company.</p>
+  </div>
+</Page>

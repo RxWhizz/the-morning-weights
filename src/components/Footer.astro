@@ -1,0 +1,37 @@
+---
+import { claves, ediciones, NOMBRE, pagina, url, type Idioma } from '../lib/data';
+import { textos } from '../lib/textos';
+interface Props { lang: Idioma }
+const { lang } = Astro.props;
+const t = textos[lang];
+const ano = ediciones[0]?.edicion.slice(0, 4) ?? new Date().getUTCFullYear();
+---
+<footer>
+  <div class="columna">
+    <nav aria-label={t.navSecciones}>
+      <ul>
+        {claves.map((s) => <li><a href={pagina(s)[lang]}>{t.secciones[s]}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label={t.navSitio}>
+      <ul>
+        <li><a href={pagina('acerca')[lang]}>{t.acerca}</a></li>
+        <li><a href={pagina('archivo')[lang]}>{t.archivo}</a></li>
+        <li><a href={pagina('privacidad')[lang]}>{t.privacidad}</a></li>
+        <li><a href={url(`${lang}/rss.xml`)}>RSS</a></li>
+      </ul>
+    </nav>
+    <p>© {ano} {NOMBRE}. {t.pie}</p>
+    <p class="colofon">{t.colofon}</p>
+  </div>
+</footer>
+<style>
+  footer { font: 400 0.875rem/1.6 var(--fuente-ui); color: var(--tinta-suave); }
+  .columna > :first-child { padding-top: 1.25rem; border-top: var(--fina); }
+  .columna { padding-bottom: 3rem; }
+  ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; }
+  li a { display: inline-block; padding-block: 0.5rem; color: var(--tinta); text-decoration-color: transparent; }
+  li a:hover { text-decoration-color: currentColor; }
+  p { margin-top: 0.75rem; }
+  .colofon { font: italic 400 0.9375rem/1.5 var(--fuente-titular); }
+</style>

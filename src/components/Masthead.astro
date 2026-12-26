@@ -1,0 +1,36 @@
+---
+import { deEdicion, idiomas, NOMBRE, pagina, portada, type Edicion, type Idioma, type Par } from '../lib/data';
+import { textos } from '../lib/textos';
+/** `rutas`: esta misma página en cada idioma. `titular`: el nombre del periódico es el título de la página. */
+interface Props { lang: Idioma; rutas: Par; edicion?: Edicion; titular?: boolean }
+const { lang, rutas, edicion, titular = false } = Astro.props;
+const t = textos[lang];
+const otro = idiomas.find((i) => i !== lang)!;
+const Titulo = titular ? 'h1' : 'p';
+---
+<header>
+  <div class="meta ui">
+    {edicion && <p><a href={deEdicion(edicion)[lang]}>{t.numero(edicion.numero)} · <time datetime={edicion.edicion}>{t.larga(edicion.edicion)}</time></a></p>}
+    <p class="accesos">
+      <a href={pagina('archivo')[lang]}>{t.archivo}</a>
+      <a href={rutas[otro]} lang={otro} hreflang={otro} data-idioma={otro}>{textos[otro].idioma}</a>
+    </p>
+  </div>
+  <Titulo class="nombre"><a href={portada[lang]}>{NOMBRE}</a></Titulo>
+</header>
+<script>import '../lib/recordar';</script>
+<style>
+  header { max-width: calc(var(--cabecera) + 2 * var(--margen)); margin-inline: auto; padding: 0.875rem var(--margen) 0; text-align: center; }
+  .meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 1.25rem; padding-block: 0.125rem; border-block: var(--fina); font-size: 0.6875rem; letter-spacing: 0.06em; }
+  .meta a { display: inline-block; padding-block: 0.3rem; text-decoration: none; }
+  .meta a:hover { text-decoration: underline; }
+  .accesos { display: flex; gap: 1.25rem; }
+  .nombre { margin-top: 0.875rem; padding-bottom: 1rem; border-bottom: 3px double var(--linea); font: 400 var(--t-cabecera)/1 var(--fuente-cabecera); }
+  .nombre a { text-decoration: none; white-space: nowrap; }
+  .nombre a:hover { color: inherit; }
+  @media (min-width: 860px) {
+    /* dos lados iguales: la fecha queda en el centro exacto */
+    .meta::before, .accesos { content: ''; flex: 1; }
+    .accesos { justify-content: flex-end; }
+  }
+</style>

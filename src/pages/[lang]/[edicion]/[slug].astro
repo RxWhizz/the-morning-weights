@@ -1,0 +1,59 @@
+---
+import Destacado from '../../../components/Destacado.astro';
+import Etiqueta from '../../../components/Etiqueta.astro';
+import Page from '../../../layouts/Page.astro';
+import { breve, deEdicion, deNota, ediciones, idiomas, minutos, type Idioma } from '../../../lib/data';
+import { textos } from '../../../lib/textos';
+
+export const getStaticPaths = () =>
+  idiomas.flatMap((lang) =>
+    ediciones.flatMap((e) => e.notas.map((n) => ({ params: { lang, edicion: e.edicion, slug: n[lang].slug }, props: { e, n } }))));
+const lang = Astro.params.lang as Idioma;
+const { e, n } = Astro.props;
+const t = textos[lang];
+const nota = n[lang];
+const primero = nota.cuerpo.findIndex((b) => b.p);
+---
+<Page
+  lang={lang} rutas={deNota(n)} edicion={e} titulo={nota.titulo} descripcion={breve(nota.bajada)}
+  migas={[[t.edicionDel(t.larga(e.edicion)), deEdicion(e)[lang]]]}
+>
+  <article class="pagina">
+    <Etiqueta nota={n} lang={lang} tiempo={false} />
+    <h1>{nota.titulo}</h1>
+    <p class="bajada">{nota.bajada}</p>
+    <p class="firma">{t.firma} · <time datetime={e.edicion}>{t.larga(e.edicion)}</time> · {t.lectura(minutos(n, lang))}</p>
+    <Destacado dato={nota.dato} />
+    <div class="prosa">
+      {nota.cuerpo.map((b, i) => b.h ? <h2>{b.h}</h2> : <p class:list={{ capitular: i === primero }}>{b.p}</p>)}
+    </div>
+    <aside>
+      {n.aviso_anthropic && <p class="conflicto">{t.conflicto}</p>}
+      {n.paper && (
+        <>
+          <p class="ui">{t.fuente}</p>
+          <p><cite lang="en">{n.paper.titulo}</cite>{t.autores(n.paper.autores)}</p>
+          <p><a href={n.paper.url}>{t.leerPaper}</a></p>
+          <p class="firma">{t.notaPaper}</p>
+        </>
+      )}
+      {!n.paper && (
+        <>
+          <p class="ui">{n.fuentes.length === 1 ? t.fuente : t.fuentes}</p>
+          <ul>{n.fuentes.map((f) => <li><a href={f.url}>{f.nombre}</a></li>)}</ul>
+          <p class="firma">{t.notaFuentes}{n.seccion === 'mercados' && ` ${t.noInversion}`}</p>
+        </>
+      )}
+    </aside>
+  </article>
+</Page>
+<style>
+  article h1 { margin: 0.75rem 0 1rem; }
+  .firma { margin-top: 1rem; }
+  .prosa { margin-top: 2rem; }
+  aside { margin-top: 2.5rem; padding-block: 1.25rem 2rem; border-top: var(--fina); font-size: 1rem; }
+  .conflicto { padding-left: 1.25rem; border-left: 2px solid var(--acento); margin-bottom: 1.25rem; }
+  aside p + p { margin-top: 0.5rem; }
+  aside ul { margin-top: 0.4rem; list-style: none; }
+  aside li a { display: inline-block; padding-block: 0.2rem; }
+</style>

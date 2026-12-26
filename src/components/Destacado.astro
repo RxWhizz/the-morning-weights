@@ -1,0 +1,5 @@
+---
+interface Props { dato?: { valor: string; texto: string } | null }
+const { dato } = Astro.props;
+---
+{dato && <div class="destacado"><p class="dato"><strong>{dato.valor}</strong> {dato.texto}</p></div>}

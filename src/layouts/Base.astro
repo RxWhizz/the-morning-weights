@@ -1,0 +1,51 @@
+---
+import { Font } from 'astro:assets';
+import '../styles/base.css';
+import { NOMBRE, url, vivo, type Idioma, type Par } from '../lib/data';
+import { textos } from '../lib/textos';
+
+/** `rutas`: esta página en cada idioma; sin ellas no se anuncia ninguna versión. `cinta`: permite cargar TradingView. */
+interface Props {
+  lang: Idioma; titulo: string; tituloCorto?: string; descripcion: string;
+  rutas?: Par; canonica?: string; defecto?: string; indexar?: boolean; cinta?: boolean;
+}
+const { lang, titulo, tituloCorto = titulo, descripcion, rutas, canonica = rutas?.[lang], defecto = rutas?.en, indexar = true, cinta = false } = Astro.props;
+const absoluta = (ruta: string) => new URL(ruta, Astro.site).href;
+const tv = cinta ? ' https://*.tradingview-widget.com https://*.tradingview.com' : '';
+const politica = `default-src 'none'; script-src 'self'${tv}; style-src 'self' 'unsafe-inline'; font-src 'self'${tv}; img-src 'self'${tv}; ${tv && `frame-src${tv}; connect-src${tv} wss://*.tradingview.com wss://*.tradingview-widget.com; `}base-uri 'none'; form-action 'none'`;
+const normal = [{ style: 'normal' as const }];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content={politica} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    {!(vivo && indexar) && <meta name="robots" content="noindex" />}
+    {canonica && <link rel="canonical" href={absoluta(canonica)} />}
+    {rutas && (
+      <>
+        <link rel="alternate" hreflang="es" href={absoluta(rutas.es)} />
+        <link rel="alternate" hreflang="en" href={absoluta(rutas.en)} />
+        <link rel="alternate" hreflang="x-default" href={absoluta(defecto!)} />
+      </>
+    )}
+    <meta property="og:title" content={tituloCorto} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:site_name" content={NOMBRE} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={textos[lang].local} />
+    {canonica && <meta property="og:url" content={absoluta(canonica)} />}
+    <meta name="theme-color" content="#f4efe6" />
+    <link rel="icon" type="image/svg+xml" href={url('icono.svg')} />
+    <slot name="cabeza" />
+    <Font cssVariable="--fuente-cabecera" preload />
+    <Font cssVariable="--fuente-titular" preload={normal} />
+    <Font cssVariable="--fuente-texto" preload={normal} />
+    <Font cssVariable="--fuente-ui" preload />
+    <Font cssVariable="--fuente-cifras" preload />
+  </head>
+  <body><slot /></body>
+</html>
