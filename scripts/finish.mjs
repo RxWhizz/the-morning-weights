@@ -82,7 +82,9 @@ for (const [dia, lista] of porDia)
     for (const lang of ['es', 'en']) {
       const f = archivo(direccion(dia, n, lang));
       if (!f) { falla(`no tiene página en «${lang}»`); continue; }
-      const bloque = readFileSync(f, 'utf8').match(/<nav aria-labelledby="antes"[\s\S]*?<\/nav>/)?.[0] ?? '';
+      const pagina = readFileSync(f, 'utf8');
+      if ((pagina.match(/class="correccion"/g) ?? []).length !== (n.correcciones ?? []).length) falla(`no enseña sus correcciones en «${lang}»`);
+      const bloque = pagina.match(/<nav aria-labelledby="antes"[\s\S]*?<\/nav>/)?.[0] ?? '';
       const enlaces = [...bloque.matchAll(/ href="([^"]+)"/g)].map((m) => m[1]);
       if (enlaces.join() !== antes.map(([d, otra]) => direccion(d, otra, lang)).join()) falla(`no enlaza bien sus relacionadas en «${lang}»`);
     }

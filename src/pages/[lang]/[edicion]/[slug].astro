@@ -24,6 +24,7 @@ const primero = nota.cuerpo.findIndex((b) => b.p);
     <h1>{sinPartir(nota.titulo)}</h1>
     <p class="bajada">{nota.bajada}</p>
     <p class="firma">{t.firma} · <time datetime={e.edicion}>{t.larga(e.edicion)}</time> · {t.lectura(minutos(n, lang))}</p>
+    {n.correcciones?.map((c) => <p class="correccion"><strong>{t.correccion(t.larga(c.fecha))}</strong> {c[lang]}</p>)}
     <Destacado dato={nota.dato} />
     <div class="prosa">
       {nota.cuerpo.map((b, i) => b.h ? <h2>{b.h}</h2> : <p class:list={{ capitular: i === primero }}>{b.p}</p>)}
@@ -64,6 +65,7 @@ const primero = nota.cuerpo.findIndex((b) => b.p);
 <style>
   article h1 { margin: 0.75rem 0 1rem; }
   .firma { margin-top: 1rem; }
+  .correccion { margin-top: 1rem; padding-left: 1.25rem; border-left: 2px solid var(--acento); font-size: 1rem; }
   .prosa { margin-top: 2rem; }
   aside { margin-top: 2.5rem; padding-block: 1.25rem 2rem; border-top: var(--fina); font-size: 1rem; }
   .conflicto { padding-left: 1.25rem; border-left: 2px solid var(--acento); margin-bottom: 1.25rem; }

@@ -15,6 +15,8 @@ export interface Texto {
 }
 /** Una nota de una edición anterior. */
 export interface Relacionada { edicion: string; id: string }
+/** Un error ya corregido: qué estaba mal, en cada idioma. */
+export interface Correccion { fecha: string; es: string; en: string }
 export interface NotaCruda {
   id: string;
   seccion: Seccion;
@@ -28,6 +30,7 @@ export interface NotaCruda {
   paper: { titulo: string; autores: string[]; url: string } | null;
   /** Hasta tres. Si la web no tiene esa edición, no se enseña. */
   relacionadas?: Relacionada[] | null;
+  correcciones?: Correccion[] | null;
   es: Texto;
   en: Texto;
 }
@@ -82,6 +85,8 @@ export function errores(e: EdicionCruda, archivo: string): string[] {
     if (n.paper && !(texto(n.paper.titulo) && n.paper.autores?.length)) falla('el paper no tiene título o autores');
     for (const url of [...(n.fuentes ?? []).map((f) => f.url), ...(n.paper ? [n.paper.url] : [])])
       if (!enlaceWeb(url)) falla(`dirección incorrecta: ${url}`);
+    const fe = n.correcciones ?? [];
+    if (!Array.isArray(fe) || !fe.every((c) => esDia(c?.fecha) && texto(c.es) && texto(c.en))) falla('corrección incompleta');
     for (const motivo of erroresRelacionadas(n.relacionadas, e.edicion)) falla(motivo);
     for (const lang of idiomas) {
       const t = n[lang];

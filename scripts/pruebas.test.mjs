@@ -24,6 +24,8 @@ test('ciencia admite noticias con fuentes y papers', () => {
   assert.match(revisar([nota({ seccion: 'ciencia', fuentes: [] })]).join(), /sin fuentes ni paper/);
 });
 
+test('una nota puede llevar correcciones', () =>
+  assert.deepEqual(revisar([nota({ correcciones: [{ fecha: '2026-12-29', es: 'E', en: 'E' }] })]), []));
 const antes = (n) => ({ edicion: `2026-12-${n}`, id: 'x' });
 test('una nota admite de cero a tres relacionadas', () => {
   for (const relacionadas of [undefined, null, [], [antes(27)], [antes(25), antes(26), { edicion: '2026-12-26', id: 'y' }]])
@@ -45,6 +47,8 @@ const malas = {
   'relacionada vacía': [[nota({ relacionadas: [null] })], /relacionada incorrecta/],
   'relacionada con fecha imposible': [[nota({ relacionadas: [antes(32)] })], /relacionada incorrecta/],
   'relacionada del mismo día': [[nota({ relacionadas: [antes(28)] })], /no es de una edición anterior/],
+  'corrección sin inglés': [[nota({ correcciones: [{ fecha: '2026-12-29', es: 'E' }] })], /corrección incompleta/],
+  'corrección sin fecha': [[nota({ correcciones: [{ es: 'E', en: 'E' }] })], /corrección incompleta/],
   'relacionada repetida': [[nota({ relacionadas: [antes(27), antes(27)] })], /relacionada repetida/],
 };
 for (const [nombre, [notas, motivo]] of Object.entries(malas)) test(nombre, () => assert.match(revisar(notas).join(), motivo));
