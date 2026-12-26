@@ -47,7 +47,7 @@ const es = {
   fuentes: 'Fuentes',
   autores: (a: string[]) => `, de ${lista('es', a)}.`,
   leerPaper: 'Leer el paper en arXiv',
-  correccion: (dia: string) => `Corregido el ${dia}.`,
+  correccion: (dia: string) => `Corregido el ${dia.toLowerCase()}.`,
   antes: 'Antes en The Morning Weights',
   notaPaper: 'Este texto lo redactó una IA a partir del resumen publicado en arXiv, no del paper completo.',
   notaFuentes: 'Este texto lo redactó una IA a partir de las fuentes enlazadas.',
