@@ -1,5 +1,9 @@
 # The Morning Weights
 
+**Edición de prueba · Test edition**
+Ediciones públicas sin numeración oficial. Las páginas indican `noindex` y el mapa del sitio queda vacío.
+These public test editions have no official issue numbers. Pages carry `noindex` and the sitemap is empty.
+
 A short daily paper on AI models, open models, markets and science, in English and Spanish. Written by AI from original sources. / Periódico breve sobre modelos de IA, IA abierta, mercados y ciencia, en español y en inglés. Lo escribe una IA a partir de fuentes originales.
 
 https://rxwhizz.github.io/the-morning-weights/

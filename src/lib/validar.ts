@@ -34,7 +34,7 @@ export interface NotaCruda {
   es: Texto;
   en: Texto;
 }
-export interface EdicionCruda { edicion: string; notas: NotaCruda[] }
+export interface EdicionCruda { edicion: string; prueba?: boolean; notas: NotaCruda[] }
 
 /** Un aviso del panel de última hora. */
 export interface Aviso {

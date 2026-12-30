@@ -13,6 +13,7 @@ const fechas = (region: string) => ({
 const es = {
   ...fechas('es-ES'),
   idioma: 'Español',
+  prueba: 'Edición de prueba',
   local: 'es_ES',
   descripcion: 'Un periódico breve sobre modelos de IA, IA abierta, mercados y ciencia.',
   secciones: { modelos: 'Modelos', abierto: 'IA abierta', mercados: 'Mercados', ia: 'Investigación en IA', ciencia: 'Ciencia' } as Record<Seccion, string>,
@@ -42,7 +43,7 @@ const es = {
   privacidad: 'Privacidad',
   pie: 'Textos redactados con IA a partir de las fuentes enlazadas; pueden contener errores. No son consejos de inversión.',
   colofon: 'Compuesto en Manufacturing Consent, Newsreader, Source Serif, Inter y JetBrains Mono.',
-  conflicto: 'The Morning Weights redacta sus textos con modelos de Anthropic, que cotiza en bolsa.',
+  conflicto: 'The Morning Weights usa modelos de Anthropic para redactar parte de sus textos.',
   fuente: 'Fuente',
   fuentes: 'Fuentes',
   autores: (a: string[]) => `, de ${lista('es', a)}.`,
@@ -60,6 +61,7 @@ const es = {
 const en: typeof es = {
   ...fechas('en-US'),
   idioma: 'English',
+  prueba: 'Test edition',
   local: 'en_US',
   descripcion: 'A short daily paper on AI models, open models, markets and science.',
   secciones: { modelos: 'Models', abierto: 'Open models', mercados: 'Markets', ia: 'AI research', ciencia: 'Science' },
@@ -89,7 +91,7 @@ const en: typeof es = {
   privacidad: 'Privacy',
   pie: 'Written by AI from the linked sources; it can contain errors. Not investment advice.',
   colofon: 'Set in Manufacturing Consent, Newsreader, Source Serif, Inter and JetBrains Mono.',
-  conflicto: 'The Morning Weights writes its stories with models from Anthropic, a publicly traded company.',
+  conflicto: 'The Morning Weights uses Anthropic models to write some of its stories.',
   fuente: 'Source',
   fuentes: 'Sources',
   autores: (a) => `, by ${lista('en', a)}.`,

@@ -8,7 +8,7 @@ import { INCIDENCIAS, pagina } from '../../lib/data';
     <p>The Morning Weights is a short daily paper in English and Spanish. It opens with what is moving the day: new AI models, open models, news that affects the markets and, when there is one, a science or space story. Then come the discoveries: recent research in AI and science.</p>
 
     <h2>Who writes it</h2>
-    <p>The stories are written by models from Anthropic, in both languages. They work only from original sources, such as a company’s announcement, an agency’s press release or a regulatory filing, and every story links to its own. Discoveries are based on the abstract the authors publish on arXiv, not on the full paper.</p>
+    <p>We use Claude to write stories in both languages. If its quota runs out, we use ChatGPT and, as a last resort, a local model. They work only from original sources, such as a company’s announcement, an agency’s press release or a regulatory filing, and every story links to its own. Discoveries are based on the abstract the authors publish on arXiv, not on the full paper.</p>
 
     <h2>How it is checked</h2>
     <p>Before a story is published, a program checks that its figures appear in the source and that the quotes it relies on are word for word. A story that fails is not published.</p>
@@ -18,7 +18,7 @@ import { INCIDENCIAS, pagina } from '../../lib/data';
     <p>Tell us in the <a href={INCIDENCIAS}>GitHub issues</a>, with a link to the story and what is wrong. You need a GitHub account, and what you write there is public. When we correct a story, we say so in it, with the date and what was wrong.</p>
 
     <h2>Independence</h2>
-    <p>The Morning Weights is independent. None of the companies and organizations it mentions reviews or endorses it, including Anthropic, arXiv and TradingView. Because the stories are written with models from Anthropic, a publicly traded company, stories about that company say so.</p>
+    <p>The Morning Weights is independent. None of the companies and organizations it mentions reviews or endorses it, including Anthropic, arXiv and TradingView. Stories that mention Anthropic disclose our use of its models.</p>
 
     <h2>Markets</h2>
     <p>The strip at the top is provided by TradingView and shows how much each price has changed today, sometimes with a delay. The S&P 500 and Nasdaq 100 changes are calculated by FOREX.com and are not the official index values.</p>

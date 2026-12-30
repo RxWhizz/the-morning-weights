@@ -43,6 +43,19 @@ test('la web se genera y cumple las reglas', () => {
   assert.equal(fin.status, 0, fin.stderr);
 });
 
+test('los ensayos llevan aviso, sin índice ni numeración oficial', () => {
+  for (const [lang, aviso] of [['es', 'Edición de prueba'], ['en', 'Test edition']]) {
+    for (const ruta of ['', '2026-12-28/', `2026-12-28/telescopio-${lang}/`]) {
+      const html = leer(`${lang}/${ruta}index.html`);
+      assert.ok(html.includes('data-prueba') && html.includes(aviso));
+      assert.match(html, /name="robots" content="noindex"/);
+      assert.doesNotMatch(html, /Edición N.º |Issue No\. /);
+    }
+    assert.ok(leer(`${lang}/rss.xml`).includes(aviso));
+  }
+  assert.doesNotMatch(leer('sitemap.xml'), /<loc>/);
+});
+
 const idiomas = {
   es: { antes: 'Antes en The Morning Weights', dia: 'Domingo, 27 de diciembre de 2026', seccion: 'ciencia', descubrimientos: 'Descubrimientos', fuentes: 'a partir de las fuentes enlazadas' },
   en: { antes: 'Earlier in The Morning Weights', dia: 'Sunday, December 27, 2026', seccion: 'science', descubrimientos: 'Discoveries', fuentes: 'from the linked sources' },

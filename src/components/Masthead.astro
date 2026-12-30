@@ -1,5 +1,5 @@
 ---
-import { deEdicion, idiomas, NOMBRE, pagina, portada, type Edicion, type Idioma, type Par } from '../lib/data';
+import { deEdicion, vivo, idiomas, NOMBRE, pagina, portada, type Edicion, type Idioma, type Par } from '../lib/data';
 import { textos } from '../lib/textos';
 /** `rutas`: esta misma página en cada idioma. `titular`: el nombre del periódico es el título de la página. */
 interface Props { lang: Idioma; rutas: Par; edicion?: Edicion; titular?: boolean }
@@ -10,7 +10,7 @@ const Titulo = titular ? 'h1' : 'p';
 ---
 <header>
   <div class="meta ui">
-    {edicion && <p><a href={deEdicion(edicion)[lang]}>{t.numero(edicion.numero)} · <time datetime={edicion.edicion}>{t.larga(edicion.edicion)}</time></a></p>}
+    {edicion && <p><a href={deEdicion(edicion)[lang]}>{vivo && `${t.numero(edicion.numero)} · `}<time datetime={edicion.edicion}>{t.larga(edicion.edicion)}</time></a></p>}
     <p class="accesos">
       <a href={pagina('archivo')[lang]}>{t.archivo}</a>
       <a href={rutas[otro]} lang={otro} hreflang={otro} data-idioma={otro}>{textos[otro].idioma}</a>

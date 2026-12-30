@@ -26,6 +26,7 @@ export const ediciones: Edicion[] = archivos
   .map((archivo, i) => {
     const e = leer<EdicionCruda>('ediciones', archivo);
     const mal = errores(e, archivo);
+    if (vivo && e.prueba) throw new Error(`${archivo} es de prueba y no puede numerarse ni indexarse`);
     if (mal.length) throw new Error(`${archivo}: ${mal.join('; ')}`);
     return { edicion: e.edicion, numero: i + 1, notas: e.notas.map((n) => ({ ...n, edicion: e.edicion })) };
   })

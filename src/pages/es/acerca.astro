@@ -8,7 +8,7 @@ import { INCIDENCIAS, pagina } from '../../lib/data';
     <p>The Morning Weights es un periódico breve, en español y en inglés. Primero cuenta lo que mueve el día: nuevos modelos de IA, IA abierta, noticias que afectan a los mercados y, cuando la hay, alguna noticia de ciencia o del espacio. Después, los descubrimientos: trabajos recientes de investigación en IA y en ciencia.</p>
 
     <h2>Quién lo escribe</h2>
-    <p>Los textos los escriben modelos de Anthropic, en los dos idiomas. Parten solo de fuentes originales, como el anuncio de la empresa, el comunicado del organismo o el informe al regulador, y cada nota enlaza las suyas. Los descubrimientos parten del resumen que los autores publican en arXiv, no del trabajo completo.</p>
+    <p>Los textos se escriben en ambos idiomas con Claude. Si se agota su cuota, usamos ChatGPT y, como último recurso, un modelo local. Parten solo de fuentes originales, como el anuncio de la empresa, el comunicado del organismo o el informe al regulador, y cada nota enlaza las suyas. Los descubrimientos parten del resumen que los autores publican en arXiv, no del trabajo completo.</p>
 
     <h2>Cómo se comprueba</h2>
     <p>Antes de publicar una nota, un programa comprueba que sus cifras aparezcan en la fuente y que las citas en las que se apoya sean literales. La nota que no pasa ese control no sale.</p>
@@ -18,7 +18,7 @@ import { INCIDENCIAS, pagina } from '../../lib/data';
     <p>Avísanos en las <a href={INCIDENCIAS}>incidencias de GitHub</a>, con el enlace de la nota y lo que está mal. Hace falta una cuenta de GitHub, y lo que escribas allí es público. Cuando corregimos una nota, lo decimos en ella, con la fecha y lo que estaba mal.</p>
 
     <h2>Independencia</h2>
-    <p>The Morning Weights es independiente. Ninguna de las empresas y organismos que aparecen en él lo revisa ni lo respalda, tampoco Anthropic, arXiv o TradingView. Como los textos se escriben con modelos de Anthropic, que cotiza en bolsa, las notas que hablan de esa empresa lo avisan.</p>
+    <p>The Morning Weights es independiente. Ninguna de las empresas y organismos que aparecen en él lo revisa ni lo respalda, tampoco Anthropic, arXiv o TradingView. Las notas que mencionan a Anthropic indican que usamos sus modelos.</p>
 
     <h2>Mercados</h2>
     <p>La cinta de arriba la ofrece TradingView y enseña la variación del día de cada valor, que puede llegar con retraso. Las del S&P 500 y el Nasdaq 100 son las que calcula FOREX.com, no las oficiales de cada índice.</p>

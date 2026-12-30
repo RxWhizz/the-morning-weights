@@ -10,6 +10,7 @@ interface Props {
   rutas?: Par; canonica?: string; defecto?: string; indexar?: boolean; cinta?: boolean;
 }
 const { lang, titulo, tituloCorto = titulo, descripcion, rutas, canonica = rutas?.[lang], defecto = rutas?.en, indexar = true, cinta = false } = Astro.props;
+const rotulo = (texto: string) => vivo ? texto : `${textos[lang].prueba} · ${texto}`;
 const absoluta = (ruta: string) => new URL(ruta, Astro.site).href;
 const tv = cinta ? ' https://*.tradingview-widget.com https://*.tradingview.com' : '';
 const politica = `default-src 'none'; script-src 'self'${tv}; style-src 'self' 'unsafe-inline'; font-src 'self'${tv}; img-src 'self'${tv}; ${tv && `frame-src${tv}; connect-src${tv} wss://*.tradingview.com wss://*.tradingview-widget.com; `}base-uri 'none'; form-action 'none'`;
@@ -21,7 +22,7 @@ const normal = [{ style: 'normal' as const }];
     <meta charset="utf-8" />
     <meta http-equiv="Content-Security-Policy" content={politica} />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{titulo}</title>
+    <title>{rotulo(titulo)}</title>
     <meta name="description" content={descripcion} />
     {!(vivo && indexar) && <meta name="robots" content="noindex" />}
     {canonica && <link rel="canonical" href={absoluta(canonica)} />}
@@ -32,7 +33,7 @@ const normal = [{ style: 'normal' as const }];
         <link rel="alternate" hreflang="x-default" href={absoluta(defecto!)} />
       </>
     )}
-    <meta property="og:title" content={tituloCorto} />
+    <meta property="og:title" content={rotulo(tituloCorto)} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:site_name" content={NOMBRE} />
     <meta property="og:type" content="website" />
@@ -53,5 +54,17 @@ const normal = [{ style: 'normal' as const }];
     <Font cssVariable="--fuente-ui" preload />
     <Font cssVariable="--fuente-cifras" preload />
   </head>
-  <body><slot /></body>
+  <body>
+    {!vivo && (
+      <div class="prueba ui" data-prueba>
+        {canonica === url() || !rutas
+          ? <><span lang="es">{textos.es.prueba}</span> · <span lang="en">{textos.en.prueba}</span></>
+          : textos[lang].prueba}
+      </div>
+    )}
+    <slot />
+  </body>
 </html>
+<style>
+  .prueba { padding: 0.5rem var(--margen); background: var(--acento); color: var(--papel); text-align: center; font-weight: 600; letter-spacing: 0.08em; }
+</style>

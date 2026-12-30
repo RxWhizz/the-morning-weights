@@ -2,7 +2,7 @@
 // Las secciones y el archivo. «Acerca de» y «Privacidad» tienen un archivo por idioma.
 import ArticleFeed from '../../components/ArticleFeed.astro';
 import Page from '../../layouts/Page.astro';
-import { claves, deEdicion, deSeccion, ediciones, idiomas, pagina, partes, tramos, type Idioma } from '../../lib/data';
+import { claves, deEdicion, deSeccion, ediciones, idiomas, pagina, partes, tramos, vivo, type Idioma } from '../../lib/data';
 import { textos } from '../../lib/textos';
 
 export const getStaticPaths = () =>
@@ -30,7 +30,7 @@ const nombre = clave === 'archivo' ? t.archivo : t.secciones[clave];
       <article>
         <h3><a class="titular" href={deEdicion(e)[lang]}>{t.larga(e.edicion)}</a></h3>
         <p class="bajada">{(partes(e).principal ?? e.notas[0])[lang].titulo}</p>
-        <p class="firma">{t.numero(e.numero)} · {t.notas(e.notas.length)}</p>
+        <p class="firma">{vivo ? t.numero(e.numero) : t.prueba} · {t.notas(e.notas.length)}</p>
       </article>
     </>
   ))}

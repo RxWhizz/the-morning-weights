@@ -49,6 +49,10 @@ for (const page of pages) {
   if (!html.includes(`<meta property="og:image" content="${web}${imagen}"`) || !html.includes('<meta name="twitter:card" content="summary_large_image"')) falla('sin imagen para compartir');
 
   const lang = nombre.match(/^(es|en)\//)?.[1];
+  if (!vivo) {
+    if (!html.includes('data-prueba') || !html.includes(lang === 'es' ? 'Edición de prueba' : 'Test edition')) falla('falta el aviso de edición de prueba');
+    if (/Edición N.º |Issue No\. /.test(html)) falla('una prueba lleva número oficial');
+  }
   if (!lang) continue;
   if (!html.includes(`<html lang="${lang}"`)) falla(`no declara el idioma ${lang}`);
   const rss = `${base}${lang}/rss.xml`;
