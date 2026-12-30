@@ -1,0 +1,504 @@
+{
+ "edicion": "2026-12-30",
+ "notas": [
+  {
+   "id": "b9374b63065b",
+   "seccion": "abierto",
+   "fecha": "2026-12-30",
+   "principal": true,
+   "aviso_anthropic": true,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "openbmb-publica-los-pesos-de-minicpm-o-5-5-para-conversar-y-usar",
+    "titulo": "OpenBMB publica los pesos de MiniCPM-o 5.5 para conversar y usar herramientas a la vez",
+    "bajada": "Según OpenBMB, el modelo sigue procesando video y audio en directo mientras ejecuta tareas y puede adaptarse a las interrupciones del usuario.",
+    "esencial": "OpenBMB publica MiniCPM-o 5.5, un modelo que usa herramientas sin interrumpir la conversación.",
+    "dato": {
+     "valor": "82 %",
+     "texto": "reducción del uso de memoria que reporta OpenBMB para la ejecución en el propio dispositivo"
+    },
+    "cuerpo": [
+     {
+      "p": "OpenBMB publicó en Hugging Face los pesos de MiniCPM-o 5.5 bajo la licencia Apache 2.0. Según sus desarrolladores, el modelo puede seguir una conversación y observar lo que ocurre en pantalla o ante la cámara mientras utiliza herramientas."
+     },
+     {
+      "p": "Según OpenBMB, los desarrolladores pueden definir qué debe observar el modelo, cuándo debe tomar la palabra y cuándo debe actuar en silencio. También pueden elegir entre respuestas de voz y una interfaz visual estructurada."
+     },
+     {
+      "h": "Tareas en segundo plano"
+     },
+     {
+      "p": "La aplicación CPM-o Desktop permite conectar el modelo con agentes como Codex y Claude Code. OpenBMB indica que MiniCPM-o 5.5 puede asignarles tareas, modificarlas o cancelarlas sin detener la conversación en directo."
+     },
+     {
+      "p": "OpenBMB afirma que sus optimizaciones redujeron el uso de memoria un 82 %, de 42,4 a 7,58 GiB. El tiempo de decisión por fotograma en el percentil 95 bajó de 2,28 a 0,88 segundos, lo que, según el equipo, permite conversar en tiempo real en un iPad con chip M4."
+     }
+    ]
+   },
+   "en": {
+    "slug": "openbmb-releases-minicpm-o-5-5-weights-for-simultaneous-conversation",
+    "titulo": "OpenBMB releases MiniCPM-o 5.5 weights for simultaneous conversation and tool use",
+    "bajada": "OpenBMB says the model keeps processing live video and audio while performing tasks and can adapt when a user interrupts.",
+    "esencial": "OpenBMB releases MiniCPM-o 5.5, a model that can use tools while keeping a conversation going.",
+    "dato": {
+     "valor": "82%",
+     "texto": "reduction in memory use OpenBMB reports when running the model on a device"
+    },
+    "cuerpo": [
+     {
+      "p": "OpenBMB published the weights for MiniCPM-o 5.5 on Hugging Face under the Apache 2.0 license. The developers say the model can carry on a conversation and watch what happens on screen or in front of a camera while using tools."
+     },
+     {
+      "p": "OpenBMB says developers can specify what the model monitors, when it speaks up and when it acts silently. They can also choose between spoken responses and a structured visual interface."
+     },
+     {
+      "h": "Background tasks"
+     },
+     {
+      "p": "The CPM-o Desktop app connects the model to agents such as Codex and Claude Code. OpenBMB says MiniCPM-o 5.5 can assign tasks to those agents, change them or cancel them without interrupting the live conversation."
+     },
+     {
+      "p": "OpenBMB says its optimizations cut memory use by 82%, from 42.4 to 7.58 GiB. The time it took the model to make a decision for each frame fell from 2.28 to 0.88 seconds at the 95th percentile. The team says that makes real-time conversation possible on an iPad with an M4 chip."
+     }
+    ]
+   }
+  },
+  {
+   "id": "58eaf3b06eb2",
+   "seccion": "abierto",
+   "fecha": "2026-12-30",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/facebook/stem-fission"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "facebook-publica-stem-fission-para-separar-las-voces-y-los",
+    "titulo": "Facebook publica Stem Fission para separar las voces y los instrumentos de una canción",
+    "bajada": "Dos versiones separan la voz, la batería, el bajo y los demás instrumentos. Una tercera permite separar la reverberación de una pista vocal aislada.",
+    "esencial": "Facebook publica el código y los pesos de Stem Fission para separar pistas musicales.",
+    "dato": {
+     "valor": "4 GB",
+     "texto": "memoria de video que requiere la versión pequeña de Stem Fission en formato BF16"
+    },
+    "cuerpo": [
+     {
+      "p": "Facebook publicó el código y los pesos de tres modelos de Stem Fission bajo la licencia MIT. Según el equipo, las versiones v1-Large y v1-Small dividen una canción en pistas de voz, batería, bajo y otros instrumentos."
+     },
+     {
+      "p": "En formato BF16, la versión pequeña requiere 4 GB de memoria de video y la grande, 7 GB. El tercer modelo, dereverb-v1-Large, también requiere 7 GB y separa la voz de la reverberación a partir de una pista vocal aislada."
+     },
+     {
+      "p": "Según los desarrolladores, los oyentes dieron en promedio la misma valoración de calidad a las pistas separadas por Stem Fission que a las pistas originales de referencia."
+     },
+     {
+      "h": "Condiciones de uso"
+     },
+     {
+      "p": "La licencia permite usar, modificar, distribuir y vender copias. Exige conservar los avisos de derechos de autor y de permiso en todas las copias o partes sustanciales del software. Los pesos de los codificadores de audio también están sujetos a la licencia MIT de PupuM2D."
+     }
+    ]
+   },
+   "en": {
+    "slug": "facebook-releases-stem-fission-to-separate-vocals-and-instruments-in-a",
+    "titulo": "Facebook releases Stem Fission to separate vocals and instruments in a song",
+    "bajada": "Two versions split a song into vocals, drums, bass and other instruments. A third separates reverb from an isolated vocal track.",
+    "esencial": "Facebook releases Stem Fission code and weights for splitting songs into separate tracks.",
+    "dato": {
+     "valor": "4 GB",
+     "texto": "video memory required by the small version of Stem Fission in BF16 format"
+    },
+    "cuerpo": [
+     {
+      "p": "Facebook released the code and weights for three Stem Fission models under the MIT license. The team says v1-Large and v1-Small split a song into separate tracks for vocals, drums, bass and other instruments."
+     },
+     {
+      "p": "In BF16 format, the small version requires 4 GB of video memory and the large version requires 7 GB. The third model, dereverb-v1-Large, also requires 7 GB and separates vocals from reverb in an isolated vocal track."
+     },
+     {
+      "p": "The developers say that, on average, listeners rated the quality of the tracks Stem Fission separated just as highly as that of the original reference tracks."
+     },
+     {
+      "h": "Terms of use"
+     },
+     {
+      "p": "The license allows users to use, modify, distribute and sell copies. It requires them to retain the copyright and permission notices in all copies or substantial portions of the software. The audio encoder weights are also subject to the PupuM2D MIT license."
+     }
+    ]
+   }
+  },
+  {
+   "id": "0bd36cbb34b5",
+   "seccion": "abierto",
+   "fecha": "2026-12-29",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "inclusion-ai-publica-llada3-0-live-para-conversar-y-delegar-tareas-por",
+    "titulo": "Inclusion AI publica LLaDA3.0-Live para conversar y delegar tareas por voz",
+    "bajada": "Según el equipo, el modelo escucha mientras habla en chino o inglés y permite cambiar las instrucciones de una tarea en curso.",
+    "esencial": "Inclusion AI publica un modelo que permite modificar por voz tareas en curso.",
+    "dato": {
+     "valor": "600 ms",
+     "texto": "tiempo medio que tardó el modelo en dejar de hablar tras el inicio de una interrupción en Full-Duplex-Bench v1.5"
+    },
+    "cuerpo": [
+     {
+      "p": "Inclusion AI publicó los pesos y el código de ejecución de LLaDA3.0-Live bajo la licencia Apache 2.0. Según el equipo, el modelo conversa en chino e inglés y puede seguir hablando si el usuario asiente brevemente con la voz o detenerse si lo interrumpe."
+     },
+     {
+      "p": "En la prueba Full-Duplex-Bench v1.5, el modelo dejó de hablar, en promedio, 600 milisegundos después de que comenzara una interrupción y respondió 990 milisegundos después de que terminara, según Inclusion AI."
+     },
+     {
+      "h": "Qué tareas puede delegar"
+     },
+     {
+      "p": "Según el equipo, el usuario puede dar nuevas instrucciones por voz a Agent-Venus mientras este trabaja en su computadora. LLaDA3.0-Live genera las solicitudes, pero la aplicación debe aportar los servicios de búsqueda, las credenciales y las herramientas que ejecutan las acciones."
+     },
+     {
+      "p": "Los desarrolladores advierten que el modelo puede entender mal nombres y números, pronunciar palabras de forma incorrecta o interrumpir a destiempo. También recomiendan verificar los datos enviados a las herramientas y obtener autorización antes de ejecutar acciones externas."
+     }
+    ]
+   },
+   "en": {
+    "slug": "inclusion-ai-releases-llada3-0-live-for-conversation-and-task",
+    "titulo": "Inclusion AI releases LLaDA3.0-Live for conversation and task delegation by voice",
+    "bajada": "The team says the model listens while speaking Chinese or English and lets users change instructions for a task already underway.",
+    "esencial": "Inclusion AI releases a model that lets users change tasks in progress by voice.",
+    "dato": {
+     "valor": "600 ms",
+     "texto": "average time the model took to stop speaking after an interruption began on Full-Duplex-Bench v1.5"
+    },
+    "cuerpo": [
+     {
+      "p": "Inclusion AI released the weights and code for running LLaDA3.0-Live under the Apache 2.0 license. The team says the model converses in Chinese and English and can keep talking through a brief vocal acknowledgment or stop when the user interrupts."
+     },
+     {
+      "p": "On Full-Duplex-Bench v1.5, the model stopped speaking an average of 600 milliseconds after an interruption began and responded an average of 990 milliseconds after it ended, according to Inclusion AI."
+     },
+     {
+      "h": "Delegating tasks"
+     },
+     {
+      "p": "The team says users can give Agent-Venus new instructions by voice while it works on their computer. LLaDA3.0-Live generates requests, but the application must supply the search services, credentials and tools that carry out the actions."
+     },
+     {
+      "p": "The developers warn that the model can mishear names and numbers, mispronounce words or interrupt at the wrong time. They also recommend checking the data sent to tools and obtaining authorization before taking external actions."
+     }
+    ]
+   }
+  },
+  {
+   "id": "375275beb361",
+   "seccion": "mercados",
+   "fecha": "2026-12-30",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "US Energy Information Administration",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "los-envios-de-crudo-por-tres-puertos-que-evitan-el-estrecho-de-ormuz",
+    "titulo": "Los envíos de crudo por tres puertos que evitan el estrecho de Ormuz más que se duplicaron",
+    "bajada": "Entre marzo y noviembre de 2026, los embarques desde Yanbu, Fujairah y Ceyhan promediaron unos 5,5 millones de barriles diarios, frente a unos 2,4 millones en 2025.",
+    "esencial": "Los envíos de crudo por tres rutas que evitan Ormuz más que se duplicaron frente a 2025.",
+    "dato": {
+     "valor": "Unos 5,5 millones",
+     "texto": "barriles diarios de crudo embarcados en los tres puertos entre marzo y noviembre de 2026, en promedio"
+    },
+    "cuerpo": [
+     {
+      "p": "La Administración de Información Energética de Estados Unidos (EIA) informó el 30 de diciembre de 2026 que los embarques de crudo desde Yanbu, Fujairah y Ceyhan más que se duplicaron respecto de 2025. Los oleoductos que abastecen esos puertos permiten transportar petróleo de Arabia Saudita, Emiratos Árabes Unidos e Irak sin pasar por el estrecho de Ormuz."
+     },
+     {
+      "p": "Según datos de Vortexa citados por la EIA, los envíos pasaron de unos 2,4 millones de barriles diarios en 2025 a un promedio de unos 5,5 millones entre marzo y noviembre de 2026. Las cifras incluyen los embarques de Yanbu a otros puertos saudíes del mar Rojo."
+     },
+     {
+      "h": "El mayor volumen salió de Yanbu"
+     },
+     {
+      "p": "Los embarques de Yanbu pasaron de un promedio de 1,3 millones de barriles diarios en 2025 a 3,6 millones entre marzo y noviembre de 2026, pese a que un ataque dejó fuera de servicio el oleoducto Este-Oeste durante varias semanas en septiembre."
+     },
+     {
+      "p": "En los mismos periodos, las exportaciones desde Fujairah de crudo transportado por el oleoducto de Abu Dabi pasaron de 1,0 millón a un promedio de 1,7 millones de barriles diarios. El puerto emiratí está en el golfo de Omán, fuera del estrecho."
+     },
+     {
+      "p": "La EIA atribuyó el aumento de las exportaciones iraquíes por el puerto turco de Ceyhan a la reactivación de los oleoductos del Kurdistán y de Kirkuk a Ceyhan. Los envíos pasaron de 50.000 barriles diarios en 2025 a un promedio de 210.000 entre marzo y noviembre de 2026."
+     }
+    ]
+   },
+   "en": {
+    "slug": "crude-oil-shipments-more-than-doubled-at-three-ports-that-bypass-the",
+    "titulo": "Crude oil shipments more than doubled at three ports that bypass the Strait of Hormuz",
+    "bajada": "Shipments from Yanbu, Fujairah and Ceyhan averaged about 5.5 million barrels per day from March through November 2026, up from about 2.4 million in 2025.",
+    "esencial": "Crude shipments on three routes that bypass Hormuz more than doubled from 2025 levels.",
+    "dato": {
+     "valor": "About 5.5 million",
+     "texto": "barrels of crude oil shipped daily from the three ports on average from March through November 2026"
+    },
+    "cuerpo": [
+     {
+      "p": "The U.S. Energy Information Administration (EIA) reported on December 30, 2026, that crude oil shipments from Yanbu, Fujairah and Ceyhan more than doubled from 2025 levels. Pipelines serving those ports carry oil from Saudi Arabia, the United Arab Emirates and Iraq without passing through the Strait of Hormuz."
+     },
+     {
+      "p": "Shipments rose from about 2.4 million barrels per day in 2025 to an average of about 5.5 million from March through November 2026, according to Vortexa data cited by the EIA. The figures include shipments from Yanbu to other Saudi ports on the Red Sea."
+     },
+     {
+      "h": "Yanbu shipped the most crude"
+     },
+     {
+      "p": "Shipments from Yanbu rose from an average of 1.3 million barrels per day in 2025 to 3.6 million from March through November 2026, despite an attack that shut down the East-West pipeline for several weeks in September."
+     },
+     {
+      "p": "Over the same periods, exports from Fujairah of crude carried by the Abu Dhabi Crude Oil Pipeline rose from 1.0 million to an average of 1.7 million barrels per day. The Emirati port is on the Gulf of Oman, outside the strait."
+     },
+     {
+      "p": "The EIA attributed the increase in Iraqi exports through the Turkish port of Ceyhan to the restart of the Kurdistan and Kirkuk-Ceyhan pipelines. Shipments rose from 50,000 barrels per day in 2025 to an average of 210,000 from March through November 2026."
+     }
+    ]
+   }
+  },
+  {
+   "id": "db6e17340b34",
+   "seccion": "mercados",
+   "fecha": "2026-12-29",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "US Energy Information Administration",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "las-exportaciones-de-gas-por-ducto-de-estados-unidos-a-mexico-alcanzan",
+    "titulo": "Las exportaciones de gas por ducto de Estados Unidos a México alcanzan un récord",
+    "bajada": "Los envíos promediaron 7.600 millones de pies cúbicos diarios en el tercer trimestre de 2026. Fue el cuarto año consecutivo con un récord de exportaciones en verano.",
+    "esencial": "México recibió por gasoducto un volumen récord de gas de EE. UU. en el tercer trimestre.",
+    "dato": {
+     "valor": "7.600 millones",
+     "texto": "pies cúbicos diarios de gas natural que Estados Unidos exportó por ducto a México en promedio en el tercer trimestre de 2026"
+    },
+    "cuerpo": [
+     {
+      "p": "Estados Unidos exportó a México por gasoducto un promedio récord de 7.600 millones de pies cúbicos diarios de gas natural en el tercer trimestre de 2026, informó el 29 de diciembre la Administración de Información Energética de Estados Unidos (EIA). Fue el cuarto verano consecutivo en que los envíos batieron un récord."
+     },
+     {
+      "h": "Crece la brecha entre consumo y producción"
+     },
+     {
+      "p": "La EIA atribuye la mayor dependencia del gas estadounidense al aumento del consumo mexicano, sobre todo en el sector eléctrico, y a la caída de la producción nacional. Entre 2015 y 2025, el consumo de gas natural seco en México creció un 24 % y la producción nacional bajó cerca de un 29 %."
+     },
+     {
+      "p": "Las importaciones de gas natural por ducto desde Estados Unidos cubrieron alrededor del 71 % de la demanda mexicana en 2025, frente al 38 % en 2015. Según la EIA, gran parte del aumento de los envíos provino del oeste de Texas."
+     },
+     {
+      "h": "Gas estadounidense para las terminales mexicanas"
+     },
+     {
+      "p": "Las dos terminales mexicanas de exportación de gas natural licuado se abastecen de gas estadounidense, según la EIA. Fast LNG Altamira comenzó a exportar en agosto de 2024 y cerró por reparaciones en octubre de 2026. Energía Costa Azul Fase 1 despachó su primer cargamento en julio de 2026."
+     },
+     {
+      "p": "En mayo de 2026, el Gobierno mexicano anunció una inversión de 140.900 millones de pesos hasta 2030 para ampliar y rehabilitar la red nacional de gasoductos, de 21.149 kilómetros, según la EIA."
+     }
+    ]
+   },
+   "en": {
+    "slug": "u-s-natural-gas-pipeline-exports-to-mexico-set-a-record",
+    "titulo": "U.S. natural gas pipeline exports to Mexico set a record",
+    "bajada": "Shipments averaged 7.6 billion cubic feet per day in the third quarter of 2026. It was the fourth consecutive year that summer exports set a record.",
+    "esencial": "Mexico received a record volume of U.S. natural gas by pipeline in the third quarter.",
+    "dato": {
+     "valor": "7.6 billion",
+     "texto": "cubic feet of natural gas the U.S. exported by pipeline to Mexico per day on average in the third quarter of 2026"
+    },
+    "cuerpo": [
+     {
+      "p": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day in the third quarter of 2026, the U.S. Energy Information Administration (EIA) reported on December 29. It was the fourth consecutive summer that shipments set a record."
+     },
+     {
+      "h": "The gap between consumption and production widens"
+     },
+     {
+      "p": "The EIA attributed Mexico’s growing reliance on U.S. gas to rising consumption, particularly in the electric power sector, and declining domestic production. Between 2015 and 2025, Mexico’s dry natural gas consumption rose 24% and domestic production fell about 29%."
+     },
+     {
+      "p": "Natural gas pipeline imports from the United States met about 71% of Mexico’s demand in 2025, up from 38% in 2015. The EIA said much of the growth in shipments came from West Texas."
+     },
+     {
+      "h": "U.S. gas supplies Mexico’s export terminals"
+     },
+     {
+      "p": "Both of Mexico’s liquefied natural gas export terminals use U.S. gas, according to the EIA. Fast LNG Altamira began exporting in August 2024 and shut down for repairs in October 2026. Energía Costa Azul Phase 1 shipped its first cargo in July 2026."
+     },
+     {
+      "p": "In May 2026, Mexico’s government announced plans to invest 140.9 billion pesos through 2030 to expand and rehabilitate the country’s 21,149-kilometer natural gas pipeline network, according to the EIA."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.46851",
+   "seccion": "ia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
+    "autores": [
+     "Sagi Shaier",
+     "Orit Peleg"
+    ],
+    "url": "https://arxiv.org/abs/2612.46851"
+   },
+   "es": {
+    "slug": "un-estudio-observa-que-los-agentes-de-ia-sincronizan-sus-acciones",
+    "titulo": "Un estudio observa que los agentes de IA sincronizan sus acciones incluso sin interactuar",
+    "bajada": "Los autores encontraron que, cuando los agentes podían observar a otros, tendían a copiar el momento exacto en que actuaban. Mostrarles horas distintas fue la única medida que rompió la sincronización de forma consistente.",
+    "esencial": "Los agentes de los 21 modelos estudiados tendieron a actuar al mismo tiempo.",
+    "dato": {
+     "valor": "21",
+     "texto": "modelos de lenguaje evaluados cuyos agentes sincronizaron sus acciones"
+    },
+    "cuerpo": [
+     {
+      "p": "Los agentes de inteligencia artificial tienden a elegir los mismos momentos para actuar incluso cuando no interactúan entre sí, según un preprint. Los autores observaron este patrón en los 21 modelos de lenguaje que probaron con distintas tareas, herramientas y tamaños de grupo."
+     },
+     {
+      "p": "Los investigadores analizaron cuándo preferían actuar los agentes y en qué condiciones coincidían más o menos. Observar lo que hacían otros agentes podía reforzar la sincronización: en lugar de ajustar sus tiempos gradualmente, tendían a adoptar el momento exacto de la acción ajena."
+     },
+     {
+      "p": "Los autores probaron a variar las instrucciones y los perfiles asignados a los agentes, pero la coincidencia apenas disminuyó. Solo consiguieron romperla de forma consistente cuando mostraron a los agentes distintas horas como hora actual."
+     },
+     {
+      "p": "El estudio señala que el riesgo depende de cuántos agentes actúen a la vez. Como ejemplo, los autores explican que visitar un sitio web puede ser inocuo, pero muchas visitas simultáneas pueden dejarlo fuera de servicio."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-finds-ai-agents-synchronize-their-actions-even-without",
+    "titulo": "Study finds AI agents synchronize their actions even without interacting",
+    "bajada": "The authors found that agents that could observe others tended to copy the exact timing of their actions. Showing agents different times was the only measure that consistently broke the pattern.",
+    "esencial": "Agents using all 21 models in the study tended to act at the same time.",
+    "dato": {
+     "valor": "21",
+     "texto": "language models tested whose agents synchronized their actions"
+    },
+    "cuerpo": [
+     {
+      "p": "AI agents tend to choose the same moments to act even when they do not interact, according to a preprint. The authors observed this pattern in all 21 language models they tested across different tasks, tools and group sizes."
+     },
+     {
+      "p": "The researchers examined when agents preferred to act and what made their timing more or less likely to coincide. Observing other agents could strengthen synchronization. Rather than gradually adjusting their timing, agents tended to copy the exact moment another agent acted."
+     },
+     {
+      "p": "The authors varied the instructions and personas they assigned to the agents, but synchronization barely declined. The only way they consistently broke the pattern was by giving agents different readings of the current time."
+     },
+     {
+      "p": "The study notes that the risk depends on how many agents act at once. Visiting a website, for example, may be harmless, but many simultaneous visits can bring it down, the authors explain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.47067",
+   "seccion": "ciencia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+    "autores": [
+     "Akilan Ramasamy",
+     "Leonardo Matone",
+     "Jorge Vega Bazantes",
+     "Huibo Cao",
+     "Daniel B. Straus",
+     "Aron Culotta",
+     "Jianwei Sun",
+     "Ruiqi Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.47067"
+   },
+   "es": {
+    "slug": "depurar-datos-redujo-el-error-al-predecir-cuando-un-material-se-vuelve",
+    "titulo": "Depurar datos redujo el error al predecir cuándo un material se vuelve superconductor",
+    "bajada": "Según los autores del estudio, un cero en los registros podía significar que no se observó la transición o que no se informó la temperatura. Aclarar esos casos redujo el error en cerca de un tercio.",
+    "esencial": "Un estudio halló que depurar datos mejoró las predicciones sobre superconductividad.",
+    "dato": {
+     "valor": "3.236",
+     "texto": "registros que los autores lograron aclarar de los 3.966 con temperatura de transición igual a cero"
+    },
+    "cuerpo": [
+     {
+      "p": "Los autores de un preprint revisaron una base de datos derivada de SuperCon para estudiar cómo influye la calidad de los registros experimentales al predecir la temperatura a la que un material se vuelve superconductor. Lograron aclarar 3.236 de los 3.966 registros con valor cero."
+     },
+     {
+      "p": "El cero tenía dos interpretaciones posibles: que el experimento no hubiera detectado la transición hasta la temperatura límite de la prueba o que no se hubiera informado ninguna temperatura de transición. Los investigadores revisaron esos valores utilizados para entrenar los modelos."
+     },
+     {
+      "h": "La comparación entre modelos"
+     },
+     {
+      "p": "El equipo evaluó cinco modelos con tres conjuntos de características sobre los mismos 7.935 compuestos verificados. Agrupó los compuestos por sistema químico para las pruebas. Según los autores, depurar los datos redujo en cerca de un tercio el error cuadrático medio en escala logarítmica."
+     },
+     {
+      "p": "Los investigadores también definieron 51 características magnéticas, electrónicas y estructurales de los materiales, entre ellas la presencia de impurezas magnéticas y la geometría de los sitios activos. Según los autores, añadir esas características redujo el error medio en las pruebas entre un 1,4 % y un 8,5 % en los cinco modelos."
+     }
+    ]
+   },
+   "en": {
+    "slug": "cleaning-up-data-reduced-errors-in-predicting-when-materials-become",
+    "titulo": "Cleaning up data reduced errors in predicting when materials become superconductors",
+    "bajada": "The study authors say a zero in the records could mean that no transition was observed or that no temperature was reported. Clarifying those cases cut the error by about a third.",
+    "esencial": "A study found that cleaning up data improved predictions about superconductivity.",
+    "dato": {
+     "valor": "3,236",
+     "texto": "records the authors clarified out of 3,966 with a transition temperature of zero"
+    },
+    "cuerpo": [
+     {
+      "p": "The authors of a preprint reviewed a dataset derived from SuperCon to study how the quality of experimental records affects predictions of the temperature at which a material becomes a superconductor. They clarified 3,236 of the 3,966 entries with a value of zero."
+     },
+     {
+      "p": "A zero could mean that the experiment detected no transition down to the lowest temperature tested or that no transition temperature was reported. The researchers reviewed those values in the data used to train the models."
+     },
+     {
+      "h": "Comparing the models"
+     },
+     {
+      "p": "The team evaluated five models using three sets of features for the same 7,935 verified compounds. The researchers grouped the compounds by chemical system for testing. The authors say cleaning up the data reduced the mean squared logarithmic error by about a third."
+     },
+     {
+      "p": "The researchers also defined 51 magnetic, electronic and structural features of the materials, including the presence of magnetic impurities and the geometry of active sites. The authors say adding those features reduced average test error by 1.4% to 8.5% across the five models."
+     }
+    ]
+   }
+  }
+ ],
+ "prueba": true
+}
