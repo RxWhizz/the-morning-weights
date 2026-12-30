@@ -276,10 +276,17 @@
     }
    ],
    "paper": null,
+   "correcciones": [
+    {
+     "fecha": "2026-12-29",
+     "es": "Decía que la licencia restringe el uso comercial, sin explicar que todo uso comercial necesita antes un acuerdo escrito con la empresa.",
+     "en": "It said the license restricts commercial use, without explaining that any commercial use first needs a written agreement with the company."
+    }
+   ],
    "es": {
     "slug": "sand-ai-publica-los-pesos-de-magi-2-un-modelo-que-genera-video-y",
     "titulo": "Sand AI publica los pesos de MAGI-2, un modelo que genera vídeo y sonido a la vez",
-    "bajada": "Tiene 482.000 millones de parámetros y necesita ocho GPU de gran memoria. Su licencia restringe el uso comercial.",
+    "bajada": "Tiene 482.000 millones de parámetros y necesita ocho GPU de gran memoria. Su licencia exige un acuerdo escrito con la empresa para cualquier uso comercial.",
     "esencial": "Sand AI publica MAGI-2, que crea vídeo con sonido en una pasada, con licencia restrictiva.",
     "dato": {
      "valor": "482.000 millones",
@@ -305,14 +312,14 @@
       "h": "Una licencia propia"
      },
      {
-      "p": "MAGI-2 se rige por la MAGI Model Community License, fechada el 29 de diciembre de 2026, que impone restricciones al uso comercial, la distribución y el entrenamiento de modelos. Su definición de uso comercial abarca tanto el modelo como los contenidos generados, e incluye el empleo para reducir costes operativos."
+      "p": "MAGI-2 se rige por la MAGI Model Community License, fechada el 29 de diciembre de 2026, que exige un acuerdo escrito y la autorización expresa de la empresa para cualquier uso comercial, sin mínimo de ingresos ni de usuarios. También limita la distribución y el entrenamiento de otros modelos. Su definición de uso comercial abarca tanto el modelo como los contenidos generados, e incluye el empleo para reducir costes operativos."
      }
     ]
    },
    "en": {
     "slug": "sand-ai-releases-the-weights-of-magi-2-a-model-that-generates-video",
     "titulo": "Sand AI releases the weights of MAGI-2, a model that generates video and sound together",
-    "bajada": "It has 482 billion parameters and needs eight GPUs with large memory. Its license restricts commercial use.",
+    "bajada": "It has 482 billion parameters and needs eight GPUs with large memory. Its license requires a written agreement with the company for any commercial use.",
     "esencial": "Sand AI releases MAGI-2, which makes video with sound in one pass, with license limits.",
     "dato": {
      "valor": "482 billion",
@@ -338,7 +345,7 @@
       "h": "A license of its own"
      },
      {
-      "p": "MAGI-2 is governed by the MAGI Model Community License, dated December 29, 2026, which places restrictions on commercial use, distribution and model training. Its definition of commercial use covers both the model and the content it generates, and includes use to reduce operating costs."
+      "p": "MAGI-2 is governed by the MAGI Model Community License, dated December 29, 2026, which requires a written agreement and the company's express authorization for any commercial use, with no minimum revenue or number of users. It also limits distribution and the training of other models. Its definition of commercial use covers both the model and the content it generates, and includes use to reduce operating costs."
      }
     ]
    }
@@ -353,24 +360,42 @@
     {
      "nombre": "Bank of Japan",
      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+    },
+    {
+     "nombre": "Bank of Japan (2)",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "nombre": "Bank of Japan (3)",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf"
     }
    ],
    "paper": null,
+   "correcciones": [
+    {
+     "fecha": "2026-12-29",
+     "es": "El título y el texto presentaban el documento como favorable a subir el tipo. Omitían que dos opiniones preferían mantenerlo y que el banco ya lo había subido el 18 de diciembre.",
+     "en": "The headline and text presented the document as favoring a rate hike. They left out that two opinions preferred no change and that the bank had already raised the rate on December 18."
+    }
+   ],
    "es": {
     "slug": "el-banco-de-japon-publica-opiniones-a-favor-de-subir-el-tipo-de",
-    "titulo": "El Banco de Japón publica opiniones a favor de subir el tipo de interés en diciembre",
-    "bajada": "El resumen de la reunión del 17 y 18 de diciembre recoge inquietud por la debilidad del yen y dudas sobre el consumo.",
-    "esencial": "El Banco de Japón difunde opiniones favorables a subir tipos y su inquietud por el yen.",
+    "titulo": "El Banco de Japón publica opiniones divididas sobre su última subida de tipos",
+    "bajada": "El resumen de la reunión en la que subió el tipo al 1,5 % recoge también dos opiniones que preferían esperar.",
+    "esencial": "El Banco de Japón subió el tipo al 1,5 %, pero dos opiniones preferían mantenerlo.",
     "dato": {
      "valor": "2 %",
      "texto": "nivel aproximado de la inflación subyacente en Japón, según una de las opiniones recogidas"
     },
     "cuerpo": [
      {
-      "p": "El Banco de Japón publicó el 28 de diciembre el resumen de opiniones de su reunión de política monetaria del 17 y 18 de diciembre. Una de ellas considera apropiado subir en esa reunión el tipo de interés oficial y ajustar el grado de relajación monetaria. El documento no atribuye las opiniones a miembros concretos."
+      "p": "El Banco de Japón publicó el 28 de diciembre el resumen de opiniones de su reunión del 17 y 18 de diciembre. En ella decidió, por 7 votos a 2, subir su tipo de interés de referencia de alrededor del 1,25 % a alrededor del 1,5 %. El documento no atribuye las opiniones a miembros concretos."
      },
      {
-      "p": "Esa opinión se apoya en que la economía y los precios evolucionan en general según el escenario previsto, con una inflación subyacente en torno al 2 %, el objetivo del banco. Añade que las condiciones financieras siguen siendo acomodaticias y que conviene vigilar varios riesgos al alza para los precios."
+      "p": "Varias opiniones respaldaban la subida. Una se apoya en que la economía y los precios evolucionan en general según lo previsto, con una inflación subyacente en torno al 2 %. Otra proponía subir el tipo 0,25 puntos porcentuales, y una más advertía de que no hacerlo suponía un riesgo considerable por el efecto de la caída del yen en los precios."
+     },
+     {
+      "p": "Dos opiniones, en cambio, preferían mantener el tipo. Una propone esperar un poco más, hasta que sea más probable que sigan las subidas salariales y se vea una mejora del consumo. La otra pide examinar antes la incertidumbre reciente, como el riesgo de que se estanque la inversión en infraestructura de IA en Estados Unidos y la caída de las bolsas."
      },
      {
       "h": "El yen y los precios"
@@ -391,19 +416,22 @@
    },
    "en": {
     "slug": "bank-of-japan-publishes-opinions-in-favor-of-raising-its-interest-rate",
-    "titulo": "Bank of Japan publishes opinions in favor of raising its interest rate in December",
-    "bajada": "The summary of the December 17 and 18 meeting shows concern about the weak yen and doubts about consumption.",
-    "esencial": "The Bank of Japan releases opinions favoring a rate hike and voicing concern about the yen.",
+    "titulo": "Bank of Japan publishes divided opinions on its latest interest rate hike",
+    "bajada": "The summary of the meeting that raised the rate to 1.5% also includes two opinions that preferred to wait.",
+    "esencial": "The Bank of Japan raised its rate to 1.5%, but two opinions preferred to keep it unchanged.",
     "dato": {
      "valor": "2%",
      "texto": "approximate level of underlying inflation in Japan, according to one of the opinions in the summary"
     },
     "cuerpo": [
      {
-      "p": "The Bank of Japan published on December 28 the summary of opinions from its monetary policy meeting of December 17 and 18. One of them considers it appropriate to raise the policy interest rate at that meeting and adjust the degree of monetary accommodation. The document does not attribute the opinions to specific members."
+      "p": "The Bank of Japan published on December 28 the summary of opinions from its meeting of December 17 and 18. At that meeting it decided, by a 7-2 vote, to raise its benchmark interest rate from around 1.25% to around 1.5%. The document does not attribute the opinions to specific members."
      },
      {
-      "p": "That opinion rests on economic activity and prices developing generally in line with the baseline scenario, with underlying inflation at around 2%, the bank's target. It adds that financial conditions have remained accommodative and that attention is warranted on various upside risks to prices."
+      "p": "Several opinions supported the hike. One rests on economic activity and prices developing generally as expected, with underlying inflation at around 2%. Another proposed raising the rate by 0.25 percentage points, and one more warned that not doing so carried considerable risk because of the effect of the weaker yen on prices."
+     },
+     {
+      "p": "Two opinions, by contrast, preferred to keep the rate unchanged. One suggests waiting a little longer, until continued wage hikes become more likely and consumption is seen to improve. The other asks the bank to examine recent uncertainties first, such as the risk of stagnation in AI infrastructure investment in the United States and the decline in stock prices."
      },
      {
       "h": "The yen and prices"
