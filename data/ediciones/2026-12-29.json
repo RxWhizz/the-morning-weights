@@ -1,0 +1,759 @@
+{
+ "edicion": "2026-12-29",
+ "notas": [
+  {
+   "id": "eda9c08e3daf",
+   "seccion": "mercados",
+   "fecha": "2026-12-27",
+   "principal": true,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "SK hynix",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+     "nombre": "SK hynix (2)",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e-1/"
+    },
+    {
+     "nombre": "SK hynix (3)",
+     "url": "https://news.skhynix.com/en/mass-production-hbm4e-2/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "sk-hynix-inicia-la-produccion-en-masa-de-su-memoria-hbm4e-para",
+    "titulo": "SK hynix inicia la producción en masa de su memoria HBM4E para inteligencia artificial",
+    "bajada": "La primera versión en fabricarse apila ocho chips y suma 32 GB. La empresa afirma que supera los 16 Gbps por pin.",
+    "esencial": "SK hynix ya produce en masa HBM4E de ocho capas y 32 GB, su nueva memoria para IA.",
+    "dato": {
+     "valor": "16 Gbps",
+     "texto": "velocidad por pin que la HBM4E supera, según SK hynix"
+    },
+    "cuerpo": [
+     {
+      "p": "SK hynix anunció el 27 de diciembre que ha completado el desarrollo de HBM4E, su nueva generación de memoria DRAM para inteligencia artificial, y que ha comenzado a producirla en masa. La fabricación arranca con la versión de ocho capas, que apila en vertical ocho chips DRAM de 32 gigabits y alcanza 32 GB."
+     },
+     {
+      "p": "Según la empresa, el producto procesa datos a más de 16 Gbps por pin y mejora en más de un 20 % la eficiencia energética respecto a la generación anterior, HBM4. El propio comunicado advierte de que su información no ha pasado por una verificación independiente."
+     },
+     {
+      "h": "Por qué ocho capas"
+     },
+     {
+      "p": "SK hynix sostiene que las necesidades de sus clientes se están desplazando hacia la versión de ocho capas. La compañía había empezado en junio a enviar muestras de la de 12 capas y 48 GB, y preparó en paralelo la de ocho. Eso le permitió, afirma, adelantar la producción en masa."
+     },
+     {
+      "p": "La memoria combina chips DRAM de la sexta generación del proceso de clase 10 nanómetros, llamado 1c, con un chip base de 12 nanómetros, situado en la parte inferior de la pila, que controla la transmisión de datos con los sistemas externos. El encapsulado inyecta un material protector líquido entre los chips y lo endurece."
+     },
+     {
+      "p": "La empresa indica que el inicio temprano de la producción le permite suministrar unidades a varios clientes internacionales para su validación. Prevé aumentar el volumen según la demanda, ampliar el suministro de las versiones de ocho y 12 capas y desarrollar con clientes clave memorias HBM a medida."
+     }
+    ]
+   },
+   "en": {
+    "slug": "sk-hynix-begins-mass-production-of-its-hbm4e-memory-for-artificial",
+    "titulo": "SK hynix begins mass production of its HBM4E memory for artificial intelligence",
+    "bajada": "The first version to be made stacks eight chips for a total of 32 GB. The company says it exceeds 16 Gbps per pin.",
+    "esencial": "SK hynix is now mass-producing 8-high, 32 GB HBM4E, its new memory for AI.",
+    "dato": {
+     "valor": "16 Gbps",
+     "texto": "speed per pin that HBM4E exceeds, according to SK hynix"
+    },
+    "cuerpo": [
+     {
+      "p": "SK hynix announced on December 27 that it has completed development of HBM4E, its next generation of DRAM memory for artificial intelligence, and has started mass production. Manufacturing begins with the 8-high version, which vertically stacks eight 32-gigabit DRAM chips to reach 32 GB."
+     },
+     {
+      "p": "According to the company, the product processes data at over 16 Gbps per pin and improves power efficiency by more than 20% compared with the previous generation, HBM4. The press release itself cautions that the information in it has not undergone independent verification."
+     },
+     {
+      "h": "Why eight layers"
+     },
+     {
+      "p": "SK hynix says its customers' requirements are shifting toward the 8-high version. The company had begun sampling the 12-high, 48 GB version in June and prepared the 8-high one in parallel. That, it says, enabled it to bring mass production forward."
+     },
+     {
+      "p": "The memory combines DRAM chips made on the sixth generation of the 10-nanometer-class process, known as 1c, with a 12-nanometer base die. That die sits at the bottom of the stack and controls data transmission with external systems. The packaging process injects a liquid protective material between the chips and cures it."
+     },
+     {
+      "p": "The company says starting production early allows it to supply units to multiple global customers for qualification. It plans to scale volume in line with demand, expand supply of the 8-high and 12-high versions, and develop custom HBM memory with key customers."
+     }
+    ]
+   }
+  },
+  {
+   "id": "722db49ca6e1",
+   "seccion": "mercados",
+   "fecha": "2026-12-28",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/"
+    },
+    {
+     "nombre": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "estados-unidos-ataca-una-instalacion-militar-y-un-astillero-en-el",
+    "titulo": "Estados Unidos ataca una instalación militar y un astillero en el puerto de La Habana",
+    "bajada": "La Casa Blanca afirma que allí se fabricaban y probaban drones de ataque. La Comisión Europea pide contención y respeto al derecho internacional.",
+    "esencial": "EE. UU. ataca el puerto de La Habana y la Comisión Europea pide máxima contención.",
+    "dato": {
+     "valor": "90 millas",
+     "texto": "distancia de Cuba a las costas estadounidenses que cita la Casa Blanca"
+    },
+    "cuerpo": [
+     {
+      "p": "La Casa Blanca informó el 28 de diciembre de que las fuerzas armadas de Estados Unidos y su Comando Sur atacaron, por orden del presidente Trump, una instalación militar y un astillero naval en el puerto de La Habana. Según su comunicado, el objetivo era el programa cubano de drones ofensivos y misiles."
+     },
+     {
+      "p": "El Gobierno estadounidense sostiene que en el complejo se construían, ensamblaban y probaban drones de ataque anfibios y aéreos. Asegura que el ataque eliminó todas las armas ofensivas a las que iba dirigido. El documento no precisa la fecha de la operación ni informa sobre posibles víctimas."
+     },
+     {
+      "h": "Los argumentos de Washington"
+     },
+     {
+      "p": "La Casa Blanca justifica la acción por la cercanía de la isla, a 90 millas de las costas estadounidenses. Afirma que las capacidades cubanas amenazaban infraestructuras del centro y sur de Florida, entre ellas dos centrales nucleares y grandes instalaciones militares, además de refinerías y rutas marítimas."
+     },
+     {
+      "p": "El comunicado acusa además a Cuba de servir de plataforma a Irán, Rusia y China, y menciona informes sobre drones y asesores militares iraníes. También advierte de que cualquier acción ofensiva cubana contra Estados Unidos recibirá una respuesta considerablemente más potente y severa."
+     },
+     {
+      "h": "La reacción europea"
+     },
+     {
+      "p": "La presidenta de la Comisión Europea, Ursula von der Leyen, pidió el 28 de diciembre máxima contención, una desescalada rápida y respeto al derecho internacional, incluida la Carta de la ONU. Instó a todas las partes a evitar una mayor escalada militar y a recurrir a la vía diplomática."
+     },
+     {
+      "p": "Von der Leyen señaló también las décadas de represión y las graves violaciones de derechos humanos que atribuye al Gobierno cubano. Añadió que la Comisión mantiene contacto, a través de los Estados miembros, con los ciudadanos europeos en Cuba, y que su seguridad y la protección de todos los civiles son prioritarias."
+     }
+    ]
+   },
+   "en": {
+    "slug": "united-states-strikes-a-military-facility-and-shipyard-in-the-port-of",
+    "titulo": "United States strikes a military facility and shipyard in the Port of Havana",
+    "bajada": "The White House says attack drones were built and tested there. The European Commission calls for restraint and respect for international law.",
+    "esencial": "The US strikes the Port of Havana, and the European Commission urges maximum restraint.",
+    "dato": {
+     "valor": "90 miles",
+     "texto": "distance from Cuba to American shores cited by the White House"
+    },
+    "cuerpo": [
+     {
+      "p": "The White House reported on December 28 that the United States military and U.S. Southern Command, at President Trump's direction, struck a military facility and naval shipyard in the Port of Havana. According to its fact sheet, the target was Cuba's offensive drone and missile program."
+     },
+     {
+      "p": "The US government says amphibious and aerial attack drones were being built, assembled and tested at the complex. It says the strike eliminated all the offensive weapons it targeted. The document does not specify the date of the operation or give any information about possible casualties."
+     },
+     {
+      "h": "Washington's case"
+     },
+     {
+      "p": "The White House justifies the action by the island's proximity, 90 miles from American shores. It says Cuban capabilities threatened infrastructure across South Central Florida, including two nuclear power plants and major military installations, as well as refineries and shipping routes."
+     },
+     {
+      "p": "The fact sheet also accuses Cuba of serving as a platform for Iran, Russia and China, and mentions reports about Iranian drones and military advisers. It warns that any Cuban offensive action against the United States will be met with a substantially more powerful and severe response."
+     },
+     {
+      "h": "The European response"
+     },
+     {
+      "p": "European Commission President Ursula von der Leyen called on December 28 for maximum restraint, rapid de-escalation and respect for international law, including the UN Charter. She urged all parties to avoid further military escalation and to pursue diplomatic channels."
+     },
+     {
+      "p": "Von der Leyen also noted what she described as the Cuban government's decades of repression and grave human rights violations. She added that the Commission remains in contact, through the member states, with European citizens in Cuba, and that their safety and the protection of all civilians remain a priority."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ae26978d5375",
+   "seccion": "abierto",
+   "fecha": "2026-12-29",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+    },
+    {
+     "nombre": "Hugging Face (2)",
+     "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "ant-group-publica-agent-venus-dos-modelos-abiertos-para-manejar",
+    "titulo": "Ant Group publica Agent-Venus, dos modelos abiertos para manejar programas y archivos",
+    "bajada": "El pequeño se distribuye con licencia Apache 2.0. El grande lleva una licencia de Qwen que limita algunos usos comerciales.",
+    "esencial": "Ant Group abre dos modelos agente que trabajan con herramientas, navegador y escritorio.",
+    "dato": {
+     "valor": "17 de 20",
+     "texto": "pruebas de capacidad en las que el modelo grande queda primero en solitario, según sus autores"
+    },
+    "cuerpo": [
+     {
+      "p": "El equipo Venus, de Ant Group, ha publicado en Hugging Face los pesos de Agent-Venus, una familia de dos modelos multimodales pensados para actuar como agentes: trabajan con herramientas, archivos, navegadores y aplicaciones de escritorio. Sus autores dicen haberlos entrenado para completar tareas con eficiencia sin salirse de lo que pide el usuario."
+     },
+     {
+      "p": "Ambos usan una arquitectura de mezcla de expertos, con solo una parte de los parámetros activa. Agent-Venus-125BA6B tiene 125.000 millones en total y 6.000 millones activos, y parte de Qwen3.8-Flash-Next. Agent-Venus-35BA3B tiene 35.000 millones, con 3.000 millones activos, y se basa en Qwen4-35B-A3B."
+     },
+     {
+      "h": "Resultados"
+     },
+     {
+      "p": "Según las evaluaciones del propio equipo, que comparan siete modelos, el grande queda primero en solitario en 17 de 20 pruebas de capacidad y comparte el primer puesto con el pequeño en Skill-Use, con un 76,3 %. DeepSeek-V4.1-Flash-1017 lidera las otras dos, Terminal-Bench 4.1 y ALE-CLI."
+     },
+     {
+      "p": "El modelo pequeño supera a aquel del que procede, Qwen4-35B-A3B, en 19 de las pruebas y empata con él en WebArena-Verified, según la misma tabla. En MCP-Atlas, por ejemplo, obtiene un 85,7 % frente al 83,0 % del original; el grande llega al 89,8 %."
+     },
+     {
+      "h": "Dos licencias distintas"
+     },
+     {
+      "p": "El pequeño se publica con licencia Apache 2.0. El grande usa la Qwen Community License 1.0, que exige una licencia aparte de Qwen para el uso comercial a quienes ofrezcan modelos como servicio o asistentes de trabajo con IA. El uso interno queda exento si no da acceso a terceros."
+     },
+     {
+      "p": "Esa licencia obliga además a mostrar de forma destacada el nombre del modelo en los productos o servicios comerciales que superen los 100.000.000 de usuarios activos mensuales o los 20.000.000 de dólares de ingresos mensuales, o su equivalente en otras monedas."
+     }
+    ]
+   },
+   "en": {
+    "slug": "ant-group-releases-agent-venus-two-open-models-for-operating-software",
+    "titulo": "Ant Group releases Agent-Venus, two open models for operating software and files",
+    "bajada": "The smaller one is distributed under the Apache 2.0 license. The larger one carries a Qwen license that limits some commercial uses.",
+    "esencial": "Ant Group opens two agent models that work with tools, browsers and desktop applications.",
+    "dato": {
+     "valor": "17 of 20",
+     "texto": "capability benchmarks on which the larger model ranks first outright, according to its authors"
+    },
+    "cuerpo": [
+     {
+      "p": "Ant Group's Venus team has published on Hugging Face the weights of Agent-Venus, a family of two multimodal models designed to act as agents: they work with tools, files, browsers and desktop applications. The authors say they trained them to complete tasks efficiently while respecting the scope of the user's request."
+     },
+     {
+      "p": "Both use a mixture-of-experts architecture, in which only some of the parameters are active. Agent-Venus-125BA6B has 125 billion in total and 6 billion active, and is based on Qwen3.8-Flash-Next. Agent-Venus-35BA3B has 35 billion, with 3 billion active, and is based on Qwen4-35B-A3B."
+     },
+     {
+      "h": "Results"
+     },
+     {
+      "p": "According to the team's own evaluations, which compare seven models, the larger one ranks first outright on 17 of 20 capability benchmarks and shares first place with the smaller one on Skill-Use, at 76.3%. DeepSeek-V4.1-Flash-1017 leads on the other two, Terminal-Bench 4.1 and ALE-CLI."
+     },
+     {
+      "p": "The smaller model outperforms the one it is derived from, Qwen4-35B-A3B, on 19 of the benchmarks and ties it on WebArena-Verified, according to the same evaluations. On MCP-Atlas, for example, it scores 85.7%, compared with 83.0% for the original; the larger model reaches 89.8%."
+     },
+     {
+      "h": "Two different licenses"
+     },
+     {
+      "p": "The smaller model is released under Apache 2.0. The larger one uses the Qwen Community License 1.0, which requires businesses offering models as a service or AI work assistants to obtain a separate license from Qwen for commercial use. Internal use is exempt if it does not give third parties access."
+     },
+     {
+      "p": "That license also requires the model name to be prominently displayed in commercial products or services with more than 100,000,000 monthly active users or $20,000,000 in monthly revenue, or the equivalent in other currencies."
+     }
+    ]
+   }
+  },
+  {
+   "id": "b0752e714401",
+   "seccion": "abierto",
+   "fecha": "2026-12-29",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/sand-ai/MAGI-2"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "sand-ai-publica-los-pesos-de-magi-2-un-modelo-que-genera-video-y",
+    "titulo": "Sand AI publica los pesos de MAGI-2, un modelo que genera vídeo y sonido a la vez",
+    "bajada": "Tiene 482.000 millones de parámetros y necesita ocho GPU de gran memoria. Su licencia restringe el uso comercial.",
+    "esencial": "Sand AI publica MAGI-2, que crea vídeo con sonido en una pasada, con licencia restrictiva.",
+    "dato": {
+     "valor": "482.000 millones",
+     "texto": "parámetros totales de MAGI-2, de los que unos 27.000 millones se activan por token"
+    },
+    "cuerpo": [
+     {
+      "p": "Sand AI ha publicado en Hugging Face los pesos de MAGI-2, un modelo que, según su ficha, genera un vídeo junto con su sonido en una sola pasada. Puede partir de un texto, de un texto con una imagen como primer fotograma, o de un texto acompañado de imágenes, vídeos y audio de referencia."
+     },
+     {
+      "p": "El modelo tiene 482.000 millones de parámetros, de los que unos 27.000 millones están activos por token. Produce vídeo a 540p o 720p, a 25 o 12,5 fotogramas por segundo, con audio estéreo de 44,1 kHz. Vídeo, audio y texto comparten una única secuencia sobre un eje temporal común."
+     },
+     {
+      "h": "Qué hace falta para usarlo"
+     },
+     {
+      "p": "Los pesos del transformador, repartidos en 41 archivos, ocupan unos 965 GB. La ficha indica que se necesitan ocho GPU con unos 240 GB de memoria cada una, y que las de 80 GB o 141 GB no pueden alojar los pesos. El programa vLLM-Omni admite MAGI-2 con cuantización y descarga por capas para GPU de 80 GB o más."
+     },
+     {
+      "p": "El repositorio contiene los pesos del componente central, el transformador de difusión. Para funcionar, MAGI-2 necesita también un codificador de texto, dos componentes que codifican vídeo y audio y un decodificador de vídeo propio, que se descargan de otros repositorios. El código de inferencia se publica aparte."
+     },
+     {
+      "h": "Una licencia propia"
+     },
+     {
+      "p": "MAGI-2 se rige por la MAGI Model Community License, fechada el 29 de diciembre de 2026, que impone restricciones al uso comercial, la distribución y el entrenamiento de modelos. Su definición de uso comercial abarca tanto el modelo como los contenidos generados, e incluye el empleo para reducir costes operativos."
+     }
+    ]
+   },
+   "en": {
+    "slug": "sand-ai-releases-the-weights-of-magi-2-a-model-that-generates-video",
+    "titulo": "Sand AI releases the weights of MAGI-2, a model that generates video and sound together",
+    "bajada": "It has 482 billion parameters and needs eight GPUs with large memory. Its license restricts commercial use.",
+    "esencial": "Sand AI releases MAGI-2, which makes video with sound in one pass, with license limits.",
+    "dato": {
+     "valor": "482 billion",
+     "texto": "total parameters in MAGI-2, of which about 27 billion are active per token"
+    },
+    "cuerpo": [
+     {
+      "p": "Sand AI has published on Hugging Face the weights of MAGI-2, a model that, according to its model card, generates a video together with its sound in a single pass. It can start from a text prompt, from a prompt plus an image used as the first frame, or from a prompt accompanied by reference images, videos and audio."
+     },
+     {
+      "p": "The model has 482 billion parameters, of which about 27 billion are active per token. It produces video at 540p or 720p, at 25 or 12.5 frames per second, with 44.1 kHz stereo audio. Video, audio and text share a single sequence placed on a common time axis."
+     },
+     {
+      "h": "What it takes to run it"
+     },
+     {
+      "p": "The transformer's weights, split into 41 files, take up about 965 GB. The model card says inference needs eight GPUs with about 240 GB of memory each, and that GPUs with 80 GB or 141 GB cannot hold the weights. The vLLM-Omni software supports MAGI-2 with quantization and layerwise offload for GPUs with 80 GB or more."
+     },
+     {
+      "p": "The repository holds the weights of the core component, the diffusion transformer. To run, MAGI-2 also needs a text encoder, two components that encode video and audio, and its own video decoder, all of which are downloaded from other repositories. The inference code is published separately."
+     },
+     {
+      "h": "A license of its own"
+     },
+     {
+      "p": "MAGI-2 is governed by the MAGI Model Community License, dated December 29, 2026, which places restrictions on commercial use, distribution and model training. Its definition of commercial use covers both the model and the content it generates, and includes use to reduce operating costs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a8f9cde5374d",
+   "seccion": "mercados",
+   "fecha": "2026-12-27",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Bank of Japan",
+     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "el-banco-de-japon-publica-opiniones-a-favor-de-subir-el-tipo-de",
+    "titulo": "El Banco de Japón publica opiniones a favor de subir el tipo de interés en diciembre",
+    "bajada": "El resumen de la reunión del 17 y 18 de diciembre recoge inquietud por la debilidad del yen y dudas sobre el consumo.",
+    "esencial": "El Banco de Japón difunde opiniones favorables a subir tipos y su inquietud por el yen.",
+    "dato": {
+     "valor": "2 %",
+     "texto": "nivel aproximado de la inflación subyacente en Japón, según una de las opiniones recogidas"
+    },
+    "cuerpo": [
+     {
+      "p": "El Banco de Japón publicó el 28 de diciembre el resumen de opiniones de su reunión de política monetaria del 17 y 18 de diciembre. Una de ellas considera apropiado subir en esa reunión el tipo de interés oficial y ajustar el grado de relajación monetaria. El documento no atribuye las opiniones a miembros concretos."
+     },
+     {
+      "p": "Esa opinión se apoya en que la economía y los precios evolucionan en general según el escenario previsto, con una inflación subyacente en torno al 2 %, el objetivo del banco. Añade que las condiciones financieras siguen siendo acomodaticias y que conviene vigilar varios riesgos al alza para los precios."
+     },
+     {
+      "h": "El yen y los precios"
+     },
+     {
+      "p": "Otra opinión señala que el yen ha estado presionado a la baja mientras Estados Unidos y Europa giraban hacia subidas de tipos. Precisa que la política monetaria no tiene como objetivo directo el tipo de cambio, pero lo considera uno de los factores que más influyen en los precios internos."
+     },
+     {
+      "p": "Entre los factores inflacionarios, el resumen cita la situación en Oriente Próximo, con mayores costes de transporte del crudo y de seguros, y el encarecimiento de los chips de memoria por la demanda mundial ligada a la inteligencia artificial. En sentido contrario, la rebaja del impuesto al consumo prevista para la próxima primavera probablemente reducirá la inflación de los hogares."
+     },
+     {
+      "h": "Opiniones divididas sobre el consumo"
+     },
+     {
+      "p": "El resumen describe una recuperación moderada de la economía, con cierta debilidad en algunos aspectos. Sobre el consumo hay lecturas distintas: una opinión destaca que el consumo privado cayó por segundo trimestre consecutivo entre julio y septiembre y sigue sin impulso, mientras otra lo juzga resistente por ahora."
+     }
+    ]
+   },
+   "en": {
+    "slug": "bank-of-japan-publishes-opinions-in-favor-of-raising-its-interest-rate",
+    "titulo": "Bank of Japan publishes opinions in favor of raising its interest rate in December",
+    "bajada": "The summary of the December 17 and 18 meeting shows concern about the weak yen and doubts about consumption.",
+    "esencial": "The Bank of Japan releases opinions favoring a rate hike and voicing concern about the yen.",
+    "dato": {
+     "valor": "2%",
+     "texto": "approximate level of underlying inflation in Japan, according to one of the opinions in the summary"
+    },
+    "cuerpo": [
+     {
+      "p": "The Bank of Japan published on December 28 the summary of opinions from its monetary policy meeting of December 17 and 18. One of them considers it appropriate to raise the policy interest rate at that meeting and adjust the degree of monetary accommodation. The document does not attribute the opinions to specific members."
+     },
+     {
+      "p": "That opinion rests on economic activity and prices developing generally in line with the baseline scenario, with underlying inflation at around 2%, the bank's target. It adds that financial conditions have remained accommodative and that attention is warranted on various upside risks to prices."
+     },
+     {
+      "h": "The yen and prices"
+     },
+     {
+      "p": "Another opinion notes that the yen has been under downward pressure amid a shift to rate hikes in the United States and Europe. It says monetary policy does not directly target exchange rates, but regards them as one of the most important factors affecting domestic prices."
+     },
+     {
+      "p": "Among inflationary factors, the summary cites the situation in the Middle East, with higher crude oil transportation costs and insurance premiums, and the rise in memory chip prices due to global AI-related demand. In the other direction, the consumption tax cut expected next spring is likely to lower the inflation rate faced by households."
+     },
+     {
+      "h": "Split views on consumption"
+     },
+     {
+      "p": "The summary describes a moderate economic recovery, with some weakness in part. Readings of consumption differ: one opinion points out that private consumption declined for the second consecutive quarter in July-September and continues to lack momentum, while another assesses household consumption as currently resilient."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dc87e463d8a7",
+   "seccion": "abierto",
+   "fecha": "2026-12-28",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "sensenova-publica-un-modelo-abierto-de-decision-que-responde-con",
+    "titulo": "SenseNova publica un modelo abierto de decisión que responde con probabilidades",
+    "bajada": "SenseNova-Decision-4B admite texto, imágenes y vídeo, y se distribuye con licencia Apache 2.0.",
+    "esencial": "SenseNova-Decision-4B elige, puntúa y localiza en texto, imagen y vídeo, con licencia abierta.",
+    "dato": {
+     "valor": "79,02",
+     "texto": "puntuación en Vision Public, del Decision Index, según sus autores"
+    },
+    "cuerpo": [
+     {
+      "p": "SenseNova publicó el 23 de diciembre SenseNova-Decision-4B, un modelo de 4.000 millones de parámetros diseñado para tomar decisiones acotadas. Recibe un contexto, preguntas y respuestas candidatas, con imágenes o un vídeo opcionales, y devuelve datos estructurados en formato JSON, como la probabilidad de cada opción."
+     },
+     {
+      "p": "El modelo puede escoger entre 1 y 255 candidatos, estimar si una afirmación es verdadera y puntuar en una escala de hasta 10 niveles. A partir de una descripción, también localiza un objeto en una imagen o un suceso en un vídeo. Sus autores lo proponen para clasificar intenciones, dirigir peticiones a herramientas o verificar contenidos."
+     },
+     {
+      "h": "Resultados y publicación"
+     },
+     {
+      "p": "Según sus autores, obtiene 79,02 puntos en Vision Public, la parte visual del Decision Index, donde se atribuyen el primer puesto entre los modelos de unos 4.000 millones de parámetros. En Text Public, la parte de texto, declaran 75,80 puntos."
+     },
+     {
+      "p": "Se publican los pesos y el código de inferencia en Python, con licencia Apache 2.0. Desde el 24 de diciembre hay además dos versiones comprimidas, de 4,502 GB y 2,763 GB, que requieren un archivo adicional de 0,672 GB. Los idiomas principales son el chino y el inglés, y el contexto llega a 256K tokens."
+     }
+    ]
+   },
+   "en": {
+    "slug": "sensenova-releases-an-open-decision-model-that-answers-with",
+    "titulo": "SenseNova releases an open decision model that answers with probabilities",
+    "bajada": "SenseNova-Decision-4B accepts text, images and video, and is distributed under the Apache 2.0 license.",
+    "esencial": "SenseNova-Decision-4B chooses, scores and locates in text, images and video; it is open.",
+    "dato": {
+     "valor": "79.02",
+     "texto": "score on Vision Public, part of the Decision Index, according to its authors"
+    },
+    "cuerpo": [
+     {
+      "p": "SenseNova released SenseNova-Decision-4B on December 23, a 4-billion-parameter model designed to make narrowly defined decisions. It takes a context, questions and candidate answers, optionally accompanied by images or one video, and returns structured data in JSON format, such as the probability of each option."
+     },
+     {
+      "p": "The model can choose among 1 to 255 candidates, estimate whether a statement is true and score on a scale of up to 10 levels. Given a description, it can also locate an object in an image or an event in a video. Its authors propose it for classifying intent, routing requests to tools or verifying content."
+     },
+     {
+      "h": "Results and release"
+     },
+     {
+      "p": "According to its authors, it scores 79.02 on Vision Public, the visual part of the Decision Index, where they claim first place among models of around 4 billion parameters. On Text Public, the text part, they report a score of 75.80."
+     },
+     {
+      "p": "The weights and Python inference code are published under the Apache 2.0 license. Two compressed versions, of 4.502 GB and 2.763 GB, have also been available since December 24; they require an additional 0.672 GB file. The primary languages are Chinese and English, and the context window reaches up to 256K tokens."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ce054c200a0b",
+   "seccion": "ciencia",
+   "fecha": "2026-12-28",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "NASA",
+     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "la-nasa-destaca-una-imagen-del-telescopio-webb-del-cumulo-estelar-ngc",
+    "titulo": "La NASA destaca una imagen del telescopio Webb del cúmulo estelar NGC 602",
+    "bajada": "La región, en la Pequeña Nube de Magallanes, probablemente empezó a formar estrellas hace 8 millones de años.",
+    "esencial": "El telescopio Webb retrata NGC 602, un cúmulo de estrellas en la Pequeña Nube de Magallanes.",
+    "dato": {
+     "valor": "8 millones de años",
+     "texto": "tiempo transcurrido desde el probable inicio de la formación de estrellas en la región"
+    },
+    "cuerpo": [
+     {
+      "p": "La NASA difundió el 28 de diciembre una imagen del telescopio espacial James Webb, fechada el 18 de diciembre, que muestra NGC 602. Se trata de un cúmulo de estrellas situado en la Pequeña Nube de Magallanes."
+     },
+     {
+      "p": "Según la agencia, la formación de estrellas en esta región comenzó probablemente hace 8 millones de años, cuando dos capas de gas hidrógeno chocaron entre sí. Las primeras estrellas empezaron a brillar hace 4 o 5 millones de años, y hace 2 millones de años se produjo otro brote de estrellas nuevas."
+     }
+    ]
+   },
+   "en": {
+    "slug": "nasa-features-a-webb-telescope-image-of-the-star-cluster-ngc-602",
+    "titulo": "NASA features a Webb telescope image of the star cluster NGC 602",
+    "bajada": "The region, in the Small Magellanic Cloud, likely began forming stars 8 million years ago.",
+    "esencial": "The Webb telescope pictures NGC 602, a star cluster in the Small Magellanic Cloud.",
+    "dato": {
+     "valor": "8 million years",
+     "texto": "time since star formation likely began in the region"
+    },
+    "cuerpo": [
+     {
+      "p": "NASA published on December 28 an image from the James Webb Space Telescope, dated December 18, that shows NGC 602. It is a star cluster located in the Small Magellanic Cloud."
+     },
+     {
+      "p": "According to the agency, star formation in this region likely began 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars began to shine 4 or 5 million years ago, and another burst of new stars came 2 million years ago."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.40218",
+   "seccion": "ciencia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "Intrinsically stretchable radiofrequency carbon nanotube transistors and integrated circuits",
+    "autores": [
+     "Yuya Nishio",
+     "Donglai Zhong",
+     "Rohith Soman",
+     "Jaeyong Ahn",
+     "Kyun Kyu Kim",
+     "Jeong-kyu Kim",
+     "Jerika Chiong",
+     "Hao Lyu",
+     "Hyukmin Kweon",
+     "Myeong-ho Kim",
+     "Muhammad Khatib",
+     "Jeffrey B. -H. Tok",
+     "Srabanti Chowdhury",
+     "Boris Murmann",
+     "Zhenan Bao"
+    ],
+    "url": "https://arxiv.org/abs/2612.40218"
+   },
+   "es": {
+    "slug": "un-estudio-presenta-transistores-estirables-que-funcionan-en",
+    "titulo": "Un estudio presenta transistores estirables que funcionan en radiofrecuencia",
+    "bajada": "Están hechos con nanotubos de carbono y apuntan a dispositivos inalámbricos que se integren con tejidos biológicos.",
+    "esencial": "Investigadores crean transistores estirables de nanotubos que operan en radiofrecuencia.",
+    "dato": {
+     "valor": "26,3 MHz",
+     "texto": "frecuencia de conmutación de los osciladores en anillo, según los autores"
+    },
+    "cuerpo": [
+     {
+      "p": "Un estudio publicado como preprint en arXiv describe transistores y circuitos integrados de nanotubos de carbono que son estirables por sí mismos. Sus autores afirman que son los primeros de este tipo capaces de operar tanto con un consumo ultrabajo como en radiofrecuencia."
+     },
+     {
+      "p": "El trabajo parte de un problema de la electrónica para la piel, destinada a la vigilancia de la salud, las interfaces neuronales o la robótica blanda. Los componentes rígidos no son compatibles mecánicamente con los sistemas blandos, y los estirables han rendido hasta ahora varios órdenes de magnitud menos, según los autores."
+     },
+     {
+      "h": "Cómo lo consiguen"
+     },
+     {
+      "p": "El equipo diseñó materiales y un proceso de fabricación para construir transistores con doble puerta, lo que mejora el control electrostático y reduce la resistencia en los contactos. Así, el rendimiento pasa a depender sobre todo del canal del transistor, y se aprovecha la ventaja de reducirlo por debajo de una micra."
+     },
+     {
+      "p": "Los autores informan de circuitos lógicos que funcionan a 110 mV con consumos del orden de picovatios, y de osciladores a 26,3 MHz, frecuencia que cumple los requisitos de la identificación por radiofrecuencia (RFID). Las frecuencias de corte de los transistores superan los 536 MHz, la extrínseca, y los 1,2 GHz, la intrínseca."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-presents-stretchable-transistors-that-operate-at-radio",
+    "titulo": "Study presents stretchable transistors that operate at radio frequencies",
+    "bajada": "They are made with carbon nanotubes and are aimed at wireless devices that integrate with biological tissues.",
+    "esencial": "Researchers build stretchable carbon nanotube transistors that work at radio frequencies.",
+    "dato": {
+     "valor": "26.3 MHz",
+     "texto": "switching frequency of the ring oscillators, according to the authors"
+    },
+    "cuerpo": [
+     {
+      "p": "A study published as a preprint on arXiv describes carbon nanotube transistors and integrated circuits that are intrinsically stretchable. Its authors say they are the first of their kind to operate both at ultra-low power and at radio frequencies."
+     },
+     {
+      "p": "The work starts from a problem in skin electronics, which are intended for health monitoring, neural interfaces and soft robotics. Rigid components are mechanically incompatible with soft systems, while stretchable ones have so far shown performance orders of magnitude lower, according to the authors."
+     },
+     {
+      "h": "How they do it"
+     },
+     {
+      "p": "The team designed materials and a fabrication process to build dual-gate transistors, which improves electrostatic control and reduces contact resistance. As a result, performance comes to depend mainly on the transistor's channel, making it possible to benefit from shrinking that channel to below one micron."
+     },
+     {
+      "p": "The authors report logic circuits that run at 110 mV with power at the picowatt level, and oscillators switching at 26.3 MHz, a frequency that meets the requirements of radio-frequency identification (RFID). The transistors' cutoff frequencies exceed 536 MHz for the extrinsic value and 1.2 GHz for the intrinsic one."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.41450",
+   "seccion": "ia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": true,
+   "fuentes": [],
+   "paper": {
+    "titulo": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "autores": [
+     "Yuxuan Zhang",
+     "Haoxiang Cao",
+     "Weicheng Gu",
+     "Weichu Xie",
+     "Hao Zhang",
+     "Yiwen Xie",
+     "Zhishang Xiang",
+     "Junwen Miao",
+     "Dingjie Song",
+     "Zining Huang",
+     "Liya Zhu",
+     "Jiarong Liang",
+     "Cong Wei",
+     "Rui-Jie Zhu",
+     "Ruoxi Ning",
+     "Haohang Huang",
+     "Xuan Lu",
+     "Wenlong Deng",
+     "Jingzhe Ding",
+     "Yifu Luo",
+     "Zehao Jin",
+     "Zelin Zhao",
+     "Hao Yu",
+     "Shukai Liu",
+     "Siwei Wu",
+     "Zhiheng Lyu",
+     "Jiajun Shi",
+     "Yu Wang",
+     "Yueyang Wang",
+     "Yuxuan Wu",
+     "Jingyuan Zhang",
+     "Han Zhou",
+     "Penghui Du",
+     "Xingwei Qu",
+     "Haodong Duan",
+     "Ziyang Wu",
+     "Cheng Luo",
+     "Jun Feng",
+     "Yuyu Zhang",
+     "Mohan Zhang",
+     "Xiaoyu Shen",
+     "Yaxin Du",
+     "Chengyi Yang",
+     "Zhiling Yan",
+     "Yuwen Li",
+     "Haotian Luo",
+     "Xian Wu",
+     "Jiajun Wu",
+     "Shaoyong Li",
+     "Yipeng Zhu",
+     "Zhengkang Guo",
+     "Tuney Zheng",
+     "Jian Yang",
+     "Yuhao Wu",
+     "Chenghua Lin",
+     "Ge Zhang",
+     "Dongfu Jiang",
+     "Ping Nie",
+     "Rui Meng",
+     "Wenhu Chen",
+     "Shen Yan",
+     "Kelsey R. Allen"
+    ],
+    "url": "https://arxiv.org/abs/2612.41450"
+   },
+   "es": {
+    "slug": "un-estudio-mide-si-los-agentes-de-ia-saben-mejorar-el-software-que-los",
+    "titulo": "Un estudio mide si los agentes de IA saben mejorar el software que los dirige",
+    "bajada": "La prueba RSIBench evalúa siete modelos con tareas que no vieron durante el proceso. Claude Opus 5 mejora con claridad y GPT-5.5, apenas.",
+    "esencial": "Una prueba mide si los agentes de IA mejoran su propio software; el avance es desigual.",
+    "dato": {
+     "valor": "+8,33 puntos",
+     "texto": "puntos porcentuales que gana Claude Opus 5 en las tareas reservadas, según los autores"
+    },
+    "cuerpo": [
+     {
+      "p": "Un preprint publicado en arXiv presenta RSIBench, una prueba que mide si los agentes de inteligencia artificial pueden mejorar su propio arnés, el software que determina cómo un modelo de lenguaje usa el contexto, las herramientas y las respuestas que recibe. Los autores lo ven como un paso concreto hacia la automejora recursiva, en la que un sistema se perfecciona una y otra vez."
+     },
+     {
+      "p": "En cada ronda, el agente examina el registro de sus tareas y revisa su arnés, un programa de código abierto llamado Pi, mientras los pesos del modelo permanecen fijos. Si el cambio mejora los resultados en las tareas de entrenamiento, sustituye a la versión anterior y sirve de base para la siguiente revisión."
+     },
+     {
+      "p": "El estudio evalúa siete modelos en 100 tareas de cuatro ámbitos: terminal, aprendizaje de entornos, ingeniería de software y ciencia. La mejora se calcula como la diferencia entre la puntuación del arnés final y la del inicial en tareas reservadas, algo que, según los autores, la mayoría de los trabajos previos no hacía."
+     },
+     {
+      "h": "Resultados desiguales"
+     },
+     {
+      "p": "Según los autores, Claude Opus 5 mejora 8,33 puntos porcentuales en el conjunto de tareas reservadas. GPT-5.5 apenas gana 0,55 puntos y de forma irregular: en ciencia progresa en las tareas de entrenamiento, pero pierde 8,33 puntos en las reservadas. Para los autores, esto muestra la importancia de evaluar con tareas no vistas."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-tests-whether-ai-agents-can-improve-the-software-that-steers",
+    "titulo": "Study tests whether AI agents can improve the software that steers them",
+    "bajada": "The RSIBench benchmark evaluates seven models on tasks they did not see during the process. Claude Opus 5 improves clearly, GPT-5.5 only slightly.",
+    "esencial": "A benchmark tests whether AI agents can improve their own software; the gains are uneven.",
+    "dato": {
+     "valor": "+8.33 points",
+     "texto": "percentage-point gain by Claude Opus 5 on the held-out tasks, according to the authors"
+    },
+    "cuerpo": [
+     {
+      "p": "A preprint published on arXiv presents RSIBench, a benchmark that tests whether artificial intelligence agents can improve their own harness, the software that shapes how a language model uses context, tools and feedback. The authors see it as a concrete step toward recursive self-improvement, in which a system improves itself again and again."
+     },
+     {
+      "p": "In each round, the agent examines the record of its tasks and revises its harness, an open-source program called Pi, while the model weights remain fixed. If the change improves results on the training tasks, it replaces the previous version and serves as the basis for the next revision."
+     },
+     {
+      "p": "The study evaluates seven models on 100 tasks across four areas: terminal, environment learning, software engineering and science. Improvement is calculated as the final harness's score minus the initial harness's score on held-out tasks, a kind of evaluation that, according to the authors, most prior work did not do."
+     },
+     {
+      "h": "Uneven results"
+     },
+     {
+      "p": "Claude Opus 5 gains 8.33 percentage points across all held-out tasks, the authors report. GPT-5.5 gains only 0.55 points, and unevenly: in science it improves on the training tasks but loses 8.33 points on the held-out ones. For the authors, this underscores the importance of evaluating on unseen tasks."
+     }
+    ]
+   }
+  }
+ ],
+ "prueba": true
+}
