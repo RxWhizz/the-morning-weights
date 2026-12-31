@@ -1,6 +1,30 @@
 {
  "avisos": [
   {
+   "id": "1bde1a3ae1e4",
+   "seccion": "mercados",
+   "hora": "2026-12-31T21:36:33+00:00",
+   "caduca": "2027-01-01T09:36:33+00:00",
+   "fuente": {
+    "nombre": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+   },
+   "es": "Trump eleva del 25 % al 35 % los aranceles a los vehículos de pasajeros canadienses",
+   "en": "Trump raises tariffs on Canadian passenger vehicles from 25% to 35%"
+  },
+  {
+   "id": "1eb9a5af4c1a",
+   "seccion": "mercados",
+   "hora": "2026-12-31T21:30:00+00:00",
+   "caduca": "2027-01-01T09:30:00+00:00",
+   "fuente": {
+    "nombre": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+   },
+   "es": "Trump grava con un 35 % piezas clave de autos de Canadá y exime su contenido de EE. UU. si cumplen el T-MEC",
+   "en": "Trump sets 35% tariff on core Canadian auto parts, exempting US content in those that qualify under USMCA"
+  },
+  {
    "id": "627fe7917452",
    "seccion": "mercados",
    "hora": "2026-12-31T21:22:31+00:00",
