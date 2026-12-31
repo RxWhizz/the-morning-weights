@@ -1,0 +1,494 @@
+{
+ "edicion": "2026-12-31",
+ "notas": [
+  {
+   "id": "8fae97a2f64f",
+   "seccion": "mercados",
+   "fecha": "2026-12-30",
+   "principal": true,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
+    {
+     "nombre": "Federal Reserve (2)",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "la-reserva-federal-publica-las-actas-de-su-reunion-del-8-y-9-de",
+    "titulo": "La Reserva Federal publica las actas de su reunión del 8 y 9 de diciembre",
+    "bajada": "El documento corresponde al Comité Federal de Mercado Abierto y puede consultarse en la web del banco central estadounidense.",
+    "esencial": "La Fed difundió el 30 de diciembre las actas de la reunión de su comité del 8 y 9.",
+    "dato": {
+     "valor": "Tres semanas",
+     "texto": "plazo habitual entre la decisión de política monetaria y la publicación de las actas"
+    },
+    "cuerpo": [
+     {
+      "p": "La Reserva Federal de Estados Unidos publicó el miércoles 30 de diciembre de 2026 las actas de la reunión que su Comité Federal de Mercado Abierto celebró los días 8 y 9 del mismo mes. El texto está disponible en la web de la institución, en HTML y en PDF."
+     },
+     {
+      "p": "Las actas de cada reunión ordinaria del comité se publican, por lo general, tres semanas después del día de la decisión de política monetaria. Según la Reserva Federal, sus descripciones de la situación económica y financiera se basan únicamente en la información de que disponía el comité en el momento de la reunión."
+     },
+     {
+      "p": "De esa misma reunión ya se conocían las proyecciones económicas: la Junta de la Reserva Federal y el Comité Federal de Mercado Abierto las difundieron en diciembre, en un comunicado fechado el día 9, cuando terminó el encuentro."
+     }
+    ]
+   },
+   "en": {
+    "slug": "federal-reserve-releases-minutes-of-its-december-8-9-meeting",
+    "titulo": "Federal Reserve releases minutes of its December 8-9 meeting",
+    "bajada": "The document covers the Federal Open Market Committee meeting and can be viewed on the U.S. central bank's website.",
+    "esencial": "The Fed on December 30 released the minutes of its committee's December 8-9 meeting.",
+    "dato": {
+     "valor": "Three weeks",
+     "texto": "usual time between the monetary policy decision and publication of the minutes"
+    },
+    "cuerpo": [
+     {
+      "p": "The U.S. Federal Reserve on Wednesday, December 30, 2026, released the minutes of the meeting its Federal Open Market Committee held on December 8 and 9. The text is available on the institution's website in HTML and PDF formats."
+     },
+     {
+      "p": "The minutes of each regularly scheduled committee meeting are generally published three weeks after the day of the policy decision. According to the Federal Reserve, their descriptions of economic and financial conditions are based solely on the information that was available to the committee at the time of the meeting."
+     },
+     {
+      "p": "The economic projections from that same meeting were already public. The Federal Reserve Board and the Federal Open Market Committee released them in December, in a statement dated December 9, the day the meeting ended."
+     }
+    ]
+   }
+  },
+  {
+   "id": "4d89e3707a11",
+   "seccion": "mercados",
+   "fecha": "2026-12-31",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+     "nombre": "White House (2)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "trump-impone-un-arancel-del-15-al-cobre-refinado-desde-el-1-de-enero",
+    "titulo": "Trump impone un arancel del 15 % al cobre refinado desde el 1 de enero de 2027",
+    "bajada": "La proclamación, firmada el 30 de diciembre, eleva el gravamen al 30 % a partir del 1 de enero de 2028 y abre la puerta a negociar con otros países.",
+    "esencial": "EE. UU. gravará el cobre refinado importado con un 15 % en 2027 y un 30 % desde 2028.",
+    "dato": {
+     "valor": "30 %",
+     "texto": "arancel a las importaciones de cobre refinado a partir del 1 de enero de 2028"
+    },
+    "cuerpo": [
+     {
+      "p": "El presidente de Estados Unidos, Donald Trump, firmó el 30 de diciembre de 2026 una proclamación que grava con un 15 % las importaciones de cobre refinado, incluidas las aleaciones, desde el 1 de enero de 2027. El tipo pasará al 30 % el 1 de enero de 2028."
+     },
+     {
+      "p": "El primer tramo estará en vigor hasta el 31 de diciembre de 2027 y el segundo no tiene fecha de fin, salvo que se reduzcan, modifiquen o anulen de forma expresa. Ambos se suman a los demás derechos y cargas aplicables a esos productos, a menos que la proclamación indique otra cosa."
+     },
+     {
+      "h": "Los motivos alegados"
+     },
+     {
+      "p": "La medida se apoya en la sección 232 de la Ley de Expansión Comercial de 1962, relativa a la seguridad nacional. Según la proclamación, el secretario de Comercio informó de que la producción de las refinerías estadounidenses debe crecer más deprisa para atender la demanda y reducir la dependencia de las importaciones, que han aumentado en el último año."
+     },
+     {
+      "p": "Trump ya había fijado un régimen arancelario para el cobre con una proclamación del 30 de julio de 2025, modificada después en otras posteriores. La Casa Blanca recuerda que aquella medida aplicó a ciertos productos de cobre el mismo tipo del 50 % que al acero y al aluminio."
+     },
+     {
+      "h": "Negociaciones y próximos pasos"
+     },
+     {
+      "p": "El representante comercial y el secretario de Comercio podrán negociar acuerdos sobre los artículos de cobre importados de cualquier país. Comercio podrá suspender o modificar las medidas para productos de países con los que Estados Unidos haya cerrado un acuerdo comercial antes o en la fecha del 1 de enero de 2028."
+     },
+     {
+      "p": "Los importadores deberán facilitar a la agencia de aduanas la información necesaria para identificar los países donde se fundió y se coló el cobre. Además, el Departamento de Comercio propondrá en las próximas semanas nuevas inclusiones en los aranceles a los derivados del cobre, según la Casa Blanca."
+     }
+    ]
+   },
+   "en": {
+    "slug": "trump-sets-a-15-tariff-on-refined-copper-imports-starting-january-1",
+    "titulo": "Trump sets a 15% tariff on refined copper imports starting January 1, 2027",
+    "bajada": "The proclamation, signed December 30, raises the duty to 30% on January 1, 2028, and leaves room for negotiations with other countries.",
+    "esencial": "The U.S. will tax refined copper imports at 15% in 2027 and 30% starting in 2028.",
+    "dato": {
+     "valor": "30%",
+     "texto": "tariff on refined copper imports starting January 1, 2028"
+    },
+    "cuerpo": [
+     {
+      "p": "President Donald Trump signed a proclamation on December 30, 2026, imposing a 15% tariff on imports of refined copper, including copper alloys, effective January 1, 2027. The rate will rise to 30% on January 1, 2028."
+     },
+     {
+      "p": "The first rate runs through December 31, 2027, and the second has no end date, unless they are expressly reduced, modified or terminated. Both come on top of any other duties, fees and charges that apply to those products, except where the proclamation states otherwise."
+     },
+     {
+      "h": "The stated reasons"
+     },
+     {
+      "p": "The measure relies on Section 232 of the Trade Expansion Act of 1962, which concerns national security. According to the proclamation, the secretary of commerce advised that U.S. copper refinery production needs to increase more quickly to meet demand and reduce reliance on imports, which have risen in the past year."
+     },
+     {
+      "p": "Trump had already set up a tariff regime for copper in a proclamation dated July 30, 2025, which later proclamations modified. The White House notes that the 2025 measure applied to certain copper products the same 50% rate as steel and aluminum."
+     },
+     {
+      "h": "Negotiations and next steps"
+     },
+     {
+      "p": "The U.S. trade representative and the secretary of commerce may negotiate agreements on copper articles imported from any country. The secretary of commerce may pause or modify the measures for products of countries with which the United States has concluded a trade agreement by January 1, 2028."
+     },
+     {
+      "p": "Importers will have to give U.S. Customs and Border Protection the information needed to identify the countries where the copper was smelted and cast. In addition, the Commerce Department will propose further inclusions to the tariffs on copper derivatives in the coming weeks, according to the White House."
+     }
+    ]
+   }
+  },
+  {
+   "id": "57e7b09ac582",
+   "seccion": "mercados",
+   "fecha": "2026-12-31",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/"
+    },
+    {
+     "nombre": "White House (2)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "trump-prohibe-por-orden-ejecutiva-los-envios-de-dinero-a-somalia-desde",
+    "titulo": "Trump prohíbe por orden ejecutiva los envíos de dinero a Somalia desde Estados Unidos",
+    "bajada": "La Casa Blanca alega el riesgo de que los fondos lleguen a Al Shabab. La orden exceptúa parte de la ayuda humanitaria y ciertas actividades comerciales.",
+    "esencial": "Una orden prohíbe enviar dinero a Somalia desde EE. UU., con varias excepciones.",
+    "dato": {
+     "valor": "más de 3.000 millones de dólares",
+     "texto": "remesas familiares que Somalia recibe al año, según la Casa Blanca"
+    },
+    "cuerpo": [
+     {
+      "p": "El presidente de Estados Unidos, Donald Trump, firmó el 30 de diciembre de 2026 una orden ejecutiva que prohíbe las transferencias de dinero a Somalia desde Estados Unidos o a través de su territorio. El veto alcanza también a las que haga una persona estadounidense, esté donde esté."
+     },
+     {
+      "p": "Quedan fuera de la prohibición las gestiones oficiales del Gobierno estadounidense, determinadas prestaciones de ayuda humanitaria y ciertas actividades comerciales. El secretario del Tesoro podrá conceder más licencias. La orden prohíbe asimismo cualquier transacción que intente eludirla."
+     },
+     {
+      "h": "Los argumentos de la Casa Blanca"
+     },
+     {
+      "p": "El Gobierno sostiene que busca impedir que dinero procedente de Estados Unidos acabe en manos de Al Shabab, grupo vinculado a Al Qaeda y designado organización terrorista extranjera. Según la Casa Blanca, Somalia recibe más de 3.000 millones de dólares anuales en remesas familiares, que ese grupo intercepta de forma habitual."
+     },
+     {
+      "p": "La Casa Blanca afirma también que Al Shabab obtiene más de 100 millones de dólares al año extorsionando a empresas y particulares. Añade que Kenia, junto con Interpol y el Tesoro estadounidense, ha rastreado fondos salidos de cuentas bancarias de Estados Unidos que, a través de varios países, beneficiaron a ese grupo y a filiales del Estado Islámico."
+     },
+     {
+      "p": "La orden amplía dos emergencias declaradas anteriormente por el presidente Obama, relativas a las actividades de Al Shabab en Somalia y al riesgo de financiación del terrorismo asociado a la actividad económica en el país."
+     },
+     {
+      "p": "En diciembre, el Departamento de Estado había anunciado el fin del estatus de refugiado de los nacionales somalíes. Según la Casa Blanca, esa decisión permite al Departamento de Seguridad Nacional iniciar procedimientos de expulsión contra más de 4.440 personas que entraron como refugiadas y no obtuvieron la residencia permanente legal."
+     }
+    ]
+   },
+   "en": {
+    "slug": "trump-bans-money-transfers-from-the-united-states-to-somalia-by",
+    "titulo": "Trump bans money transfers from the United States to Somalia by executive order",
+    "bajada": "The White House cites the risk of funds reaching al-Shabaab. The order exempts some humanitarian assistance and certain commercial activities.",
+    "esencial": "An executive order bans sending money to Somalia from the U.S., with several exceptions.",
+    "dato": {
+     "valor": "over $3 billion",
+     "texto": "family remittances Somalia receives each year, according to the White House"
+    },
+    "cuerpo": [
+     {
+      "p": "President Donald Trump signed an executive order on December 30, 2026, prohibiting money transfers to Somalia from or through the United States. The ban also covers transfers made by a U.S. person, wherever that person is located."
+     },
+     {
+      "p": "The order exempts the official business of the U.S. government, certain provisions of humanitarian assistance and certain commercial activities. The secretary of the treasury may grant additional licenses. The order also prohibits any transaction that attempts to evade or avoid the ban."
+     },
+     {
+      "h": "The White House's arguments"
+     },
+     {
+      "p": "The administration says it wants to keep money originating in the United States out of the hands of al-Shabaab, a group linked to al-Qaeda and designated a foreign terrorist organization. According to the White House, Somalia receives over $3 billion annually in individual family remittances, which the group routinely intercepts."
+     },
+     {
+      "p": "The White House also says al-Shabaab generates over $100 million per year by extorting local businesses and individuals. It adds that Kenya, in partnership with Interpol and the U.S. Treasury, has traced funds from U.S. bank accounts that passed through multiple third countries and ultimately benefited al-Shabaab and Islamic State affiliates."
+     },
+     {
+      "p": "The order expands on two earlier emergencies declared by President Obama. They concerned the activities of al-Shabaab in Somalia and the risk of terrorist financing associated with economic activity in the country."
+     },
+     {
+      "p": "Earlier in December, the State Department announced the end of refugee status for Somali nationals. According to the White House, that decision allows the Department of Homeland Security to begin removal proceedings against more than 4,440 people who entered as refugees and did not obtain lawful permanent resident status."
+     }
+    ]
+   }
+  },
+  {
+   "id": "7f54bf699954",
+   "seccion": "ciencia",
+   "fecha": "2026-12-30",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "NASA",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "la-nasa-ensayara-la-carga-del-cohete-de-artemis-iii-no-antes-del-6-de",
+    "titulo": "La NASA ensayará la carga del cohete de Artemis III no antes del 6 de enero",
+    "bajada": "El cohete SLS, sin la nave Orion, está en la plataforma 39B del Centro Espacial Kennedy desde su traslado del 28 de diciembre.",
+    "esencial": "La prueba cargará hidrógeno y oxígeno líquidos y se detendrá antes del encendido.",
+    "dato": {
+     "valor": "30 segundos",
+     "texto": "tiempo que marcará la cuenta atrás, antes de un despegue simulado, cuando se interrumpa la secuencia"
+    },
+    "cuerpo": [
+     {
+      "p": "La NASA hará no antes del miércoles 6 de enero una prueba de carga de propelentes del cohete SLS de la misión Artemis III, en el Centro Espacial Kennedy, en Florida. El vehículo está en configuración corta: la etapa central y los dos propulsores sólidos, sin el espaciador ni la nave Orion."
+     },
+     {
+      "p": "El conjunto salió el 28 de diciembre del edificio de ensamblaje hacia la plataforma 39B. Allí los equipos llenarán la etapa central con hidrógeno y oxígeno líquidos para evaluar las nuevas conexiones de desacople rápido fabricadas por la NASA y demostrar procedimientos de carga actualizados."
+     },
+     {
+      "h": "Cómo será la cuenta atrás"
+     },
+     {
+      "p": "El ensayo incluye la fase final, los últimos diez minutos de la cuenta. Los tanques alcanzarán la presión de vuelo y los ingenieros medirán las fugas en las conexiones para comprobar que se mantienen dentro de los límites permitidos, mientras el reloj avanza hasta los 30 segundos previos a un despegue."
+     },
+     {
+      "p": "Después, el reloj volverá a los diez minutos para completar otros objetivos, entre ellos una prueba de presurización destinada a evaluar un método que evite la entrada de contaminación. Los equipos practicarán además operaciones de contingencia, como el paso a sistemas secundarios o redundantes. No habrá encendido ni despegue."
+     },
+     {
+      "h": "La misión"
+     },
+     {
+      "p": "Artemis III llevará a los astronautas de la NASA Randy Bresnik, Andre Douglas y Frank Rubio y al de la Agencia Espacial Europea Luca Parmitano a la órbita terrestre baja. Allí ensayarán maniobras de encuentro y acoplamiento con versiones de prueba de módulos comerciales de alunizaje tripulado. La misión exigirá coordinar el lanzamiento de tres cohetes."
+     }
+    ]
+   },
+   "en": {
+    "slug": "nasa-to-run-artemis-iii-rocket-fueling-test-no-earlier-than-january-6",
+    "titulo": "NASA to run Artemis III rocket fueling test no earlier than January 6",
+    "bajada": "The SLS rocket, without the Orion spacecraft, was rolled out to Launch Pad 39B at Kennedy Space Center on December 28.",
+    "esencial": "The test will load liquid hydrogen and liquid oxygen and stop short of ignition.",
+    "dato": {
+     "valor": "30 seconds",
+     "texto": "time left on the countdown clock, before a simulated liftoff, when the sequence is cut off"
+    },
+    "cuerpo": [
+     {
+      "p": "NASA will conduct a tanking test of the SLS rocket for the Artemis III mission no earlier than Wednesday, January 6, at Kennedy Space Center in Florida. The vehicle is in its short stack configuration: the core stage and twin solid rocket boosters, without the spacer or the Orion spacecraft."
+     },
+     {
+      "p": "The stack left the Vehicle Assembly Building for Launch Pad 39B on December 28. There, teams will load the core stage with liquid hydrogen and liquid oxygen to evaluate new quick disconnect interfaces manufactured by NASA teams and to demonstrate updated propellant loading procedures."
+     },
+     {
+      "h": "How the countdown will work"
+     },
+     {
+      "p": "The test includes terminal count, the final ten minutes of the countdown. The core stage tanks will be brought to flight pressure, and engineers will measure leakage at the interfaces to verify that it stays within allowable limits as the clock runs down to 30 seconds before a launch would occur."
+     },
+     {
+      "p": "The clock will then be reset to ten minutes to complete other objectives, including a pressurization test to evaluate a method for preventing contamination from entering. Teams will also practice contingency operations, such as switching to secondary or redundant systems. There will be no ignition or liftoff."
+     },
+     {
+      "h": "The mission"
+     },
+     {
+      "p": "Artemis III will send NASA astronauts Randy Bresnik, Andre Douglas and Frank Rubio and European Space Agency astronaut Luca Parmitano to low Earth orbit. There they will test rendezvous and docking objectives with test versions of commercial human landing systems. The mission will require coordinating the launches of three rockets."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.44965",
+   "seccion": "ciencia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",
+    "autores": [
+     "Konstantinos Karagiannis"
+    ],
+    "url": "https://arxiv.org/abs/2612.44965"
+   },
+   "es": {
+    "slug": "un-estudio-recalcula-el-coste-cuantico-de-romper-curvas-elipticas-de",
+    "titulo": "Un estudio recalcula el coste cuántico de romper curvas elípticas de 256 bits",
+    "bajada": "Los autores aplican los mismos supuestos a trabajos de 2017 a 2026 sobre P-256 y secp256k1, cuyas cifras más citadas mezclan medidas distintas.",
+    "esencial": "El preprint compara 20 variantes de circuitos de 11 estudios con un mismo modelo.",
+    "dato": {
+     "valor": "479.000",
+     "texto": "cúbits físicos de un ataque dividido en 102 ejecuciones cortas, si se pueden detectar y descartar las fallidas"
+    },
+    "cuerpo": [
+     {
+      "p": "Las estimaciones de los recursos cuánticos necesarios para romper curvas elípticas de 256 bits bajaron mucho en 2026, pero no son directamente comparables. Según los autores de este preprint, mezclan cúbits lógicos y físicos, dos curvas distintas, tiempos de una sola ejecución y tiempos esperados, y diferentes sistemas de corrección de errores."
+     },
+     {
+      "p": "Para compararlas, el estudio recalcula el coste de 20 variantes de circuitos procedentes de 11 trabajos publicados entre 2017 y 2026. Usa un único modelo tolerante a fallos con tres configuraciones de código de superficie; la más agresiva está calibrada con el diseño de Gidney de 2025 para RSA-2048."
+     },
+     {
+      "h": "La cifra de Google"
+     },
+     {
+      "p": "La estimación de Google, menos de 500.000 cúbits físicos con p=10^-3, solo encaja en el modelo con supuestos menos exigentes o más compactos que los predeterminados. Dividir el ataque en 102 ejecuciones cortas requiere 479.000 si las dañadas por fallos pueden detectarse y descartarse, y 813.000 si todas comparten un único margen de fallos."
+     },
+     {
+      "p": "Menos cúbits lógicos no implican menos cúbits físicos, señalan los autores. El circuito de Chevignard y colegas para P-256, con 1.193 cúbits lógicos, es tercero en esa clasificación y decimotercero en cúbits físicos. Necesitaría entre unos 6 y 11 años para sus 22 ejecuciones, incluso si se pudieran descartar las fallidas."
+     },
+     {
+      "h": "Las dos curvas"
+     },
+     {
+      "p": "En dos pares de circuitos equiparables y doce escenarios, P-256 requiere los mismos cúbits físicos que secp256k1, con una diferencia máxima del 4 %. El tiempo de ejecución esperado, en cambio, es entre 1,45 y 1,93 veces el de secp256k1."
+     },
+     {
+      "p": "El ataque preparado de 21 segundos de Khattar y colegas necesita unos 7,3 millones de cúbits físicos repartidos en 13 máquinas. Si todas deben funcionar sin fallos, su probabilidad de éxito es de 0,04 por intento. Los autores dicen corregir además errores de contabilidad en trabajos previos y aportan código y datos."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-recalculates-the-quantum-cost-of-breaking-256-bit-elliptic",
+    "titulo": "Study recalculates the quantum cost of breaking 256-bit elliptic curves",
+    "bajada": "The authors apply the same assumptions to work from 2017 to 2026 on P-256 and secp256k1, where headline figures mix different measures.",
+    "esencial": "The preprint compares 20 circuit variants from 11 studies under a single model.",
+    "dato": {
+     "valor": "479,000",
+     "texto": "physical qubits for an attack split into 102 short runs, if faulty runs can be detected and discarded"
+    },
+    "cuerpo": [
+     {
+      "p": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but they are not directly comparable. According to the authors of this preprint, the headline figures mix logical and physical qubits, two different curves, single-shot and expected runtimes, and different error-correction systems."
+     },
+     {
+      "p": "To compare them, the study recalculates the cost of 20 circuit variants from 11 studies dated 2017 to 2026. It uses one fault-tolerant model with three surface-code configurations, the most aggressive of which is calibrated to Gidney's 2025 layout for RSA-2048."
+     },
+     {
+      "h": "Google's figure"
+     },
+     {
+      "p": "Google's estimate of fewer than 500,000 physical qubits at p=10^-3 fits the model only with leaner, looser or denser assumptions than its defaults. Splitting the attack into 102 short runs takes 479,000 if runs corrupted by hardware faults can be detected and discarded, and 813,000 if all the runs must share a single fault budget."
+     },
+     {
+      "p": "Fewer logical qubits do not mean fewer physical qubits, the authors say. The P-256 circuit by Chevignard and colleagues, with 1,193 logical qubits, ranks third on that measure and 13th in physical qubits. It would need about 6 to 11 years over its 22 runs, even if faulty runs could be discarded."
+     },
+     {
+      "h": "The two curves"
+     },
+     {
+      "p": "Across two matched circuit pairs and twelve scenarios, P-256 needs the same number of physical qubits as secp256k1 to within 4%. Its expected runtime, however, is 1.45 to 1.93 times that of secp256k1."
+     },
+     {
+      "p": "The 21-second primed attack by Khattar and colleagues needs about 7.3 million physical qubits across 13 machines. If every machine must run without faults, its probability of success is 0.04 per attempt. The authors also say they correct accounting errors in earlier work, and they provide code and data."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.41490",
+   "seccion": "ia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "One Run, Several Meters: How LLM-Inference Energy Is Measured and What That Does to Joules per Token",
+    "autores": [
+     "Georgii Kliukovkin"
+    ],
+    "url": "https://arxiv.org/abs/2612.41490"
+   },
+   "es": {
+    "slug": "un-estudio-mide-cuanto-varia-la-energia-atribuida-a-los-llm-segun-el",
+    "titulo": "Un estudio mide cuánto varía la energía atribuida a los LLM según el medidor",
+    "bajada": "Los autores registraron las mismas ejecuciones con varios instrumentos en un solo equipo de consumo con una tarjeta RTX 5080.",
+    "esencial": "En una máquina, un segundo lector del contador de la GPU rebajó la energía registrada.",
+    "dato": {
+     "valor": "54 %",
+     "texto": "energía que deja de registrar un proceso si otro lee el contador a 100 Hz, con carga sintética en Windows a 315 W durante 60 s"
+    },
+    "cuerpo": [
+     {
+      "p": "Los trabajos que informan de la energía que consume la inferencia de los modelos de lenguaje suelen leerla en la interfaz de software de la propia GPU. Este preprint examina cuánto cambia la cifra según cómo se mida, comparando esas lecturas con un medidor de corriente continua en la tarjeta y otro en el enchufe, entre otros."
+     },
+     {
+      "h": "Un segundo lector altera la cuenta"
+     },
+     {
+      "p": "Un proceso que consulta el contador de energía solo al principio y al final pierde parte de la medida si otro lo lee entretanto, aunque la potencia real de la tarjeta no varía. Con una carga sintética en Windows, a 315 W durante 60 s, la pérdida fue del 5 % a 7 Hz, del 27 % a 37 Hz y del 54 % a 100 Hz."
+     },
+     {
+      "p": "Al servir modelos con vLLM, un lector en segundo plano a 1 Hz redujo alrededor de un 1 % los julios por token calculados con el contador, y a 10 Hz, entre un 5 y un 9 %. Los autores no detectaron pérdidas con CodeCarbon, Zeus o un bucle de nvidia-smi en su configuración predeterminada."
+     },
+     {
+      "p": "El punto de medida también influye. En una misma carga de trabajo, fijar la frecuencia del núcleo redujo los julios por token un 16,4 % según el contador, un 17,0 % según el medidor de corriente continua y un 11,7 % en el enchufe."
+     },
+     {
+      "h": "Qué miden otros trabajos"
+     },
+     {
+      "p": "El estudio revisa además 84 trabajos con mediciones propias. Según esa clasificación, el 75 % usa NVML, la interfaz de la GPU, el 51 % mide solo la GPU y dos comparan una lectura de software con un medidor físico. La codificación la hicieron modelos de lenguaje, no una persona, y los autores la consideran exploratoria."
+     },
+     {
+      "p": "Los autores acotan el alcance de sus resultados: todas las conclusiones sobre el hardware son proporciones o diferencias obtenidas en una sola máquina, y ni el contador ni el medidor de corriente continua están calibrados. Los datos y el código se han publicado."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-measures-how-much-llm-energy-figures-vary-with-the-meter-used",
+    "titulo": "Study measures how much LLM energy figures vary with the meter used",
+    "bajada": "The authors recorded the same runs with several instruments on a single consumer machine with an RTX 5080 card.",
+    "esencial": "On one machine, a second reader of the GPU's energy counter lowered the energy recorded.",
+    "dato": {
+     "valor": "54%",
+     "texto": "energy a process fails to record if another reads the counter at 100 Hz, under a synthetic load on Windows at 315 W over 60 s"
+    },
+    "cuerpo": [
+     {
+      "p": "Papers that report the energy used by language model inference mostly read it from the GPU's own software interface. This preprint examines how much the figure changes with the way it is measured, comparing those readings with a DC meter at the card and another meter at the plug, among others."
+     },
+     {
+      "h": "A second reader changes the count"
+     },
+     {
+      "p": "A process that reads the energy counter only at the start and end of its window loses part of the measurement if another process reads it in between, although DC power at the card does not move. Under a synthetic load on Windows, at 315 W over 60 s, the loss was 5% at 7 Hz, 27% at 37 Hz and 54% at 100 Hz."
+     },
+     {
+      "p": "When serving models with vLLM, a background reader at 1 Hz lowered counter-based joules per token by about 1%, and one at 10 Hz lowered them by 5% to 9%. The authors detected no loss with CodeCarbon, Zeus or an nvidia-smi loop at default settings."
+     },
+     {
+      "p": "The point of measurement also matters. On one workload, locking the core clock lowered joules per token by 16.4% according to the counter, 17.0% according to the DC meter and 11.7% at the wall."
+     },
+     {
+      "h": "What other papers measure"
+     },
+     {
+      "p": "The study also reviews 84 items that report their own measurements. By its classification, 75% use NVML, the GPU's interface, 51% measure the GPU alone, and two compare a software reading with a physical meter. The coding was done by language models, not by a person, and the authors describe it as exploratory."
+     },
+     {
+      "p": "The authors set limits on their results: all hardware claims are ratios or differences obtained on one machine, and neither the counter nor the DC meter is calibrated. The data and code have been released."
+     }
+    ]
+   }
+  }
+ ],
+ "prueba": true
+}
