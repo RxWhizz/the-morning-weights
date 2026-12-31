@@ -1,3 +1,16 @@
 {
- "avisos": []
+ "avisos": [
+  {
+   "id": "627fe7917452",
+   "seccion": "mercados",
+   "hora": "2026-12-31T21:22:31+00:00",
+   "caduca": "2027-01-01T09:22:31+00:00",
+   "fuente": {
+    "nombre": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+   },
+   "es": "Trump ordena un programa con arancel reducido del 10 % para automotrices que amplíen producción en EE. UU.",
+   "en": "Trump orders program offering a reduced 10% tariff to automakers that expand U.S. production capacity"
+  }
+ ]
 }
