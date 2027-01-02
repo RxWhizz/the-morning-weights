@@ -1,0 +1,698 @@
+{
+ "edicion": "2027-01-02",
+ "notas": [
+  {
+   "id": "1bde1a3ae1e4",
+   "seccion": "mercados",
+   "fecha": "2026-12-31",
+   "principal": true,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+     "nombre": "White House (2)",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+    },
+    {
+     "nombre": "White House (3)",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+    },
+    {
+     "nombre": "White House (4)",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "trump-eleva-al-35-los-aranceles-a-los-turismos-y-las-piezas-basicas-de",
+    "titulo": "Trump eleva al 35 % los aranceles a los turismos y las piezas básicas de Canadá",
+    "bajada": "Una segunda proclamación, firmada también el 31 de diciembre, ofrece aranceles reducidos a las empresas que amplíen su producción de automóviles y motores en Estados Unidos.",
+    "esencial": "El arancel de EE. UU. a los turismos canadienses subirá del 25 % al 35 %.",
+    "dato": {
+     "valor": "35 %",
+     "texto": "arancel a los turismos y piezas básicas de automóvil procedentes de Canadá"
+    },
+    "cuerpo": [
+     {
+      "p": "El presidente de Estados Unidos, Donald Trump, firmó el 31 de diciembre una proclamación que sube del 25 % al 35 % el arancel a los turismos canadienses. Las piezas básicas de automóvil procedentes de Canadá también quedarán gravadas con un 35 %, según la Casa Blanca."
+     },
+     {
+      "p": "Para los vehículos y piezas que cumplan los requisitos de trato preferente del tratado comercial entre Estados Unidos, México y Canadá, el arancel se aplicará solo al valor del contenido no estadounidense. Las nuevas tasas entrarán en vigor, como máximo, una semana después de que el Departamento de Comercio publique un aviso en el Registro Federal."
+     },
+     {
+      "h": "Los motivos alegados"
+     },
+     {
+      "p": "La proclamación presenta la subida como respuesta a los aranceles canadienses. Según el texto, Canadá aplica desde abril de 2025 un 25 % a los automóviles estadounidenses, lo que ha reducido las exportaciones a ese país y ha restado eficacia a las medidas de Trump. El presidente invoca la sección 232 de la Ley de Expansión Comercial de 1962, relativa a la seguridad nacional."
+     },
+     {
+      "h": "Incentivos a la inversión"
+     },
+     {
+      "p": "La segunda proclamación ordena al secretario de Comercio crear un programa para empresas que aumenten en términos netos su capacidad de producir automóviles y motores en Estados Unidos. Los planes deben incluir más compras de piezas básicas estadounidenses y el inicio de las obras, o el compromiso de iniciarlas, a más tardar el 31 de diciembre de 2027."
+     },
+     {
+      "p": "Las empresas con planes aprobados podrán importar cada año productos comparables, en cantidades acordes con la capacidad añadida, con un arancel total del 10 %. Para los automóviles acogidos al trato preferente del tratado, la alternativa es un 20 % sobre el contenido no estadounidense. El secretario podrá suspender, modificar o retirar las ventajas si la empresa se aparta sustancialmente de sus compromisos."
+     }
+    ]
+   },
+   "en": {
+    "slug": "trump-raises-tariffs-on-canadian-passenger-vehicles-and-core-auto",
+    "titulo": "Trump raises tariffs on Canadian passenger vehicles and core auto parts to 35%",
+    "bajada": "A second proclamation, also signed on December 31, offers reduced tariffs to companies that expand their production of automobiles and engines in the United States.",
+    "esencial": "The U.S. tariff on Canadian passenger vehicles will rise from 25% to 35%.",
+    "dato": {
+     "valor": "35%",
+     "texto": "tariff on passenger vehicles and core automobile parts from Canada"
+    },
+    "cuerpo": [
+     {
+      "p": "President Donald Trump signed a proclamation on December 31 that raises the tariff on Canadian passenger vehicles from 25% to 35%. Core automobile parts imported from Canada will also be subject to a 35% tariff, according to the White House."
+     },
+     {
+      "p": "For vehicles and parts that qualify for preferential treatment under the U.S.-Mexico-Canada Agreement (USMCA), the tariff will apply only to the value of the non-U.S. content. The new rates will take effect no later than one week after the Department of Commerce publishes a notice in the Federal Register."
+     },
+     {
+      "h": "The stated reasons"
+     },
+     {
+      "p": "The proclamation presents the increase as a response to Canadian tariffs. According to the text, Canada has imposed a 25% tariff on U.S. automobiles since April 2025, which has reduced U.S. exports there and made Trump's measures less effective. The president is invoking Section 232 of the Trade Expansion Act of 1962, which concerns national security."
+     },
+     {
+      "h": "Investment incentives"
+     },
+     {
+      "p": "The second proclamation directs the secretary of commerce to set up a program for companies that achieve a net increase in their capacity to produce automobiles and engines in the United States. Their plans must include greater sourcing of U.S. core parts and the start of construction, or a commitment to start it, no later than December 31, 2027."
+     },
+     {
+      "p": "Companies with approved plans will be able to import comparable products each year, in quantities in line with the added capacity, at a total duty of 10%. For automobiles that qualify for preferential USMCA treatment, the alternative is 20% on the non-U.S. content. The secretary may suspend, modify or rescind the benefits if a company materially deviates from its commitments."
+     }
+    ]
+   }
+  },
+  {
+   "id": "1973936bc993",
+   "seccion": "abierto",
+   "fecha": "2027-01-01",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "china-telecom-publica-xing4-1-flash-un-modelo-abierto-entrenado-con",
+    "titulo": "China Telecom publica Xing4.1-Flash, un modelo abierto entrenado con chips Ascend",
+    "bajada": "El modelo está orientado a la programación y a tareas largas de agentes, y sus pesos se distribuyen con licencia Apache 2.0.",
+    "esencial": "El modelo Xing4.1-Flash se entrenó con 8.192 chips Ascend 910C y tiene licencia Apache 2.0.",
+    "dato": {
+     "valor": "8.192",
+     "texto": "chips Ascend 910C usados en el entrenamiento, según la empresa"
+    },
+    "cuerpo": [
+     {
+      "p": "China Telecom Artificial Intelligence Technology ha publicado los pesos de Xing4.1-Flash, un modelo de generación de texto pensado para programar y ejecutar tareas complejas como agente. La licencia es Apache 2.0, que permite reproducir, modificar y distribuir la obra sin pagar regalías, siempre que se cumplan sus condiciones, como incluir una copia de la licencia."
+     },
+     {
+      "p": "El modelo tiene 285.000 millones de parámetros en total, de los que activa 17.000 millones por token, y admite de forma nativa un contexto de 1 millón de tokens. Usa una arquitectura de mezcla de expertos combinada con varias técnicas de atención destinadas a reducir el cálculo y el almacenamiento en contextos largos."
+     },
+     {
+      "h": "Diseñado para el chip"
+     },
+     {
+      "p": "La empresa afirma que lo entrenó con 8.192 chips Ascend 910C y el entorno MindSpore, que describe como nacionales, y que adaptó el diseño a las características de ese procesador en lugar de limitarse a trasladar el modelo. El repositorio ofrece los pesos convertidos al formato de PyTorch, que pueden cargarse con Transformers, SGLang y vLLM."
+     },
+     {
+      "h": "Resultados desiguales"
+     },
+     {
+      "p": "En Terminal-Bench 4.1, con datos de la clasificación de Artificial Analysis, obtiene 50 puntos, frente a 32,3 de DeepSeek-V4.1-Flash-1017 y 40,9 de GLM-5.3. En AutomationBench-AA, de la misma clasificación, logra 70, por debajo de los 73,5 del modelo de DeepSeek. Los resultados que la tabla no atribuye a esa clasificación son, según la empresa, evaluaciones internas, salvo los que toma de los informes técnicos de otros modelos."
+     }
+    ]
+   },
+   "en": {
+    "slug": "china-telecom-releases-xing4-1-flash-an-open-model-trained-on-ascend",
+    "titulo": "China Telecom releases Xing4.1-Flash, an open model trained on Ascend chips",
+    "bajada": "The model is aimed at coding and long-running agent tasks, and its weights are distributed under the Apache 2.0 license.",
+    "esencial": "Xing4.1-Flash was trained on 8,192 Ascend 910C chips and carries an Apache 2.0 license.",
+    "dato": {
+     "valor": "8,192",
+     "texto": "Ascend 910C chips used in training, according to the company"
+    },
+    "cuerpo": [
+     {
+      "p": "China Telecom Artificial Intelligence Technology has published the weights of Xing4.1-Flash, a text-generation model built for coding and for carrying out complex tasks as an agent. The license is Apache 2.0, which allows the work to be reproduced, modified and distributed royalty-free, provided its conditions are met, such as including a copy of the license."
+     },
+     {
+      "p": "The model has 285 billion total parameters, of which it activates 17 billion per token, and natively supports a context of 1 million tokens. It uses a mixture-of-experts architecture combined with several attention techniques intended to reduce computation and storage in long contexts."
+     },
+     {
+      "h": "Designed for the chip"
+     },
+     {
+      "p": "The company says it trained the model on 8,192 Ascend 910C chips with the MindSpore framework, both of which it describes as domestic, and that it adapted the design to the characteristics of that processor rather than simply porting the model. The repository offers the weights converted to PyTorch format, which can be loaded with Transformers, SGLang and vLLM."
+     },
+     {
+      "h": "Mixed results"
+     },
+     {
+      "p": "On Terminal-Bench 4.1, with data from the Artificial Analysis leaderboard, it scores 50, compared with 32.3 for DeepSeek-V4.1-Flash-1017 and 40.9 for GLM-5.3. On AutomationBench-AA, from the same leaderboard, it scores 70, below the DeepSeek model's 73.5. Results the table does not attribute to that leaderboard are internal evaluations, the company says, except those taken from other models' technical reports."
+     }
+    ]
+   }
+  },
+  {
+   "id": "10cb455c0546",
+   "seccion": "abierto",
+   "fecha": "2026-12-31",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/riverai-org/River-1-Base"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "river-ai-publica-river-1-base-un-modelo-de-2-66-billones-de-parametros",
+    "titulo": "River AI publica River-1 Base, un modelo de 2,66 billones de parámetros",
+    "bajada": "Es un modelo preentrenado, no un asistente conversacional. Su licencia propia impone condiciones de nombre y de uso.",
+    "esencial": "River AI publica los pesos de un modelo base de 2,66 billones de parámetros, con licencia propia.",
+    "dato": {
+     "valor": "2,66 billones",
+     "texto": "parámetros totales del modelo, con 52.800 millones activos por token"
+    },
+    "cuerpo": [
+     {
+      "p": "River AI ha publicado los pesos de River-1 Base, un modelo de mezcla de expertos con 2,66 billones de parámetros, de los que 52.800 millones se activan por token. Según la ficha, se entrenó con 15,42 billones de tokens y admite de forma nativa un contexto de 1.048.576 tokens."
+     },
+     {
+      "p": "La organización advierte de que se trata de un punto de control preentrenado, sin ajuste para seguir instrucciones ni para conversar. Recomienda usarlo para completar documentos o código a partir de texto sin formato de diálogo."
+     },
+     {
+      "p": "Los pesos ocupan 5,32 TB, repartidos en 254 archivos. Dos grandes tablas de memoria, que suman 469,3 GB, están pensadas para alojarse en la memoria del procesador central, mientras las GPU guardan el resto de los pesos. El repositorio incluye una implementación de referencia en PyTorch."
+     },
+     {
+      "h": "Las condiciones de la licencia"
+     },
+     {
+      "p": "La River Open Model License Agreement, con fecha de efecto del 31 de diciembre de 2026, concede permiso gratuito para reproducir, modificar y distribuir el modelo. Quien lo utilice para crear, entrenar o mejorar otro modelo de IA y lo publique o distribuya deberá incluir la palabra River en el nombre."
+     },
+     {
+      "p": "El texto incorpora además una política de uso aceptable. Prohíbe, entre otras cosas, causar daños a personas o bienes, participar en actividades ilegales, engañar sobre el origen de las respuestas y eludir las salvaguardas sin autorización para ponerlas a prueba."
+     }
+    ]
+   },
+   "en": {
+    "slug": "river-ai-releases-river-1-base-a-model-with-2-66-trillion-parameters",
+    "titulo": "River AI releases River-1 Base, a model with 2.66 trillion parameters",
+    "bajada": "It is a pretrained model, not a chat assistant. Its custom license sets conditions on naming and use.",
+    "esencial": "River AI releases the weights of a 2.66 trillion-parameter base model under its own license.",
+    "dato": {
+     "valor": "2.66 trillion",
+     "texto": "total parameters in the model, with 52.8 billion active per token"
+    },
+    "cuerpo": [
+     {
+      "p": "River AI has released the weights of River-1 Base, a mixture-of-experts model with 2.66 trillion parameters, of which 52.8 billion are active per token. According to the model card, it was trained on 15.42 trillion tokens and natively supports a context of 1,048,576 tokens."
+     },
+     {
+      "p": "The organization notes that this is a pretrained checkpoint that has not been tuned to follow instructions or to chat. It recommends using the model to complete documents or code from raw text, without a dialogue format."
+     },
+     {
+      "p": "The weights take up 5.32 TB across 254 files. Two large memory tables, 469.3 GB combined, are designed to reside in the host CPU's memory while the GPUs hold the remaining weights. The repository includes a reference implementation in PyTorch."
+     },
+     {
+      "h": "The license terms"
+     },
+     {
+      "p": "The River Open Model License Agreement, with an effective date of December 31, 2026, grants free permission to reproduce, modify and distribute the model. Anyone who uses it to create, train or improve another AI model and then releases or distributes that model must include the word River in its name."
+     },
+     {
+      "p": "The license also incorporates an acceptable use policy. Among other things, it prohibits harming people or property, taking part in illegal activities, misleading people about the source of responses, and circumventing safeguards without authorization to test them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "38b519db8282",
+   "seccion": "mercados",
+   "fecha": "2026-12-31",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "los-acuerdos-de-comercio-e-inversion-entre-la-ue-e-indonesia-empiezan",
+    "titulo": "Los acuerdos de comercio e inversión entre la UE e Indonesia empiezan a aplicarse",
+    "bajada": "La aplicación es provisional desde el 1 de enero de 2027 y liberaliza de entrada el 80 % de las líneas arancelarias indonesias.",
+    "esencial": "Indonesia liberaliza el 80 % de sus líneas arancelarias para la UE desde el 1 de enero.",
+    "dato": {
+     "valor": "98,5 %",
+     "texto": "líneas arancelarias que quedarán sin derechos de importación a largo plazo, según la Comisión Europea"
+    },
+    "cuerpo": [
+     {
+      "p": "El Acuerdo de Asociación Económica Integral entre la Unión Europea e Indonesia y el Acuerdo de Protección de Inversiones se aplican de forma provisional desde el 1 de enero de 2027, según la Comisión Europea. Ambas partes los firmaron el 21 de noviembre de 2026 y el Parlamento Europeo dio su aprobación el 16 de diciembre."
+     },
+     {
+      "p": "La fecha evita un vacío, ya que Indonesia dejó de beneficiarse del sistema de preferencias generalizadas el 31 de diciembre de 2026. La Comisión sostiene que la continuidad da seguridad jurídica y evita efectos negativos en los flujos comerciales y las cadenas de suministro."
+     },
+     {
+      "h": "Qué cambia desde el primer día"
+     },
+     {
+      "p": "El acuerdo liberaliza de inmediato el 80 % de las líneas arancelarias indonesias. La maquinaria, los equipos eléctricos y la mayoría de los productos químicos y farmacéuticos quedan libres de derechos. También se eliminan aranceles a la mayoría de los alimentos procesados, hasta ahora de hasta el 30 %, y de los productos lácteos y cárnicos, de hasta el 10 % y el 20 %, respectivamente."
+     },
+     {
+      "p": "Los textos protegen además 221 indicaciones geográficas de la UE desde el primer día. Según la Comisión, también crean oportunidades de inversión en sectores como las tecnologías renovables, los vehículos eléctricos, la electrónica y los productos farmacéuticos."
+     },
+     {
+      "h": "Las previsiones de Bruselas"
+     },
+     {
+      "p": "A largo plazo, el acuerdo suprimirá los derechos de importación en el 98,5 % de las líneas arancelarias y ahorrará a los exportadores europeos más de 600 millones de euros al año, según la Comisión. Esta prevé que las exportaciones a Indonesia crezcan casi un 40 % en 15 años y que el PIB de la UE sea en 2042 16.000 millones de euros mayor que sin el acuerdo."
+     }
+    ]
+   },
+   "en": {
+    "slug": "eu-indonesia-trade-and-investment-agreements-begin-to-apply",
+    "titulo": "EU-Indonesia trade and investment agreements begin to apply",
+    "bajada": "Application is provisional as of January 1, 2027, and liberalizes 80% of Indonesian tariff lines from the outset.",
+    "esencial": "Indonesia liberalizes 80% of its tariff lines for the EU as of January 1.",
+    "dato": {
+     "valor": "98.5%",
+     "texto": "tariff lines that will be free of import duties in the long term, according to the European Commission"
+    },
+    "cuerpo": [
+     {
+      "p": "The Comprehensive Economic Partnership Agreement between the European Union and Indonesia and the accompanying Investment Protection Agreement have applied provisionally since January 1, 2027, according to the European Commission. The two sides signed them on November 21, 2026, and the European Parliament gave its consent on December 16."
+     },
+     {
+      "p": "The timing avoids a gap, since Indonesia stopped benefiting from the EU's general scheme of preferences on December 31, 2026. The Commission says this continuity ensures legal certainty and avoids negative effects on trade flows and supply chains."
+     },
+     {
+      "h": "What changes from day one"
+     },
+     {
+      "p": "The deal immediately liberalizes 80% of Indonesian tariff lines. Machinery, electrical equipment, and most chemicals and pharmaceutical products become duty-free. Tariffs are also eliminated on most processed foods, which had faced rates of up to 30%, and on most dairy and meat products, previously subject to up to 10% and up to 20%, respectively."
+     },
+     {
+      "p": "The agreements also protect 221 EU geographical indications from day one. According to the Commission, they create investment opportunities as well in sectors such as renewable technologies, electric vehicles, electronics and pharmaceuticals."
+     },
+     {
+      "h": "The Commission's projections"
+     },
+     {
+      "p": "In the long term, the deal will remove import duties on 98.5% of tariff lines and save EU exporters over €600 million a year, according to the Commission. It projects that exports to Indonesia will increase by almost 40% within 15 years and that the EU's GDP will be €16 billion higher by 2042 than it would be without the agreement."
+     }
+    ]
+   }
+  },
+  {
+   "id": "53e4d271f579",
+   "seccion": "abierto",
+   "fecha": "2027-01-02",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "Hugging Face",
+     "url": "https://huggingface.co/ByteDance/DreamLite2"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "bytedance-publica-dreamlite2-un-modelo-de-imagenes-para-dispositivos",
+    "titulo": "ByteDance publica DreamLite2, un modelo de imágenes para dispositivos móviles",
+    "bajada": "Genera imágenes a partir de texto y edita una o varias siguiendo instrucciones. La licencia no permite el uso comercial.",
+    "esencial": "DreamLite2 crea y edita imágenes en el móvil; su licencia no permite el uso comercial.",
+    "dato": {
+     "valor": "390 millones",
+     "texto": "parámetros de DreamLite2, según la ficha del modelo"
+    },
+    "cuerpo": [
+     {
+      "p": "ByteDance ha publicado los pesos de DreamLite2, un modelo de difusión compacto, de 390 millones de parámetros, destinado a dispositivos móviles. Reúne en un solo sistema la generación de imágenes a partir de texto y la edición de una o varias imágenes mediante instrucciones."
+     },
+     {
+      "p": "Hay dos variantes. La versión Mobile, que se descarga por defecto, trabaja en 4 pasos, mientras que la versión Base emplea 20. El código para ejecutarlas se encuentra en un repositorio aparte, con instrucciones para preparar el entorno."
+     },
+     {
+      "h": "Licencia no comercial"
+     },
+     {
+      "p": "Los pesos se distribuyen con la licencia CC BY-NC 4.0, que no permite el uso comercial. Sí autoriza a reproducir, compartir y adaptar el material con fines no comerciales. Quien lo comparta debe conservar la atribución que acompañe al material e indicar si lo ha modificado."
+     }
+    ]
+   },
+   "en": {
+    "slug": "bytedance-releases-dreamlite2-an-image-model-for-mobile-devices",
+    "titulo": "ByteDance releases DreamLite2, an image model for mobile devices",
+    "bajada": "It generates images from text and edits one or several by following instructions. The license does not permit commercial use.",
+    "esencial": "DreamLite2 creates and edits images on mobile devices; its license bars commercial use.",
+    "dato": {
+     "valor": "0.39 billion",
+     "texto": "parameters in DreamLite2, according to the model card"
+    },
+    "cuerpo": [
+     {
+      "p": "ByteDance has released the weights of DreamLite2, a compact diffusion model with 0.39 billion parameters intended for mobile devices. It combines in a single system the generation of images from text and the editing of one or several images through instructions."
+     },
+     {
+      "p": "There are two variants. The Mobile version, which is the default download, works in 4 steps, while the Base version uses 20. The code to run them is in a separate repository, with instructions for setting up the environment."
+     },
+     {
+      "h": "Noncommercial license"
+     },
+     {
+      "p": "The weights are distributed under the CC BY-NC 4.0 license, which does not permit commercial use. It does allow the material to be reproduced, shared and adapted for noncommercial purposes. Anyone who shares it must retain the attribution supplied with the material and indicate whether they have modified it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "dfdce0165ba5",
+   "seccion": "ciencia",
+   "fecha": "2027-01-01",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa/"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "trump-firma-la-ley-de-autorizacion-de-la-nasa-con-la-base-lunar-entre",
+    "titulo": "Trump firma la ley de autorización de la NASA con la base lunar entre sus prioridades",
+    "bajada": "La norma fija directrices y niveles de financiación autorizados para el año fiscal 2027 y prolonga hasta 2032 el uso previsto de la Estación Espacial Internacional.",
+    "esencial": "La ley de la NASA respalda la base lunar y el uso de la Estación Espacial hasta 2032.",
+    "dato": {
+     "valor": "2032",
+     "texto": "año hasta el que la ley extiende la política de uso de la Estación Espacial Internacional"
+    },
+    "cuerpo": [
+     {
+      "p": "El presidente Donald Trump firmó el 30 de diciembre la Ley de Autorización de la NASA de 2026, aprobada con apoyo de ambos partidos. El texto da directrices legislativas a la agencia y autoriza niveles de financiación para el año fiscal 2027, según un comunicado de la NASA del 31 de diciembre."
+     },
+     {
+      "h": "La Luna"
+     },
+     {
+      "p": "La ley respalda el regreso de astronautas estadounidenses a la superficie lunar y el establecimiento de una base. Los primeros elementos deberán estar instalados antes de que termine el 31 de diciembre de 2030, en línea con una orden ejecutiva del presidente. La NASA prevé lanzar a comienzos de 2027 la primera misión del proyecto, Moon Base-1."
+     },
+     {
+      "p": "El texto mantiene el apoyo a la iniciativa CLPS, con la que la agencia contrata a empresas el envío a la Luna de demostraciones científicas y tecnológicas. También pide a la NASA que examine el mercado lunar comercial e impulsa el despliegue de un reactor en la superficie lunar para 2030."
+     },
+     {
+      "h": "La órbita terrestre"
+     },
+     {
+      "p": "La ley extiende hasta 2032 la política de utilización de la Estación Espacial Internacional y conserva el margen de la NASA para pasar a estaciones comerciales. Autoriza además el programa comercial de la agencia en la órbita terrestre baja y apoya el traslado de las actividades de investigación a futuras plataformas privadas."
+     }
+    ]
+   },
+   "en": {
+    "slug": "trump-signs-nasa-authorization-act-that-backs-a-moon-base",
+    "titulo": "Trump signs NASA authorization act that backs a Moon base",
+    "bajada": "The law sets direction and authorized funding levels for fiscal year 2027 and extends the policy of using the International Space Station through 2032.",
+    "esencial": "The NASA law backs a Moon base and use of the International Space Station through 2032.",
+    "dato": {
+     "valor": "2032",
+     "texto": "year through which the law extends the policy of using the International Space Station"
+    },
+    "cuerpo": [
+     {
+      "p": "President Donald Trump signed the NASA Authorization Act of 2026, a bipartisan measure, on December 30. The law gives the agency legislative direction and authorizes funding levels for fiscal year 2027, according to a NASA press release dated December 31."
+     },
+     {
+      "h": "The Moon"
+     },
+     {
+      "p": "The law supports returning American astronauts to the lunar surface and establishing a base there. The first elements are to be in place by December 31, 2030, in line with an executive order from the president. NASA plans to launch the project's first mission, Moon Base-1, early in 2027."
+     },
+     {
+      "p": "The act continues support for the CLPS initiative, through which the agency buys commercial deliveries of science and technology demonstrations to the Moon. It also asks NASA to examine the commercial lunar market and advances the deployment of a reactor on the lunar surface by 2030."
+     },
+     {
+      "h": "Earth orbit"
+     },
+     {
+      "p": "The law extends the policy of using the International Space Station through 2032 and preserves NASA's flexibility to transition to commercial stations. It also authorizes the agency's commercial low Earth orbit program and supports moving research and development activities to future commercial platforms."
+     }
+    ]
+   }
+  },
+  {
+   "id": "50dd9c0c8210",
+   "seccion": "ciencia",
+   "fecha": "2026-12-31",
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [
+    {
+     "nombre": "MIT",
+     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    }
+   ],
+   "paper": null,
+   "es": {
+    "slug": "el-mit-simula-con-ia-defectos-que-elevan-la-corriente-de-los",
+    "titulo": "El MIT simula con IA defectos que elevan la corriente de los superconductores",
+    "bajada": "El método busca la mejor disposición de imperfecciones diminutas en materiales para imanes de fusión. Los investigadores aún quieren comprobarlo con experimentos.",
+    "esencial": "Una IA del MIT multiplica por 15 la corriente simulada frente a defectos colocados al azar.",
+    "dato": {
+     "valor": "15 veces",
+     "texto": "aumento de la densidad máxima de corriente en láminas delgadas simuladas, frente a defectos al azar"
+    },
+    "cuerpo": [
+     {
+      "p": "Investigadores del MIT han desarrollado un método con inteligencia artificial que simula cómo influyen distintas disposiciones de defectos microscópicos en la corriente que soporta un superconductor. El trabajo se publicó el 31 de diciembre en la revista Newton, con Mouyang Cheng y Qiwei Wan entre sus autores principales."
+     },
+     {
+      "p": "Los imanes superconductores confinan el plasma que sirve de combustible en los reactores de fusión. Ciertos defectos inmovilizan los vórtices magnéticos del material, cuyo movimiento disipa energía y limita la corriente. Una mayor densidad de corriente permite generar un campo magnético más intenso, según los investigadores."
+     },
+     {
+      "h": "Aprender por ensayo y respuesta"
+     },
+     {
+      "p": "El equipo combinó un modelo físico ya establecido con aprendizaje por refuerzo, una técnica en la que un agente cambia de estrategia según la respuesta que recibe. El algoritmo mueve, añade o quita defectos en una lámina delgada superconductora, y su recompensa es la densidad de corriente alcanzada."
+     },
+     {
+      "p": "Según los autores, la densidad máxima de corriente fue 15 veces la obtenida con defectos al azar y casi un 50 % superior a la de un material sin defectos. El sistema mantuvo la superconductividad al 60 % del máximo teórico, cuando en la práctica el movimiento de los vórtices suele limitarla a alrededor del 10 %."
+     },
+     {
+      "h": "Lo que falta"
+     },
+     {
+      "p": "Los resultados proceden de simulaciones. Los investigadores quieren ahora hacer experimentos con los materiales diseñados, y uno de ellos, Mingda Li, subraya que el cálculo no puede sustituir a los ensayos. El equipo cree que el método podría servir algún día para incorporar defectos durante la fabricación de los imanes."
+     }
+    ]
+   },
+   "en": {
+    "slug": "mit-uses-ai-to-simulate-defects-that-raise-the-current-superconductors",
+    "titulo": "MIT uses AI to simulate defects that raise the current superconductors can carry",
+    "bajada": "The method searches for the best arrangement of tiny imperfections in materials for fusion magnets. The researchers still want to run experiments on them.",
+    "esencial": "MIT's AI raises simulated maximum current density 15-fold compared with random defects.",
+    "dato": {
+     "valor": "15-fold",
+     "texto": "increase in the maximum current density of simulated thin films, compared with random defects"
+    },
+    "cuerpo": [
+     {
+      "p": "MIT researchers have developed an artificial intelligence method that simulates how different arrangements of microscopic defects affect the current a superconductor can carry. The work was published on December 31 in the journal Newton, with Mouyang Cheng and Qiwei Wan as co-lead authors."
+     },
+     {
+      "p": "Superconducting magnets confine the plasma that serves as fuel in fusion reactors. Certain defects pin the material's magnetic vortices in place; the motion of those vortices dissipates energy and limits the current. A higher current density makes it possible to generate a stronger magnetic field, according to the researchers."
+     },
+     {
+      "h": "Learning from feedback"
+     },
+     {
+      "p": "The team combined an established physical model with reinforcement learning, a technique in which an agent changes its strategy in response to the feedback it receives. The algorithm moves, adds or removes defects in a superconducting thin film, and its reward is the current density achieved."
+     },
+     {
+      "p": "According to the authors, the method increased maximum current density 15-fold compared with random defects and by nearly 50% compared with a defect-free material. The system maintained superconductivity at 60% of the theoretical maximum, whereas in practice vortex motion often limits the critical current density to around 10%."
+     },
+     {
+      "h": "What comes next"
+     },
+     {
+      "p": "The results come from simulations. The researchers now want to run experiments on the materials they designed, and one of them, Mingda Li, stresses that computation cannot replace experiments. The team believes the approach could one day be used to incorporate defects into magnets as they are being manufactured."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.46835",
+   "seccion": "ciencia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "Quantum simulation of atomic nuclei with near-optimal algorithms",
+    "autores": [
+     "Christopher F. Kane",
+     "Zhi-Yuan Wei",
+     "Andrew M. Childs",
+     "Alexey V. Gorshkov",
+     "Zohreh Davoudi"
+    ],
+    "url": "https://arxiv.org/abs/2612.46835"
+   },
+   "es": {
+    "slug": "un-estudio-rebaja-el-coste-estimado-de-simular-nucleos-atomicos-en",
+    "titulo": "Un estudio rebaja el coste estimado de simular núcleos atómicos en ordenadores cuánticos",
+    "bajada": "El preprint calcula los recursos necesarios de principio a fin, desde la preparación del estado inicial hasta la dinámica y la espectroscopia.",
+    "esencial": "Un preprint recorta en trece órdenes de magnitud un coste estimado de simular núcleos.",
+    "dato": {
+     "valor": "Trece órdenes de magnitud",
+     "texto": "reducción del coste en puertas T frente a estimaciones previas, en una red de 8×8×8 con un error del 10 % y piones estáticos"
+    },
+    "cuerpo": [
+     {
+      "p": "Un estudio difundido como preprint presenta algoritmos para simular núcleos atómicos en ordenadores cuánticos y calcula cuántos recursos exigirían. Los autores parten de teorías que describen el núcleo sobre una red de puntos y adaptan técnicas de la química cuántica y de la teoría de campos en redes."
+     },
+     {
+      "p": "Las comparaciones se expresan en puertas T, uno de los recursos que contabiliza el estudio. En un modelo con piones estáticos, sobre una red de 8×8×8 y con un error del 10 %, los autores calculan que simular la evolución en el tiempo costaría trece órdenes de magnitud menos que según las estimaciones previas basadas en otro método, el de fórmulas de producto."
+     },
+     {
+      "p": "En el modelo con piones dinámicos, la mejora llega por dos vías, según los autores. Unos límites de error más ajustados abaratan en cinco órdenes de magnitud los métodos existentes y en tres los nuevos. A igual error de truncamiento, el enfoque propuesto reduce el coste en otros quince órdenes de magnitud frente a las fórmulas de producto."
+     },
+     {
+      "h": "Los recursos necesarios"
+     },
+     {
+      "p": "Según los autores, la evolución temporal de sistemas de interés, como los núcleos de masa media en el modelo de piones estáticos, podría ejecutarse con aproximadamente entre 10^3 y 10^4 qubits lógicos y entre 10^10 y 10^12 puertas T. Se trata de estimaciones de coste."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-cuts-the-estimated-cost-of-simulating-atomic-nuclei-on-quantum",
+    "titulo": "Study cuts the estimated cost of simulating atomic nuclei on quantum computers",
+    "bajada": "The preprint calculates the resources needed from end to end, from preparing the initial state to dynamics and spectroscopy.",
+    "esencial": "A preprint cuts one estimated cost of simulating nuclei by thirteen orders of magnitude.",
+    "dato": {
+     "valor": "Thirteen orders of magnitude",
+     "texto": "reduction in T-gate cost relative to previous estimates, on an 8×8×8 lattice with 10% error and static pions"
+    },
+    "cuerpo": [
+     {
+      "p": "A study released as a preprint presents algorithms for simulating atomic nuclei on quantum computers and calculates the resources they would require. The authors start from theories that describe the nucleus on a lattice of points and extend techniques from quantum chemistry and lattice field theory."
+     },
+     {
+      "p": "The comparisons are expressed in T gates, one of the resources the study counts. In a model with static pions, on an 8×8×8 lattice and with 10% error, the authors calculate that simulating evolution over time would cost thirteen orders of magnitude less than in previous estimates based on another approach, product formulas."
+     },
+     {
+      "p": "In the model with dynamical pions, the improvement comes in two ways, according to the authors. Tighter error bounds reduce the cost of existing methods by five orders of magnitude and that of the new ones by three. At the same truncation error, the proposed approach cuts the cost by a further fifteen orders of magnitude relative to product formulas."
+     },
+     {
+      "h": "The resources needed"
+     },
+     {
+      "p": "According to the authors, time evolution for systems of interest, such as medium-mass nuclei in the static-pion model, could be implemented with approximately 10^3 to 10^4 logical qubits and 10^10 to 10^12 T gates. These figures are cost estimates."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2612.41517",
+   "seccion": "ia",
+   "fecha": null,
+   "principal": false,
+   "aviso_anthropic": false,
+   "fuentes": [],
+   "paper": {
+    "titulo": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+    "autores": [
+     "Eyal Lenga",
+     "Roy Weiss",
+     "Yisroel Mirsky"
+    ],
+    "url": "https://arxiv.org/abs/2612.41517"
+   },
+   "es": {
+    "slug": "un-estudio-propone-frenar-a-los-agentes-de-ia-atacantes-con-una-red-de",
+    "titulo": "Un estudio propone frenar a los agentes de IA atacantes con una red de señuelos",
+    "bajada": "El sistema AgentTreadmill despliega y recicla equipos vulnerables reales para alargar la intrusión y encarecerla, según sus autores.",
+    "esencial": "En un estudio, unos señuelos bajaron del 100 % al 20 % el éxito de un agente de IA atacante.",
+    "dato": {
+     "valor": "Del 100 % al 20 %",
+     "texto": "caída del éxito de los ataques en 24 horas del agente PentestGPT, según los autores"
+    },
+    "cuerpo": [
+     {
+      "p": "Un estudio difundido como preprint presenta AgentTreadmill, un sistema de engaño en red contra agentes autónomos de inteligencia artificial que buscan y explotan fallos informáticos. Los autores señalan que esos agentes atacan sin descanso y a bajo coste, mientras que los defensores humanos dependen de respuestas manuales y lentas."
+     },
+     {
+      "h": "Una cinta sin fin"
+     },
+     {
+      "p": "El sistema crea, despliega y recicla equipos reales y vulnerables por delante del avance del atacante, con recursos limitados. También reparte por la red referencias que el agente puede seguir y que lo devuelven a las rutas falsas cuando se aleja de ellas."
+     },
+     {
+      "h": "Los resultados"
+     },
+     {
+      "p": "Según los autores, en más de 1.000 horas de ejecución sobre 25 objetivos de VulnHub, el éxito de los ataques en 24 horas bajó del 100 % al 20 % con PentestGPT, de un solo agente, y del 96 % al 16 % con ARTEX, de varios. La mediana del tiempo hasta lograr la intrusión pasó de 36 minutos a más de 24 horas."
+     },
+     {
+      "p": "El gasto del atacante en el uso de modelos de lenguaje se multiplicó, en mediana, por 33 con PentestGPT y por 18 con ARTEX. Según los autores, la defensa funcionó en una sola máquina virtual modesta y sin recurrir a ningún modelo de lenguaje."
+     },
+     {
+      "p": "Los autores advierten también de que los modelos de lenguaje han memorizado de forma generalizada soluciones de pruebas públicas de ciberseguridad, lo que contamina las evaluaciones. Proponen un método para depurar esas pruebas que, según afirman, elimina el problema y conserva las cadenas de ataque reales."
+     }
+    ]
+   },
+   "en": {
+    "slug": "study-proposes-slowing-ai-attack-agents-with-a-network-of-decoys",
+    "titulo": "Study proposes slowing AI attack agents with a network of decoys",
+    "bajada": "The AgentTreadmill system deploys and recycles real, vulnerable hosts to prolong intrusions and make them more expensive, according to its authors.",
+    "esencial": "In a study, decoys cut an AI attack agent's success rate from 100% to 20%.",
+    "dato": {
+     "valor": "100% to 20%",
+     "texto": "drop in the 24-hour attack success of the PentestGPT agent, according to the authors"
+    },
+    "cuerpo": [
+     {
+      "p": "A study released as a preprint presents AgentTreadmill, a network deception system aimed at autonomous artificial intelligence agents that probe for and exploit computer vulnerabilities. The authors note that these agents attack around the clock at low cost, while human defenders rely on slow, manual responses."
+     },
+     {
+      "h": "The treadmill"
+     },
+     {
+      "p": "The system creates, deploys and recycles real, exploitable hosts ahead of the attacker's advance, using limited resources. It also distributes references across the network that the agent can act on and that draw it back onto the deceptive paths when it wanders away from them."
+     },
+     {
+      "h": "The results"
+     },
+     {
+      "p": "According to the authors, across over 1,000 runtime hours on 25 VulnHub targets, 24-hour attack success fell from 100% to 20% with PentestGPT, a single-agent system, and from 96% to 16% with ARTEX, a multi-agent one. The median time to compromise went from 36 minutes to over 24 hours."
+     },
+     {
+      "p": "The attacker's costs for running language models rose by a median of 33x with PentestGPT and 18x with ARTEX. According to the authors, the defense ran on a single modest virtual machine and did not rely on any language model."
+     },
+     {
+      "p": "The authors also warn that language models have pervasively memorized solutions to public cybersecurity benchmarks, which contaminates evaluations. They propose a method for sanitizing those benchmarks that, they say, eliminates the problem while preserving the real exploitation chains."
+     }
+    ]
+   }
+  }
+ ],
+ "prueba": true
+}
